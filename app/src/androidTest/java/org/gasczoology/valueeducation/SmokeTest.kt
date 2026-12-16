@@ -57,4 +57,58 @@ class SmokeTest {
         click("Saved")
         click("Completed ✓")
     }
+
+    @Test fun chapterActivitiesAndPrivacy() {
+        compose.waitUntil(30000) {
+            compose.onAllNodesWithText("VALUE EDUCATION").fetchSemanticsNodes().isNotEmpty()
+        }
+        fun at(index: Int) {
+            compose.onNode(hasScrollToIndexAction()).performScrollToIndex(index)
+        }
+        fun click(label: String) {
+            compose.onNodeWithText(label).performScrollTo().performClick()
+        }
+        fun back() {
+            compose.runOnUiThread { compose.activity.onBackPressedDispatcher.onBackPressed() }
+            compose.waitForIdle()
+        }
+        compose.onNodeWithText("English").performClick()
+        at(2)
+        click("1. Social Justice")
+        click("1. Meaning and Need for Social Justice")
+        at(6)
+        click("Check your understanding")
+        at(3)
+        click("Accessible entrance according to need")
+        at(0)
+        compose.onNodeWithText("Score: 1/1", substring = true).assertExists()
+        back()
+        at(6)
+        click("Exam preparation")
+        compose.onAllNodesWithText("+ Model answer")[0].performScrollTo().performClick()
+        compose.onNodeWithText("− Model answer").assertExists()
+        back()
+        at(6)
+        click("Case studies")
+        compose.onAllNodesWithText("+ Model reasoning")[0].performScrollTo().performClick()
+        compose.onNodeWithText("− Model reasoning").assertExists()
+        back()
+        at(6)
+        click("Decision laboratory")
+        click("Survey actual use, trial a staggered opening schedule and review the results.")
+        compose.onNodeWithText("Try again").performScrollTo().assertIsDisplayed()
+        back()
+        back()
+        back()
+        at(7)
+        click("Constitutional literacy")
+        at(1)
+        compose.onNodeWithText("Preamble", substring = true).assertExists()
+        back()
+        at(7)
+        click("Privacy and about")
+        compose.onNodeWithText("reads bundled content offline", substring = true).assertExists()
+        click("Clear study data")
+        compose.onNodeWithText("Cancel").performClick()
+    }
 }
