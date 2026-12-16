@@ -211,4 +211,25 @@ class SmokeTest {
         android.util.Log.i("ReadingAudit","modes=$count elapsedMs=${android.os.SystemClock.elapsedRealtime()-started} sampledPssKiB=$maxPss heapLimit=${Runtime.getRuntime().maxMemory()}")
         org.junit.Assert.assertEquals(90,count)
     }
+
+    @Test fun practiceAndPapers() {
+        englishHome()
+        open(7,"Practice and examinations")
+        open(1,"Practice paper 1")
+        compose.onNodeWithText("MCQ score",substring=true).assertDoesNotExist()
+        open(14,"Submit paper")
+        compose.onNodeWithText("MCQ score 0/10").assertExists()
+        pop()
+        compose.onNode(hasScrollToIndexAction()).performScrollToIndex(7)
+        compose.onAllNodesWithText("Concept map")[0].performScrollTo().performClick()
+        compose.onNode(hasScrollToIndexAction()).performScrollToIndex(0)
+        compose.onNodeWithText("Resource allocation").assertExists()
+        pop()
+        pop()
+        open(2,"1. Social Justice")
+        open(1,"1. Meaning and Need for Social Justice")
+        open(6,"Flashcards")
+        open(0,"Show answer")
+        compose.onNodeWithText("Hide answer").assertExists()
+    }
 }

@@ -41,19 +41,45 @@ private fun bilingual(o: JSONObject, lang: String): String = when(lang) {
 private fun JSONObject.t(k:String,l:String) = bilingual(obj(k),l)
 private fun tr(l:String,en:String,ta:String) = when(l){"ta"->ta;"both"->"$en / $ta";else->en}
 private fun flatten(x:Any?):String = when(x){is JSONObject -> x.keys().asSequence().filterNot { it in setOf("id","referenceIds","chapterId","sectionId","sourceId","linkedCaseId") }.joinToString(" "){flatten(x.opt(it))};is JSONArray -> (0 until x.length()).joinToString(" "){flatten(x.opt(it))};is String -> x;else->""}
+internal fun augment(root:JSONObject, extra:JSONObject):JSONObject {
+    val edits=extra.obj("changes")
+    for(c in root.arr("units").flatMap { it.arr("chapters") } + root.arr("units")) {
+        val key=if(c.has("reviewQuiz")) "reviewQuiz" else "quiz"
+        val updated=JSONArray()
+        for(q in c.arr(key)) updated.put(edits.optJSONObject(q.str("id")) ?: q)
+        extra.obj("extra").arr(c.str("id")).forEach { updated.put(it) }
+        c.put(key,updated)
+    }
+    extra.arr("glossary").forEach { root.getJSONArray("glossary").put(it) }
+    return root.put("papers",extra.getJSONArray("papers")).put("links",extra.obj("links"))
+}
+
 private class Content(val root:JSONObject){
     val units=root.arr("units")
     val chapters=units.flatMap{it.arr("chapters")}
     val byId=chapters.associateBy{it.str("id")}
     val refs=root.arr("references").associateBy{it.str("id")}
-    val search=chapters.map{it to searchable(flatten(it))}
+    val questions=(chapters.flatMap{it.arr("quiz")}+units.flatMap{it.arr("reviewQuiz")}).associateBy{it.str("id")}
+    val glossary=root.arr("glossary").associateBy{it.str("id")}
+    val terms=glossary.values.map { it to searchable(flatten(it)) }
+    fun linked(c:JSONObject): List<JSONObject> {
+        val ids=root.obj("links").getJSONArray(c.str("id"))
+        return (0 until ids.length()).map { glossary.getValue(ids.getString(it)) }
+    }
+    val search=chapters.map{it to searchable(flatten(it)+" "+linked(it).joinToString(" "){g->g.t("term","both")})}
 }
 class MainActivity:ComponentActivity(){
     override fun onCreate(savedInstanceState:Bundle?){super.onCreate(savedInstanceState);enableEdgeToEdge();setContent{
         val dark=isSystemInDarkTheme()
         MaterialTheme(colorScheme=if(dark) darkColorScheme(primary=Color(0xFF8BD3CB)) else lightColorScheme(primary=Color(0xFF125B58),secondary=Color(0xFF69572D),surface=Color(0xFFFFFBF5))){
             var content by remember { mutableStateOf<Content?>(null) };var failed by remember{mutableStateOf(false)}
-            LaunchedEffect(Unit){try{content=withContext(Dispatchers.IO){Content(parseBook(assets.open("content.json").bufferedReader(Charsets.UTF_8).use{it.readText()}))}}catch(e:Exception){failed=true}}
+            LaunchedEffect(Unit){try{content=withContext(Dispatchers.IO){run {
+                val start=android.os.SystemClock.elapsedRealtime()
+                fun read(name:String)=assets.open(name).bufferedReader(Charsets.UTF_8).use{it.readText()}
+                val result=Content(augment(parseBook(read("content.json")),JSONObject(read("phase11.json"))))
+                android.util.Log.i("ReadingAudit","loadMs="+(android.os.SystemClock.elapsedRealtime()-start))
+                result
+            }}}catch(e:Exception){failed=true}}
             if(content!=null) ValueApp(content!!) else Scaffold { p-> Box(Modifier.fillMaxSize().padding(p).padding(20.dp)){if(failed) Text("Content could not be loaded. / பாட உள்ளடக்கத்தைத் திறக்க இயலவில்லை.") else CircularProgressIndicator()} }
         }
     }}
@@ -66,7 +92,7 @@ class MainActivity:ComponentActivity(){
     var stack by rememberSaveable{mutableStateOf<List<String>>(listOf("home"))}
     var done by remember{mutableStateOf(prefs.getStringSet("completed",emptySet())?.toSet()?:emptySet())}
     var saved by remember{mutableStateOf(prefs.getStringSet("bookmarks",emptySet())?.toSet()?:emptySet())}
-    var answers by remember{mutableStateOf(prefs.getString("answers","{}")?.let{runCatching{JSONObject(it)}.getOrNull()}?:JSONObject())}
+    var answers by remember{mutableStateOf(prefs.getString("answers-v3","{}")?.let{runCatching{JSONObject(it)}.getOrNull()}?:JSONObject())}
     var searchQuery by rememberSaveable { mutableStateOf("") }
     fun go(route:String){if(route=="search") searchQuery="";stack=stack+route}
     fun back(){if(stack.size>1)stack=ArrayList(stack.dropLast(1))}
@@ -75,7 +101,7 @@ class MainActivity:ComponentActivity(){
         val next=JSONObject(answers.toString())
         edit(next)
         answers=next
-        prefs.edit().putString("answers",next.toString()).apply()
+        prefs.edit().putString("answers-v3",next.toString()).apply()
     }
     val route=stack.last();val parts=route.split("|");val page=parts[0]
     val ch=data.byId[parts.getOrNull(1)]
@@ -101,7 +127,7 @@ class MainActivity:ComponentActivity(){
                         }
                     }
                     items(data.units){u->Tile("${u.optInt("number")}. ${u.t("title",lang)}"){go("unit|${u.str("id")}")}}
-                    item{listOf("constitution" to tr(lang,"Constitutional literacy","அரசமைப்பு அறிவு"),"reformers" to tr(lang,"Social reformers","சமூகச் சீர்திருத்தவாதிகள்"),"glossary" to tr(lang,"Glossary","சொற்களஞ்சியம்"),"allquiz" to tr(lang,"All assessment questions","அனைத்து மதிப்பீட்டு வினாக்கள்"),"teacher" to tr(lang,"Classroom guide","ஆசிரியர் வழிகாட்டி"),"resources" to tr(lang,"Marking guide and sources","மதிப்பீட்டு வழிகாட்டியும் ஆதாரங்களும்"),"privacy" to tr(lang,"Privacy and about","தனியுரிமையும் செயலி விவரமும்")).forEach{(r,t)->Tile(t){go(r)}}}
+                    item{listOf("constitution" to tr(lang,"Constitutional literacy","அரசமைப்பு அறிவு"),"reformers" to tr(lang,"Social reformers","சமூகச் சீர்திருத்தவாதிகள்"),"glossary" to tr(lang,"Glossary","சொற்களஞ்சியம்"),"allquiz" to tr(lang,"All assessment questions","அனைத்து மதிப்பீட்டு வினாக்கள்"),"teacher" to tr(lang,"Classroom guide","ஆசிரியர் வழிகாட்டி"),"resources" to tr(lang,"Marking guide and sources","மதிப்பீட்டு வழிகாட்டியும் ஆதாரங்களும்"),"studio" to tr(lang,"Practice and examinations","பயிற்சியும் தேர்வுகளும்"),"privacy" to tr(lang,"Privacy and about","தனியுரிமையும் செயலி விவரமும்")).forEach{(r,t)->Tile(t){go(r)}}}
                 }
                 "unit"->{val u=data.units.firstOrNull{it.str("id")==parts.getOrNull(1)};if(u!=null) LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(12.dp)){
                     item{Heading(u.t("title",lang));Para(u.t("learningOutcome",lang))};items(u.arr("chapters")){c->Tile("${c.optInt("number")}. ${c.t("title",lang)}${if(c.str("id") in done) " ✓" else ""}"){go("chapter|${c.str("id")}")}};item{Tile(tr(lang,"Unit review quiz","அலகு மீள்பார்வை வினாக்கள்")){go("unitquiz|${u.str("id")}")};Heading(tr(lang,"Summary","சுருக்கம்"));Para(u.t("summary",lang))}
@@ -114,7 +140,7 @@ class MainActivity:ComponentActivity(){
                             for(i in 0 until ids.length()) data.refs[ids.optString(i)]?.let { Ref(it) }
                         }
                     }
-                    item{listOf("quiz" to tr(lang,"Check your understanding","புரிதலைச் சோதிக்கவும்"),"exam" to tr(lang,"Exam preparation","தேர்வுத் தயாரிப்பு"),"cases" to tr(lang,"Case studies","நிகழ்வு ஆய்வுகள்"),"decision" to tr(lang,"Decision laboratory","முடிவெடுக்கும் பயிற்சி"),"revision" to tr(lang,"Revision and misconceptions","மீள்பார்வையும் தவறான புரிதல்களும்"),"evidence" to tr(lang,"Evidence exercises","தரவுப் பயிற்சிகள்")).filter{it.first!="evidence"||ch.arr("evidenceLabs").isNotEmpty()}.forEach{(r,t)->Tile(t){go("$r|${ch.str("id")}")}};Heading(tr(lang,"Activity","செயல்பாடு"));Para(ch.t("activity",lang));Heading(tr(lang,"References","ஆதாரங்கள்"));val ids=ch.optJSONArray("referenceIds");if(ids!=null) for(i in 0 until ids.length())data.refs[ids.optString(i)]?.let{Ref(it)}
+                    item{listOf("quiz" to tr(lang,"Check your understanding","புரிதலைச் சோதிக்கவும்"),"exam" to tr(lang,"Exam preparation","தேர்வுத் தயாரிப்பு"),"cases" to tr(lang,"Case studies","நிகழ்வு ஆய்வுகள்"),"decision" to tr(lang,"Decision laboratory","முடிவெடுக்கும் பயிற்சி"),"cards" to tr(lang,"Flashcards","நினைவட்டைகள்"),"revision" to tr(lang,"Revision and misconceptions","மீள்பார்வையும் தவறான புரிதல்களும்"),"evidence" to tr(lang,"Evidence exercises","தரவுப் பயிற்சிகள்")).filter{it.first!="evidence"||ch.arr("evidenceLabs").isNotEmpty()}.forEach{(r,t)->Tile(t){go("$r|${ch.str("id")}")}};Heading(tr(lang,"Activity","செயல்பாடு"));Para(ch.t("activity",lang));Heading(tr(lang,"References","ஆதாரங்கள்"));val ids=ch.optJSONArray("referenceIds");if(ids!=null) for(i in 0 until ids.length())data.refs[ids.optString(i)]?.let{Ref(it)}
                         val index=data.chapters.indexOf(ch)
                         for (step in listOf(-1,1)) data.chapters.getOrNull(index+step)?.let { target ->
                             val label=if(step<0) tr(lang,"Previous chapter","முந்தைய பாடம்") else tr(lang,"Next chapter","அடுத்த பாடம்")
@@ -139,12 +165,23 @@ class MainActivity:ComponentActivity(){
                         Reveal(tr(lang,"Related case","தொடர்புடைய நிகழ்வு"),linked.t("scenario",lang))
                     }
                 }}
-                "revision"->if(ch!=null) LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(10.dp)){item{Heading(tr(lang,"Study path","மீள்பார்வைப் பாதை"));ch.obj("conceptMap").arr("nodes").forEachIndexed{i,n->Para("${i+1}. ${n.t("label",lang)}")};Para(ch.obj("conceptMap").t("note",lang))};items(ch.arr("commonMisconceptions")){m->Heading(m.t("claim",lang));Reveal(tr(lang,"Correction","சரியான விளக்கம்"),m.t("correction",lang))}}
+                "revision"->if(ch!=null) LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(10.dp)){item{Heading(tr(lang,"Study path","மீள்பார்வைப் பாதை"));ConceptPath(ch,data,lang,::go);Para(ch.obj("conceptMap").t("note",lang))};items(ch.arr("commonMisconceptions")){m->Heading(m.t("claim",lang));Reveal(tr(lang,"Correction","சரியான விளக்கம்"),m.t("correction",lang))}}
                 "evidence"->if(ch!=null) LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(10.dp)){items(ch.arr("evidenceLabs")){e->Heading(e.t("title",lang));Para(e.str("period")+" · "+e.str("dataType"));Para(e.t("population",lang));Para(e.t("metric",lang));e.arr("rows").forEach{r->Para("${r.t("label",lang)}: ${r.opt("value")}")};Para(e.t("question",lang));Reveal(tr(lang,"Worked answer","கணக்கீட்டு விடை"),e.t("modelAnswer",lang));Para(e.t("limitations",lang));data.refs[e.str("sourceId")]?.let{Ref(it)}}}
                 "constitution"->LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(12.dp)){item{Heading(data.root.obj("constitutionalLiteracy").t("title",lang));Para(data.root.obj("constitutionalLiteracy").t("notice",lang))};items(data.root.obj("constitutionalLiteracy").arr("cards")){a->Heading("${a.str("provision")} • ${a.t("title",lang)}");Para(a.t("summary",lang));Para(a.t("caution",lang));val ids=a.optJSONArray("referenceIds");if(ids!=null)for(i in 0 until ids.length())data.refs[ids.optString(i)]?.let{Ref(it)}}}
                 "reformers"->LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(12.dp)){item{Heading(data.root.obj("socialReformersGallery").t("title",lang))};items(data.root.obj("socialReformersGallery").arr("entries")){e->Heading(e.t("title",lang));val section=data.byId[e.str("chapterId")]?.arr("sections")?.find{it.str("id")==e.str("sectionId")};Para(section?.t("body",lang).orEmpty());Tile(tr(lang,"Read chapter","பாடத்தைப் படிக்கவும்")){go("chapter|${e.str("chapterId")}")}}}
-                "glossary"->{var q by rememberSaveable{mutableStateOf("")};LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(10.dp)){item{OutlinedTextField(q,{q=it},label={Text(tr(lang,"Find a term","சொல்லைத் தேடுக"))},modifier=Modifier.fillMaxWidth())};items(data.root.arr("glossary").filter{q.isBlank() || matchesText(searchable(flatten(it)),q)}){g->Heading(g.t("term",lang));Para(g.t("definition",lang))}}}
+                "glossary"->{var q by rememberSaveable{mutableStateOf("")};LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(10.dp)){item{OutlinedTextField(q,{q=it},label={Text(tr(lang,"Find a term","சொல்லைத் தேடுக"))},modifier=Modifier.fillMaxWidth())};items(data.terms.filter{q.isBlank() || matchesText(it.second,q)}){(g,_)->Heading(g.t("term",lang));Para(g.t("definition",lang));Para(g.t("example",lang));data.chapters.filter{data.linked(it).contains(g)}.forEach{c->Tile(c.t("title",lang)){go("chapter|"+c.str("id"))}}}}}
                 "teacher"->LazyColumn(contentPadding=PaddingValues(16.dp)){item{val t=data.root.obj("classroomLearningGuide");Heading(t.t("title",lang));Para(t.optInt("durationMinutes").toString()+tr(lang," minutes"," நிமிடங்கள்"));t.arr("steps").forEach{Para(bilingual(it,lang))};Para(t.t("safeguards",lang));t.arr("rubric").forEach{Para("${it.optInt("marks")} • ${it.t("criterion",lang)}")}}}
+                "cards" -> if(ch!=null) Flashcards(ch,data,lang)
+                "studio" -> Studio(data,lang,answers,::go)
+                "paper" -> Paper(data,lang,parts[1])
+                "article" -> LazyColumn(contentPadding=PaddingValues(16.dp)) {
+                    items(data.root.obj("constitutionalLiteracy").arr("cards").filter { it.str("provision")==parts[1] }) { card ->
+                        Heading(card.str("provision")+" · "+card.t("title",lang))
+                        Para(card.t("summary",lang))
+                        Para(card.t("caution",lang))
+                        Tile(tr(lang,"Constitutional literacy","அரசமைப்பு அறிவு")){go("constitution")}
+                    }
+                }
                 "resources" -> LazyColumn(contentPadding=PaddingValues(16.dp)) {
                     item {
                         Heading(data.root.t("title",lang))
@@ -160,7 +197,7 @@ class MainActivity:ComponentActivity(){
                     item { Heading(tr(lang,"References","ஆதாரங்கள்")) }
                     items(data.root.arr("references")) { Ref(it) }
                 }
-                "privacy"->LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(12.dp)){item{Heading(tr(lang,"Privacy and about","தனியுரிமையும் செயலி விவரமும்"));Para(tr(lang,"This development build reads bundled content offline. Language, last chapter, bookmarks, completion and quiz selections are stored on this device. No account, analytics, advertisements or network permission is included. Clear local data below or through Android Settings. References are displayed as text. This is an educational draft, not legal advice.","இந்த உருவாக்கப் பதிப்பு பாட உள்ளடக்கத்தை இணையமின்றிப் படிக்க உதவுகிறது. மொழி, கடைசிப் பாடம், பக்கக்குறிகள், பாட நிறைவு, வினா விடைகள் சாதனத்தில் சேமிக்கப்படுகின்றன. கணக்கு, விளம்பரம், பகுப்பாய்வு அல்லது இணைய அனுமதி இல்லை. கீழே அல்லது Android அமைப்புகளில் உள்ளகத் தரவை அழிக்கலாம். இது கல்விசார் வரைவு; சட்ட ஆலோசனை அல்ல."));Para("Content: ${data.root.str("contentVersion")}");var confirm by remember{mutableStateOf(false)};OutlinedButton(onClick={confirm=true}){Text(tr(lang,"Clear study data","கற்றல் தரவை அழிக்கவும்"))};if(confirm)AlertDialog(onDismissRequest={confirm=false},title={Text(tr(lang,"Clear all study progress?","கற்றல் முன்னேற்றத்தை அழிக்கவா?"))},confirmButton={TextButton(onClick={prefs.edit().clear().apply();recent=null;searchQuery="";done=emptySet();saved=emptySet();answers=JSONObject();lang="both";confirm=false}){Text(tr(lang,"Clear","அழிக்கவும்"))}},dismissButton={TextButton(onClick={confirm=false}){Text(tr(lang,"Cancel","வேண்டாம்"))}})}}
+                "privacy"->LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(12.dp)){item{Heading(tr(lang,"Privacy and about","தனியுரிமையும் செயலி விவரமும்"));Para(tr(lang,"This development build reads bundled content offline. Language, last chapter, bookmarks, completion and quiz selections are stored on this device. No account, analytics, advertisements or network permission is included. Clear local data below or through Android Settings. References are displayed as text. This is an educational draft, not legal advice.","இந்த உருவாக்கப் பதிப்பு பாட உள்ளடக்கத்தை இணையமின்றிப் படிக்க உதவுகிறது. மொழி, கடைசிப் பாடம், பக்கக்குறிகள், பாட நிறைவு, வினா விடைகள் சாதனத்தில் சேமிக்கப்படுகின்றன. கணக்கு, விளம்பரம், பகுப்பாய்வு அல்லது இணைய அனுமதி இல்லை. கீழே அல்லது Android அமைப்புகளில் உள்ளகத் தரவை அழிக்கலாம். இது கல்விசார் வரைவு; சட்ட ஆலோசனை அல்ல."));Para(tr(lang,"Practice scores stay on this device. Revised questions start a new score record. Exam answers are temporary and leave the screen with the paper.","பயிற்சி மதிப்பெண்கள் சாதனத்தில் இருக்கும். திருத்தப்பட்ட வினாக்களுக்கு புதிய மதிப்பீட்டுப் பதிவு தொடங்கும். தேர்வு விடைகள் தற்காலிகமானவை."));Para("Content: ${data.root.str("contentVersion")}");var confirm by remember{mutableStateOf(false)};OutlinedButton(onClick={confirm=true}){Text(tr(lang,"Clear study data","கற்றல் தரவை அழிக்கவும்"))};if(confirm)AlertDialog(onDismissRequest={confirm=false},title={Text(tr(lang,"Clear all study progress?","கற்றல் முன்னேற்றத்தை அழிக்கவா?"))},confirmButton={TextButton(onClick={prefs.edit().clear().apply();recent=null;searchQuery="";done=emptySet();saved=emptySet();answers=JSONObject();lang="both";confirm=false}){Text(tr(lang,"Clear","அழிக்கவும்"))}},dismissButton={TextButton(onClick={confirm=false}){Text(tr(lang,"Cancel","வேண்டாம்"))}})}}
             }}
         }
     }
@@ -183,3 +220,138 @@ class MainActivity:ComponentActivity(){
     if(reset) AlertDialog(onDismissRequest={reset=false},title={Text(tr(l,"Clear answers for this quiz?","இந்த வினாக்களுக்கான விடைகளை அழிக்கவா?"))},confirmButton={TextButton(onClick={update { copy -> qs.forEach { copy.remove(it.str("id")) } };pos=0;reset=false}){Text(tr(l,"Restart","மீண்டும் தொடங்குக"))}},dismissButton={TextButton(onClick={reset=false}){Text(tr(l,"Cancel","வேண்டாம்"))}})
 }
 @Composable private fun Decision(d:JSONObject,l:String){var selected by rememberSaveable(d.str("id")){mutableIntStateOf(-1)};Heading(d.t("title",l));if(d.optBoolean("fictional")) Para(tr(l,"Fictional case","கற்பனை நிகழ்வு"));Para(d.str("purpose"));Para(d.t("scenario",l));d.arr("choices").forEachIndexed{i,c->OutlinedCard(onClick={selected=i},modifier=Modifier.fillMaxWidth().padding(vertical=4.dp)){Row(Modifier.padding(12.dp)){RadioButton(selected=selected==i,onClick=null);Text(c.t("action",l),Modifier.padding(8.dp))}};if(selected==i)Para(c.t("feedback",l))};if(selected>=0){Para(tr(l,"Preferred approach","விரும்பத்தக்க அணுகுமுறை")+" · "+d.arr("choices").getOrNull(d.optInt("preferredIndex",-1))?.t("action",l).orEmpty());Para(d.t("reflection",l));TextButton(onClick={selected=-1}){Text(tr(l,"Try again","மீண்டும் முயல்க"))}}}
+
+
+@Composable private fun ConceptPath(c:JSONObject,data:Content,l:String,go:(String)->Unit) {
+    val nodes=c.obj("conceptMap").arr("nodes")
+    var active by rememberSaveable { mutableIntStateOf(0) }
+    val terms=data.linked(c)
+    nodes.forEachIndexed { i,n ->
+        if(i>0) Text("↓")
+        FilterChip(selected=i==active,onClick={active=i},label={ Text(n.t("label",l)) })
+        if(i==active) {
+            val next=nodes.getOrNull(i+1)
+            Para(if(next==null) tr(l,"Connect this outcome to the starting point.","இம்முடிவைத் தொடக்கக் கருத்துடன் இணைக்கவும்.")
+                else tr(l,"How does this relate to ","இது எவ்வாறு தொடர்புடையது? ")+next.t("label",l)+"?")
+            Para(c.arr("sections").getOrNull(i)?.t("body",l).orEmpty())
+        }
+    }
+    Heading(tr(l,"Related terms","தொடர்புடைய சொற்கள்"))
+    terms.forEach { Reveal(it.t("term",l),it.t("definition",l)) }
+    Tile(tr(l,"Glossary","சொற்களஞ்சியம்")){go("glossary")}
+    val articles=when(c.optInt("number")) {
+        4 -> listOf("17","14")
+        5 -> listOf("14","15")
+        9 -> listOf("32","37","226")
+        11 -> listOf("21A","24")
+        12 -> listOf("29","30")
+        18,19 -> listOf("25","28")
+        28 -> listOf("51A")
+        else -> listOf("Preamble")
+    }
+    data.root.obj("constitutionalLiteracy").arr("cards").filter{it.str("provision") in articles}.forEach {
+        Tile(it.str("provision")+" · "+it.t("title",l)){go("article|"+it.str("provision"))}
+    }
+}
+
+@Composable private fun Flashcards(c:JSONObject,data:Content,l:String) {
+    val cards=data.linked(c)
+    var i by rememberSaveable { mutableIntStateOf(0) }
+    var flipped by rememberSaveable { mutableStateOf(false) }
+    key(i) {
+        LazyColumn(contentPadding=PaddingValues(16.dp)) {
+            item {
+                Heading(tr(l,"Flashcards","நினைவட்டைகள்")+" · ${i+1}/${cards.size}")
+                Heading(cards[i].t("term",l))
+                if(flipped) {
+                    Para(cards[i].t("definition",l))
+                    Para(cards[i].t("example",l))
+                }
+                Button(onClick={flipped=!flipped}) {
+                    Text(if(flipped) tr(l,"Hide answer","விடையை மறை") else tr(l,"Show answer","விடையைக் காட்டு"))
+                }
+                Tile(tr(l,"Next card","அடுத்த அட்டை")) { i=(i+1)%cards.size;flipped=false }
+                Tile(tr(l,"Previous card","முந்தைய அட்டை")) { i=(i+cards.size-1)%cards.size;flipped=false }
+            }
+        }
+    }
+}
+
+@Composable private fun Studio(data:Content,l:String,answers:JSONObject,go:(String)->Unit) {
+    LazyColumn(contentPadding=PaddingValues(16.dp)) {
+        item {
+            Heading(tr(l,"Examination mode","தேர்வு முறை"))
+            Para(tr(l,"Practice papers only. No university pattern is claimed. Answers appear after submission.","பயிற்சி வினாத்தாள்கள் மட்டுமே. பல்கலைக்கழக முறை உறுதிசெய்யப்படவில்லை. சமர்ப்பித்த பின் விடைகள் தெரியும்."))
+        }
+        items(5){ i ->
+            Tile(tr(l,"Practice paper","பயிற்சி வினாத்தாள்")+" ${i+1}"){go("paper|$i")}
+        }
+        item { Heading(tr(l,"Practice mode","பயிற்சி முறை")) }
+        items(data.chapters){ c ->
+            val questions=c.arr("quiz")
+            val (right,attempts)=score(questions.associate{it.str("id") to it.optInt("correctIndex")},answers)
+            val id=c.str("id")
+            Heading(c.t("title",l))
+            Para(tr(l,"Attempted","விடையளித்தவை")+" $attempts/${questions.size} · "+tr(l,"Correct","சரி")+" $right")
+            val review=right<attempts
+            val tip=when {
+                review -> tr(l,"Review missed questions","தவறவிட்ட வினாக்களை மீள்பார்க்கவும்")
+                attempts<questions.size -> tr(l,"Continue practice","பயிற்சியைத் தொடர்க")
+                else -> tr(l,"Recall with flashcards","அட்டைகளால் நினைவுகூர்க")
+            }
+            if(review) questions.filter{answers.has(it.str("id")) && answers.optInt(it.str("id"))!=it.optInt("correctIndex")}.forEach{
+                Reveal(it.t("question",l),it.t("explanation",l))
+            }
+            Tile(tip){go(if(right==questions.size)"cards|$id" else "quiz|$id")}
+            Tile(tr(l,"Concept map","கருத்து வரைபடம்")){go("revision|$id")}
+        }
+    }
+}
+
+@Composable private fun Paper(data:Content,l:String,index:String) {
+    val paper=data.root.arr("papers")[index.toInt()]
+    val ids=paper.getJSONArray("questions")
+    val questions=(0 until ids.length()).map{data.questions.getValue(ids.getString(it))}
+    var picks by rememberSaveable { mutableStateOf(IntArray(questions.size){-1}) }
+    var written by rememberSaveable { mutableStateOf(arrayOf("","","")) }
+    var submitted by rememberSaveable { mutableStateOf(false) }
+    val list=androidx.compose.foundation.lazy.rememberLazyListState()
+    LaunchedEffect(submitted){list.scrollToItem(0)}
+    LazyColumn(state=list,contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(14.dp)) {
+        item {
+            Heading(tr(l,"Practice paper","பயிற்சி வினாத்தாள்")+" "+(index.toInt()+1))
+            Para(tr(l,"25 marks. Ten MCQs worth one each and three self-marked answers. Leaving discards this attempt.","25 மதிப்பெண்கள். தலா ஒரு மதிப்பெண் கொண்ட பத்து வினாக்கள் மற்றும் மூன்று சுயமதிப்பீட்டு விடைகள். வெளியேறினால் முயற்சி அழியும்."))
+            if(submitted) Heading(tr(l,"MCQ score","தேர்வு வினா மதிப்பெண்")+" "+questions.indices.count{picks[it]==questions[it].optInt("correctIndex")}+"/10")
+        }
+        items(questions.size){ i ->
+            val q=questions[i]
+            Heading("${i+1}. "+q.t("question",l))
+            q.arr("options").forEachIndexed { j,opt ->
+                FilterChip(selected=picks[i]==j,onClick={picks=picks.copyOf().also{it[i]=j}},enabled=!submitted,label={Text(bilingual(opt,l))})
+            }
+            if(submitted) {
+                Para(tr(l,"Answer","விடை")+" · "+bilingual(q.arr("options")[q.optInt("correctIndex")],l))
+                Para(q.t("explanation",l))
+            }
+        }
+        items(3){ i ->
+            val spec=paper.arr("written")[i]
+            val marks=spec.optInt("marks")
+            val prompt=data.byId.getValue(spec.str("chapterId")).arr("examPrep").first{it.optInt("marks")==marks}
+            Heading("${i+11}. $marks "+tr(l,"marks","மதிப்பெண்கள்"))
+            Para(prompt.t("question",l))
+            OutlinedTextField(value=written[i],onValueChange={value->written=written.copyOf().also{it[i]=value.take(5000)}},
+                readOnly=submitted,label={Text(tr(l,"Your answer","உங்கள் விடை"))},modifier=Modifier.fillMaxWidth())
+            if(submitted) {
+                Para(prompt.t("extendedModelAnswer",l).ifBlank{prompt.t("modelAnswer",l)})
+                data.root.arr("examMarkingGuide").first{it.optInt("marks")==marks}.arr("criteria").forEach{
+                    Para(it.optInt("marks").toString()+" · "+it.t("criterion",l))
+                }
+            }
+        }
+        item {
+            if(!submitted) Button(onClick={submitted=true}) { Text(tr(l,"Submit paper","விடைகளைச் சமர்ப்பி")) }
+            else Button(onClick={picks=IntArray(questions.size){-1};written=arrayOf("","","");submitted=false}) { Text(tr(l,"Try again","மீண்டும் முயல்க")) }
+        }
+    }
+}

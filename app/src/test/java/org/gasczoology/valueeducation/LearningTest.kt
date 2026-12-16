@@ -34,4 +34,21 @@ class LearningTest {
         assertEquals(setOf("first"),before)
         assertEquals(before,toggleId(after,"second"))
     }
+
+    @Test fun overlay() {
+        val root=augment(parseBook(File("src/main/assets/content.json").readText()),
+            JSONObject(File("src/main/assets/phase11.json").readText()))
+        assertEquals(200,root.getJSONArray("glossary").length())
+        assertEquals(5,root.getJSONArray("papers").length())
+        val units=root.getJSONArray("units")
+        var count=0
+        for(i in 0 until units.length()){
+            val u=units.getJSONObject(i)
+            val chapters=u.getJSONArray("chapters")
+            count+=u.getJSONArray("reviewQuiz").length()
+            for(j in 0 until chapters.length()) count+=chapters.getJSONObject(j).getJSONArray("quiz").length()
+        }
+        assertEquals(300,count)
+        assertTrue(matchesText(searchable("மனித உரிமைகளை"),"மனிதஉரிமைகள்"))
+    }
 }

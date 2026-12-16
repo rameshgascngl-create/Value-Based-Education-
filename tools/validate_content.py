@@ -69,3 +69,42 @@ for chapter in chapters:
 for question in questions:
     assert all(option[lang].strip() for option in question['options'] for lang in ('en','ta'))
 print('Verified bilingual lessons, 90 exam answers, cases, decisions, options and 20 constitutional cards')
+
+# Phase XI is an overlay. The original file and identifiers above must still validate.
+extra = json.loads(path.with_name("phase11.json").read_bytes())
+old = {q["id"]: q for q in questions}
+assert extra["changes"].keys() <= old.keys()
+for key, revised in extra["changes"].items():
+    assert revised["id"] == key and revised["correctIndex"] == old[key]["correctIndex"]
+    walk({k:v for k,v in revised.items() if k!="id"})
+walk(extra["extra"])
+walk(extra["glossary"])
+walk(extra["papers"])
+assert len(set(ids))==len(ids)
+assert set(extra["extra"]) == set(chapter_by_id) == set(extra["links"])
+bank = {**old, **extra["changes"]}
+for group in extra["extra"].values():
+    assert len(group) in (4,5)
+    bank.update({q["id"]:q for q in group})
+assert len(bank)==300
+glossary = root["glossary"]+extra["glossary"]
+terms = {g["id"] for g in glossary}
+assert len(terms)==200
+for lang in ("en","ta"):
+    assert len({g["term"][lang].strip().casefold() for g in glossary})==200
+    assert len({q["question"][lang].strip() for q in bank.values()})==300
+    for q in bank.values():
+        assert len(q["options"])==4 and 0<=q["correctIndex"]<4
+        assert len({o[lang].strip().casefold() for o in q["options"]})==4,q["id"]
+        assert q["explanation"][lang].strip()
+for links in extra["links"].values():
+    assert len(set(links))==5 and set(links)<=terms
+assert len(extra["papers"])==5
+for paper in extra["papers"]:
+    assert len(set(paper["questions"]))==10 and set(paper["questions"])<=bank.keys()
+    assert [w["marks"] for w in paper["written"]]==[2,5,8]
+    for w in paper["written"]:
+        assert any(e["marks"]==w["marks"] for e in chapter_by_id[w["chapterId"]]["examPrep"])
+for guide in root["examMarkingGuide"]:
+    assert sum(c["marks"] for c in guide["criteria"])==guide["marks"]
+print("Phase XI verified: 300 questions, 200 terms, 150 flashcard links, 5 practice papers")
