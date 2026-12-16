@@ -51,7 +51,7 @@ internal fun augment(root:JSONObject, extra:JSONObject):JSONObject {
         c.put(key,updated)
     }
     extra.arr("glossary").forEach { root.getJSONArray("glossary").put(it) }
-    return root.put("papers",extra.getJSONArray("papers")).put("links",extra.obj("links"))
+    return root.put("revised",JSONArray(edits.keys().asSequence().toList())).put("papers",extra.getJSONArray("papers")).put("links",extra.obj("links"))
 }
 
 private class Content(val root:JSONObject){
@@ -66,6 +66,7 @@ private class Content(val root:JSONObject){
         val ids=root.obj("links").getJSONArray(c.str("id"))
         return (0 until ids.length()).map { glossary.getValue(ids.getString(it)) }
     }
+    val related=chapters.flatMap { c -> linked(c).map { g -> g.str("id") to c } }.groupBy({it.first},{it.second})
     val search=chapters.map{it to searchable(flatten(it)+" "+linked(it).joinToString(" "){g->g.t("term","both")})}
 }
 class MainActivity:ComponentActivity(){
@@ -92,7 +93,15 @@ class MainActivity:ComponentActivity(){
     var stack by rememberSaveable{mutableStateOf<List<String>>(listOf("home"))}
     var done by remember{mutableStateOf(prefs.getStringSet("completed",emptySet())?.toSet()?:emptySet())}
     var saved by remember{mutableStateOf(prefs.getStringSet("bookmarks",emptySet())?.toSet()?:emptySet())}
-    var answers by remember{mutableStateOf(prefs.getString("answers-v3","{}")?.let{runCatching{JSONObject(it)}.getOrNull()}?:JSONObject())}
+    var answers by remember {
+        val stored=prefs.getString("answers-v3",null)
+        val restored=runCatching { JSONObject(stored ?: prefs.getString("answers","{}") ?: "{}") }.getOrDefault(JSONObject())
+        if(stored==null) {
+            val revised=data.root.getJSONArray("revised")
+            for(i in 0 until revised.length()) restored.remove(revised.getString(i))
+        }
+        mutableStateOf(restored)
+    }
     var searchQuery by rememberSaveable { mutableStateOf("") }
     fun go(route:String){if(route=="search") searchQuery="";stack=stack+route}
     fun back(){if(stack.size>1)stack=ArrayList(stack.dropLast(1))}
@@ -169,7 +178,7 @@ class MainActivity:ComponentActivity(){
                 "evidence"->if(ch!=null) LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(10.dp)){items(ch.arr("evidenceLabs")){e->Heading(e.t("title",lang));Para(e.str("period")+" · "+e.str("dataType"));Para(e.t("population",lang));Para(e.t("metric",lang));e.arr("rows").forEach{r->Para("${r.t("label",lang)}: ${r.opt("value")}")};Para(e.t("question",lang));Reveal(tr(lang,"Worked answer","கணக்கீட்டு விடை"),e.t("modelAnswer",lang));Para(e.t("limitations",lang));data.refs[e.str("sourceId")]?.let{Ref(it)}}}
                 "constitution"->LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(12.dp)){item{Heading(data.root.obj("constitutionalLiteracy").t("title",lang));Para(data.root.obj("constitutionalLiteracy").t("notice",lang))};items(data.root.obj("constitutionalLiteracy").arr("cards")){a->Heading("${a.str("provision")} • ${a.t("title",lang)}");Para(a.t("summary",lang));Para(a.t("caution",lang));val ids=a.optJSONArray("referenceIds");if(ids!=null)for(i in 0 until ids.length())data.refs[ids.optString(i)]?.let{Ref(it)}}}
                 "reformers"->LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(12.dp)){item{Heading(data.root.obj("socialReformersGallery").t("title",lang))};items(data.root.obj("socialReformersGallery").arr("entries")){e->Heading(e.t("title",lang));val section=data.byId[e.str("chapterId")]?.arr("sections")?.find{it.str("id")==e.str("sectionId")};Para(section?.t("body",lang).orEmpty());Tile(tr(lang,"Read chapter","பாடத்தைப் படிக்கவும்")){go("chapter|${e.str("chapterId")}")}}}
-                "glossary"->{var q by rememberSaveable{mutableStateOf("")};LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(10.dp)){item{OutlinedTextField(q,{q=it},label={Text(tr(lang,"Find a term","சொல்லைத் தேடுக"))},modifier=Modifier.fillMaxWidth())};items(data.terms.filter{q.isBlank() || matchesText(it.second,q)}){(g,_)->Heading(g.t("term",lang));Para(g.t("definition",lang));Para(g.t("example",lang));data.chapters.filter{data.linked(it).contains(g)}.forEach{c->Tile(c.t("title",lang)){go("chapter|"+c.str("id"))}}}}}
+                "glossary"->{var q by rememberSaveable{mutableStateOf("")};LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(10.dp)){item{OutlinedTextField(q,{q=it},label={Text(tr(lang,"Find a term","சொல்லைத் தேடுக"))},modifier=Modifier.fillMaxWidth())};items(data.terms.filter{q.isBlank() || matchesText(it.second,q)}){(g,_)->Heading(g.t("term",lang));Para(g.t("definition",lang));Para(g.t("example",lang));data.related[g.str("id")].orEmpty().forEach{c->Tile(c.t("title",lang)){go("chapter|"+c.str("id"))}}}}}
                 "teacher"->LazyColumn(contentPadding=PaddingValues(16.dp)){item{val t=data.root.obj("classroomLearningGuide");Heading(t.t("title",lang));Para(t.optInt("durationMinutes").toString()+tr(lang," minutes"," நிமிடங்கள்"));t.arr("steps").forEach{Para(bilingual(it,lang))};Para(t.t("safeguards",lang));t.arr("rubric").forEach{Para("${it.optInt("marks")} • ${it.t("criterion",lang)}")}}}
                 "cards" -> if(ch!=null) Flashcards(ch,data,lang)
                 "studio" -> Studio(data,lang,answers,::go)
@@ -232,8 +241,12 @@ class MainActivity:ComponentActivity(){
         if(i==active) {
             val next=nodes.getOrNull(i+1)
             Para(if(next==null) tr(l,"Connect this outcome to the starting point.","இம்முடிவைத் தொடக்கக் கருத்துடன் இணைக்கவும்.")
-                else tr(l,"How does this relate to ","இது எவ்வாறு தொடர்புடையது? ")+next.t("label",l)+"?")
-            Para(c.arr("sections").getOrNull(i)?.t("body",l).orEmpty())
+                else tr(l,"How does this relate to "+next.t("label","en")+"?",next.t("label","ta")+" என்ற கருத்துடன் இது எவ்வாறு தொடர்புடையது?"))
+            val previous=nodes.getOrNull(i-1)
+            if(previous!=null) Para(tr(l,"From","முந்தைய கருத்து")+" · "+previous.t("label",l))
+            Reveal(tr(l,"Apply to the chapter case","நிகழ்வில் பொருத்துக"),c.obj("caseStudy").t("scenario",l))
+            if(next!=null) TextButton(onClick={active=i+1}) { Text(tr(l,"Follow link","தொடர்பைப் பின்தொடர்க")+" → "+next.t("label",l)) }
+            else TextButton(onClick={active=0}) { Text(tr(l,"Start again","மீண்டும் தொடங்குக")) }
         }
     }
     Heading(tr(l,"Related terms","தொடர்புடைய சொற்கள்"))
@@ -341,7 +354,7 @@ class MainActivity:ComponentActivity(){
             Heading("${i+11}. $marks "+tr(l,"marks","மதிப்பெண்கள்"))
             Para(prompt.t("question",l))
             OutlinedTextField(value=written[i],onValueChange={value->written=written.copyOf().also{it[i]=value.take(5000)}},
-                readOnly=submitted,label={Text(tr(l,"Your answer","உங்கள் விடை"))},modifier=Modifier.fillMaxWidth())
+                readOnly=submitted,label={Text(tr(l,"Your answer","உங்கள் விடை")+" · "+written[i].length+"/5000")},modifier=Modifier.fillMaxWidth())
             if(submitted) {
                 Para(prompt.t("extendedModelAnswer",l).ifBlank{prompt.t("modelAnswer",l)})
                 data.root.arr("examMarkingGuide").first{it.optInt("marks")==marks}.arr("criteria").forEach{

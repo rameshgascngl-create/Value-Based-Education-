@@ -37,6 +37,7 @@ jobs:
             adb shell wm density 320
             adb shell cat /proc/meminfo | head -1
             ./gradlew connectedDebugAndroidTest
+            adb logcat -d -s ReadingAudit:I
             adb install -r app/build/outputs/apk/debug/app-debug.apk
             python3 tools/device_check.py
             adb logcat -d -s ReadingAudit:I

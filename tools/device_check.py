@@ -61,7 +61,16 @@ tap("தமிழ்")
 locate("1. சமூக")
 tap("Both")
 locate("1. Meaning")
-shell("input","swipe",1,660,510,665,330)
-time.sleep(1)
-locate("VALUE EDUCATION")
-print("Edge Back returned to home, enlarged text checks passed")
+assert shell("settings","get","secure","navigation_mode")=="2"
+for start,end,y,duration in [(719,370,520,180),(0,400,850,200),(710,180,800,280),(8,440,430,245)]:
+    print("Testing edge",start,end,y,duration)
+    shell("input","touchscreen","swipe",start,y,end,y,duration)
+    time.sleep(1)
+    texts=[node.get("text","") for node in screen().iter("node")]
+    if "VALUE EDUCATION" in texts:
+        print("Edge Back returned to home, enlarged text checks passed")
+        break
+else:
+    print(shell("wm","size"))
+    print([line for line in shell("dumpsys","activity","service","com.android.systemui/.SystemUIService").splitlines() if "edgeback" in line.lower() or "gestural" in line.lower() or "mIsEnabled" in line])
+    raise AssertionError("System gesture did not return to home")
