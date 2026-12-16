@@ -30,10 +30,18 @@ jobs:
           api-level: 30
           arch: x86_64
           disable-animations: true
-          script: ./gradlew connectedDebugAndroidTest
+          ram-size: 1536M
+          heap-size: 192M
+          script: |
+            adb shell wm size 720x1280
+            adb shell wm density 320
+            ./gradlew connectedDebugAndroidTest
+            adb shell dumpsys meminfo org.gasczoology.valueeducation || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: Android-reports
-          path: app/build/reports/
+          path: |
+            app/build/reports/
+            app/build/outputs/androidTest-results/
 

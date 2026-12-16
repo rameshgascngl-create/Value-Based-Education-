@@ -111,4 +111,82 @@ class SmokeTest {
         click("Clear study data")
         compose.onNodeWithText("Cancel").performClick()
     }
+
+    private fun englishHome() {
+        compose.waitUntil(30000) {
+            compose.onAllNodesWithText("VALUE EDUCATION").fetchSemanticsNodes().isNotEmpty()
+        }
+        compose.onNodeWithText("English").performClick()
+    }
+    private fun open(index:Int, text:String) {
+        compose.onNode(hasScrollToIndexAction()).performScrollToIndex(index)
+        compose.onNodeWithText(text).performScrollTo().performClick()
+    }
+    private fun pop() {
+        compose.runOnUiThread { compose.activity.onBackPressedDispatcher.onBackPressed() }
+        compose.waitForIdle()
+    }
+    @Test fun majorRoutes() {
+        englishHome()
+        for (label in listOf("Social reformers","Glossary","All assessment questions",
+                "Classroom guide","Marking guide and sources","Privacy and about","Constitutional literacy")) {
+            open(7,label)
+            compose.onNodeWithText("Back").assertExists()
+            pop()
+            compose.onNodeWithText("VALUE EDUCATION").assertExists()
+        }
+        open(2,"1. Social Justice")
+        open(7,"Unit review quiz")
+        pop()
+        open(1,"1. Meaning and Need for Social Justice")
+        open(6,"Revision and misconceptions")
+        pop()
+        compose.onNodeWithText("Bookmark").assertExists()
+    }
+
+    @Test fun allLessons() {
+        englishHome()
+        val units=compose.activity.assets.open("content.json").bufferedReader().use {
+            org.json.JSONObject(it.readText()).getJSONArray("units")
+        }
+        var count=0
+        for (i in 0 until units.length()) {
+            val unit=units.getJSONObject(i)
+            val unitTitle="${i+1}. "+unit.getJSONObject("title").getString("en")
+            open(2+i,unitTitle)
+            val chapters=unit.getJSONArray("chapters")
+            for (j in 0 until chapters.length()) {
+                val c=chapters.getJSONObject(j)
+                val title=c.getInt("number").toString()+". "+c.getJSONObject("title").getString("en")
+                open(j+1,title)
+                val sections=c.getJSONArray("sections")
+                for (mode in listOf("English","தமிழ்","Both")) {
+                    compose.onNodeWithText(mode).performClick()
+                    for (k in 0 until sections.length()) {
+                        val section=sections.getJSONObject(k)
+                        val body=section.getJSONObject("body")
+                        val en=body.getString("en")
+                        val ta=body.getString("ta")
+                        val expected=when(mode) {
+                            "English" -> en
+                            "தமிழ்" -> ta
+                            else -> en+"\n\n"+ta
+                        }
+                        compose.onNode(hasScrollToIndexAction()).performScrollToIndex(k+1)
+                        compose.onNodeWithTag(section.getString("id")).assertTextEquals(expected).assertIsDisplayed()
+                    }
+                    count++
+                }
+                compose.onNodeWithText("English").performClick()
+                if((c.optJSONArray("evidenceLabs")?.length() ?: 0) > 0) {
+                    open(sections.length()+1,"Evidence exercises")
+                    pop()
+                    compose.onNodeWithText(title).assertExists()
+                }
+                pop()
+            }
+            pop()
+        }
+        org.junit.Assert.assertEquals(90,count)
+    }
 }
