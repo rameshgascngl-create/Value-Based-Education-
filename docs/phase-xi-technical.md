@@ -12,7 +12,7 @@ Chapter completion, recent chapter, language and bookmarks keep the existing Sha
 
 Run python tools/validate_content.py, then ./gradlew :app:testDebugUnitTest :app:assembleDebug :app:lintDebug :app:assembleDebugAndroidTest and ./gradlew connectedDebugAndroidTest. The validator checks the Phase VII hash, stable keys, option uniqueness, ID links and marking totals. The JVM suite also loads the merged assets. Compose tests cover practice-paper submission, heading and action semantics, navigation, Tamil search and 504 chapter body comparisons.
 
-The workflow runs Android 11 at 720 × 1280 and density 320. The extra Python device check is for an isolated CI emulator only. It clears test data, requests gesture navigation, increases font scale, drives Android UI Automator, force-stops the app and checks saved state after a fresh launch. It uses an edge swipe. Check the actual workflow logs for results, sampled PSS, heap limit and loading duration. Samples are not continuous memory peaks or hardware benchmarks. No test certifies spoken TalkBack output.
+The workflow requests Android 14 on a Pixel 2 profile at 720 × 1280 and density 320. The gesture probe reads the actual override dimensions. The extra Python device check is for an isolated CI emulator only. It clears test data, requests gesture navigation, increases font scale, drives Android UI Automator, force-stops the app and checks saved state after a fresh launch. It uses an edge swipe. Check the actual workflow logs for results, sampled PSS, heap limit and loading duration. Samples are not continuous memory peaks or hardware benchmarks. No test certifies spoken TalkBack output.
 
 ## Lint decisions
 

@@ -27,7 +27,9 @@ jobs:
         run: sudo chmod 666 /dev/kvm
       - uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 30
+          api-level: 34
+          target: google_apis
+          profile: pixel_2
           arch: x86_64
           disable-animations: true
           ram-size: 1536M

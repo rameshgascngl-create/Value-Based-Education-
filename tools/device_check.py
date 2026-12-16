@@ -62,12 +62,15 @@ locate("1. சமூக")
 tap("Both")
 locate("1. Meaning")
 assert shell("settings","get","secure","navigation_mode")=="2"
-for start,end,y,duration in [(719,370,520,180),(0,400,850,200),(710,180,800,280),(8,440,430,245)]:
+size=shell("wm","size")
+print(size)
+width,height=map(int,re.findall(r"(\d+)x(\d+)",size)[-1])
+for start,end,y,duration in [(width-2,width//2,height//2,190),(0,width//2,height//3,220),(width-9,width//3,height*2//3,310),(8,width*2//3,height//2,250)]:
     print("Testing edge",start,end,y,duration)
     shell("input","touchscreen","swipe",start,y,end,y,duration)
     time.sleep(1)
     texts=[node.get("text","") for node in screen().iter("node")]
-    if "VALUE EDUCATION" in texts:
+    if any(v.startswith("VALUE EDUCATION") for v in texts):
         print("Edge Back returned to home, enlarged text checks passed")
         break
 else:
