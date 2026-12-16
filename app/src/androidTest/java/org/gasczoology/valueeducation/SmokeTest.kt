@@ -141,7 +141,24 @@ class SmokeTest {
         open(1,"1. Meaning and Need for Social Justice")
         open(6,"Revision and misconceptions")
         pop()
+        compose.onNode(hasScrollToIndexAction()).performScrollToIndex(0)
         compose.onNodeWithText("Bookmark").assertExists()
+        open(6,"Next chapter · Parameters and Indicators of Social Justice")
+        compose.onNode(hasScrollToIndexAction()).performScrollToIndex(0)
+        compose.onNodeWithText("2. Parameters and Indicators of Social Justice").assertExists()
+        pop()
+        compose.onNode(hasScrollToIndexAction()).performScrollToIndex(0)
+        compose.onNodeWithText("1. Meaning and Need for Social Justice").assertExists()
+        pop()
+        pop()
+        open(1,"Continue reading · Meaning and Need for Social Justice")
+        compose.onNodeWithText("Bookmark").performClick()
+        pop()
+        open(1,"Bookmarks")
+        open(0,"Remove bookmark")
+        compose.onNodeWithText("No bookmarks yet.").assertExists()
+        pop()
+        compose.onNodeWithText("VALUE EDUCATION").assertExists()
     }
 
     @Test fun allLessons() {
@@ -149,6 +166,8 @@ class SmokeTest {
         val units=compose.activity.assets.open("content.json").bufferedReader().use {
             org.json.JSONObject(it.readText()).getJSONArray("units")
         }
+        val started=android.os.SystemClock.elapsedRealtime()
+        var maxPss=0
         var count=0
         for (i in 0 until units.length()) {
             val unit=units.getJSONObject(i)
@@ -175,18 +194,21 @@ class SmokeTest {
                         compose.onNode(hasScrollToIndexAction()).performScrollToIndex(k+1)
                         compose.onNodeWithTag(section.getString("id")).assertTextEquals(expected).assertIsDisplayed()
                     }
+                    maxPss=maxOf(maxPss,android.os.Debug.getPss().toInt())
                     count++
                 }
                 compose.onNodeWithText("English").performClick()
                 if((c.optJSONArray("evidenceLabs")?.length() ?: 0) > 0) {
                     open(sections.length()+1,"Evidence exercises")
                     pop()
+                    compose.onNode(hasScrollToIndexAction()).performScrollToIndex(0)
                     compose.onNodeWithText(title).assertExists()
                 }
                 pop()
             }
             pop()
         }
+        android.util.Log.i("ReadingAudit","modes=$count elapsedMs=${android.os.SystemClock.elapsedRealtime()-started} sampledPssKiB=$maxPss heapLimit=${Runtime.getRuntime().maxMemory()}")
         org.junit.Assert.assertEquals(90,count)
     }
 }
