@@ -1,0 +1,12 @@
+{
+  "units": 5,
+  "chapters": 30,
+  "questions": 175,
+  "unique_ids": 945,
+  "bilingual_fields": 2865,
+  "glossary": 153,
+  "case_studies": 60,
+  "decision_labs": 30,
+  "evidence_labs": 4,
+  "sha256": "c2a9c6ef8fc130e8483096295e42dc6bce11ec49b8204f7bbd0fc69c27d3aa12"
+}
