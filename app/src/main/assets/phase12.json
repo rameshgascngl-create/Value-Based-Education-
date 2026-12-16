@@ -899,8 +899,958 @@
         "en": "Misleading manipulation or omission of research materials, data or results. Compare with Fabrication Inventing data or results and recording or reporting them as genuine.",
         "ta": "ஆய்வுப் பொருட்கள், தரவுகள் அல்லது முடிவுகளைத் தவறாக வழிநடத்தும் வகையில் மாற்றுதல் அல்லது நீக்குதல். இதனுடன் ஒப்பிடுக போலித் தரவு உருவாக்குதல் இல்லாத தரவு அல்லது முடிவுகளை உருவாக்கி உண்மையானவைபோல் பதிவுசெய்தல் அல்லது அறிவித்தல்."
       }
+    },
+    "ve-ch01-xi-4": {
+      "id": "ve-ch01-xi-4",
+      "question": {
+        "en": "A college library closes at 3 pm. Some commuting students must catch the only available bus immediately after class, so they can use the library only during scheduled classes. The librarian has limited staff.\n\nProposed response: “Keep hours fixed because every student faces the same schedule.” What does this overlook?",
+        "ta": "கல்லூரி நூலகம் பிற்பகல் மூன்று மணிக்கு மூடப்படுகிறது. வகுப்பு முடிந்தவுடன் புறப்படும் ஒரே பேருந்தைப் பிடிக்க வேண்டிய சில மாணவர்களுக்கு வகுப்பு நேரத்தில்தான் நூலகத்தைப் பயன்படுத்த முடிகிறது. நூலகப் பணியாளர்களின் எண்ணிக்கையும் குறைவு.\n\nமுன்மொழிவு: “அனைவருக்கும் ஒரே நேரம் என்பதால் அட்டவணையை மாற்றாமல் வைத்திருத்தல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Library shelving costs",
+          "ta": "நூல் அடுக்குச் செலவு"
+        },
+        {
+          "en": "Book replacement rates",
+          "ta": "நூல் மாற்று விகிதம்"
+        },
+        {
+          "en": "Annual procurement dates",
+          "ta": "ஆண்டு கொள்முதல் தேதிகள்"
+        },
+        {
+          "en": "Differences in travel constraints",
+          "ta": "பயணக் கட்டுப்பாடுகளில் வேறுபாடு"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "A common schedule may affect students differently. It balances fair access with staffing constraints and measures actual benefit.",
+        "ta": "ஒரே நேர அட்டவணை மாணவர்களை வெவ்வேறு விதமாகப் பாதிக்கலாம். பணியாளர் பற்றாக்குறையைக் கருத்தில் கொண்டே நியாயமான பயன்பாட்டு வாய்ப்பை ஏற்படுத்தி, அதன் பயனை அளவிடுகிறது."
+      }
+    },
+    "ve-ch02-xi-4": {
+      "id": "ve-ch02-xi-4",
+      "question": {
+        "en": "Campus A awards 80 of 200 applicants; campus B awards 60 of 100. A report praises A for awarding more scholarships.\n\nProposed response: “Rank only by number of awards.” What does this overlook?",
+        "ta": "A வளாகத்தில் விண்ணப்பித்த 200 பேரில் 80 பேருக்கும் B வளாகத்தில் 100 பேரில் 60 பேருக்கும் உதவித்தொகை கிடைக்கிறது. அதிக உதவித்தொகை வழங்கியதாக A வளாகத்தை அறிக்கை பாராட்டுகிறது.\n\nமுன்மொழிவு: “வழங்கப்பட்ட உதவித்தொகை எண்ணிக்கையால் மட்டும் தரவரிசைப்படுத்துதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Order of the awards ceremony",
+          "ta": "பரிசளிப்பு வரிசை"
+        },
+        {
+          "en": "Number applying in each group",
+          "ta": "ஒவ்வொரு குழுவிலும் விண்ணப்பித்தோர் எண்ணிக்கை"
+        },
+        {
+          "en": "Number of awards announced on stage",
+          "ta": "மேடையில் அறிவித்த விருதுகளின் எண்ணிக்கை"
+        },
+        {
+          "en": "Number of panel meetings",
+          "ta": "குழுக் கூட்ட எண்ணிக்கை"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "It overlooks different applicant totals. A awards more in number, but B has a higher award rate. Neither measure alone establishes fairness.",
+        "ta": "விண்ணப்பதாரர்களின் மாறுபட்ட மொத்த எண்ணிக்கையைப் புறக்கணிக்கிறது. A அதிக எண்ணிக்கையில் வழங்குகிறது; B இன் வழங்கல் விகிதம் அதிகம். எந்த அளவீடும் தனித்து நியாயத்தை நிரூபிக்காது."
+      }
+    },
+    "ve-ch03-xi-4": {
+      "id": "ve-ch03-xi-4",
+      "question": {
+        "en": "An internship requires costly daily travel. Several eligible students decline. You are advising the college committee.\n\nProposed response: “Keep the rule unchanged because it applies to all.” What does this overlook?",
+        "ta": "தொழிற்பயிற்சிக்குத் தினமும் அதிகப் பயணச் செலவு ஏற்படுகிறது. தகுதியுள்ள சில மாணவர்கள் பங்கேற்க மறுக்கின்றனர். கல்லூரிக் குழுவுக்கு நீங்கள் ஆலோசனை வழங்குகிறீர்கள்.\n\nமுன்மொழிவு: “அனைவருக்கும் ஒரே விதி என்பதால் மாற்றாமல் வைத்திருத்தல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Names of earlier employers",
+          "ta": "முந்தைய நிறுவனப் பெயர்கள்"
+        },
+        {
+          "en": "Order of the training modules",
+          "ta": "பயிற்சிப் பகுதிகளின் வரிசை"
+        },
+        {
+          "en": "Differences in ability to pay",
+          "ta": "செலவை ஏற்கும் திறனில் வேறுபாடு"
+        },
+        {
+          "en": "Duration of the awards function",
+          "ta": "பரிசளிப்பு நேரம்"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Identical rules can preserve unequal access. Check whether travel is essential. This addresses the barrier while preserving learning outcomes.",
+        "ta": "ஒரே விதி சமமற்ற அணுகலைத் தொடரச் செய்யலாம். பயணம் அவசியமா என ஆராய்க. கற்றல் இலக்குகளைப் பேணியபடியே தடையை நீக்குகிறது."
+      }
+    },
+    "ve-ch04-xi-4": {
+      "id": "ve-ch04-xi-4",
+      "question": {
+        "en": "A student reports that peers refuse to share a study table after learning the student's caste. The tutor has not independently verified the details.\n\nProposed response: “Transfer the reporting student permanently to another group without consultation.” What does this overlook?",
+        "ta": "ஒரு மாணவரின் சாதியை அறிந்த பிறகு சக மாணவர்கள் ஒரே மேசையில் அமர்ந்து படிக்க மறுப்பதாக அவர் தெரிவிக்கிறார். ஆசிரியர் இன்னும் விவரங்களைத் தனியாக உறுதிப்படுத்தவில்லை.\n\nமுன்மொழிவு: “மாணவரிடம் ஆலோசிக்காமல் நிரந்தரமாக வேறு குழுவுக்கு மாற்றுதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Responsibility for the exclusion",
+          "ta": "விலக்கலுக்கான பொறுப்பு"
+        },
+        {
+          "en": "Average size of other groups",
+          "ta": "பிற குழுக்களின் சராசரி அளவு"
+        },
+        {
+          "en": "Frequency of room bookings",
+          "ta": "அறை முன்பதிவு எண்ணிக்கை"
+        },
+        {
+          "en": "Cost of additional materials",
+          "ta": "கூடுதல் பொருள் செலவு"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "It may shift the burden to the excluded person and leave the cause unaddressed. This takes the complaint seriously without prejudging the facts.",
+        "ta": "விலக்கப்பட்டவரின் மீதே சுமையைச் சுமத்தி காரணத்தைத் தீர்க்காமல் விடலாம். உண்மைகளை முன்கூட்டியே தீர்மானிக்காமல் புகாரை உரிய கவனத்துடன் கையாள்கிறது."
+      }
+    },
+    "ve-ch05-xi-4": {
+      "id": "ve-ch05-xi-4",
+      "question": {
+        "en": "In a mixed student team, women repeatedly take notes while men present results. The team says the arrangement is efficient.\n\nProposed response: “Keep roles fixed because the work is completed on time.” What does this overlook?",
+        "ta": "மாணவ மாணவியர் இணைந்த குழுவில் மாணவியர் தொடர்ந்து குறிப்பெடுக்கிறார்கள்; மாணவர்கள் முடிவுகளை முன்வைக்கிறார்கள். இது செயல்திறன் மிக்க ஏற்பாடு என்று குழு கூறுகிறது.\n\nமுன்மொழிவு: “பணி நேரத்தில் முடிவதால் பொறுப்புகளை மாற்றாமல் வைத்திருத்தல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Who gets to practise leadership",
+          "ta": "தலைமைப் பயிற்சி யாருக்குக் கிடைக்கிறது"
+        },
+        {
+          "en": "How soon the group finished its work",
+          "ta": "குழு எவ்வளவு விரைவாகப் பணியை முடித்தது"
+        },
+        {
+          "en": "How many tasks were completed",
+          "ta": "எத்தனை பணிகள் முடிந்தன"
+        },
+        {
+          "en": "Whether the deadline was met",
+          "ta": "காலக்கெடு பேணப்பட்டதா"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Efficiency alone does not establish equal learning opportunity. All members can develop both leadership and supporting skills.",
+        "ta": "செயல்திறன் மட்டும் சமமான கற்றல் வாய்ப்பை உறுதிசெய்யாது. அனைவரும் தலைமை மற்றும் துணைப் பணித் திறன்களை வளர்த்துக்கொள்ள முடியும்."
+      }
+    },
+    "ve-ch06-xi-4": {
+      "id": "ve-ch06-xi-4",
+      "question": {
+        "en": "A student poster attributes all improvements in women's education to one reformer. Other groups and institutions are absent.\n\nProposed response: “Add more praise without checking dates or sources.” What does this overlook?",
+        "ta": "பெண்கள் கல்வியில் ஏற்பட்ட அனைத்து முன்னேற்றங்களுக்கும் ஒரே சீர்திருத்தவாதியே காரணம் என்று மாணவர் சுவரொட்டி கூறுகிறது. பிற குழுக்களும் நிறுவனங்களும் இடம்பெறவில்லை.\n\nமுன்மொழிவு: “தேதிகளையும் ஆதாரங்களையும் சரிபார்க்காமல் மேலும் பாராட்டுகளைச் சேர்த்தல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Evidence linking action to change",
+          "ta": "செயலையும் மாற்றத்தையும் இணைக்கும் சான்று"
+        },
+        {
+          "en": "Public interest in the commemorative event",
+          "ta": "நினைவு நிகழ்ச்சியில் மக்களின் ஆர்வம்"
+        },
+        {
+          "en": "Length of the tribute",
+          "ta": "பாராட்டுரையின் நீளம்"
+        },
+        {
+          "en": "Size of the audience",
+          "ta": "பார்வையாளர் எண்ணிக்கை"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Praise does not establish historical causation. Reform is a historical process involving intersecting movements and institutions.",
+        "ta": "பாராட்டு வரலாற்றுக் காரணத்தை நிரூபிக்காது. சீர்திருத்தம் பல இயக்கங்களும் நிறுவனங்களும் இணையும் வரலாற்றுச் செயல்முறை."
+      }
+    },
+    "ve-ch07-xi-4": {
+      "id": "ve-ch07-xi-4",
+      "question": {
+        "en": "A student breaks a laboratory rule. A supervisor proposes displaying the student's photograph with a humiliating caption.\n\nProposed response: “Publish the photograph to maximise deterrence.” What does this overlook?",
+        "ta": "ஒரு மாணவர் ஆய்வக விதியை மீறுகிறார். அவமானப்படுத்தும் வாசகத்துடன் அவரது படத்தைப் பொதுவில் வைக்க மேற்பார்வையாளர் முன்மொழிகிறார்.\n\nமுன்மொழிவு: “பிறரைத் தடுக்க மாணவரின் படத்தை வெளியிடுதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Audience size for the notice",
+          "ta": "அறிவிப்பைப் பார்ப்போர் எண்ணிக்கை"
+        },
+        {
+          "en": "Quality of the photograph",
+          "ta": "புகைப்படத்தின் தரம்"
+        },
+        {
+          "en": "Dignity during discipline",
+          "ta": "ஒழுங்கு நடவடிக்கையில் கண்ணியம்"
+        },
+        {
+          "en": "Visibility of the rule",
+          "ta": "விதி கண்ணில் படும் விதம்"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Deterrence does not automatically justify degrading treatment. Accountability and human dignity can coexist.",
+        "ta": "பிறரைத் தடுக்கும் நோக்கம் இழிவான நடத்தையைத் தானாக நியாயப்படுத்தாது. பொறுப்புக்கூறலும் மனிதக் கண்ணியமும் இணைந்து நிலவ முடியும்."
+      }
+    },
+    "ve-ch08-xi-4": {
+      "id": "ve-ch08-xi-4",
+      "question": {
+        "en": "A college plans a new attendance policy. It invites student views after the final decision has been signed.\n\nProposed response: “Count attendance at the consultation as proof of agreement.” What does this overlook?",
+        "ta": "கல்லூரி புதிய வருகைப்பதிவுக் கொள்கையைத் திட்டமிடுகிறது. இறுதி முடிவில் கையொப்பமிட்ட பின்னரே மாணவர் கருத்துகளைக் கேட்கிறது.\n\nமுன்மொழிவு: “ஆலோசனையில் கலந்து கொண்டோரின் எண்ணிக்கையை ஒப்புதலுக்குச் சான்றாகக் கருதுதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Time spent organising the meeting",
+          "ta": "கூட்டத்தை ஏற்பாடு செய்யச் செலவிட்ட நேரம்"
+        },
+        {
+          "en": "Morning versus evening sessions",
+          "ta": "காலை மாலை அமர்வுகள்"
+        },
+        {
+          "en": "Online versus paper invitations",
+          "ta": "இணைய, காகித அழைப்புகள்"
+        },
+        {
+          "en": "Attendance versus influence",
+          "ta": "வருகைக்கும் செல்வாக்குக்கும் வேறுபாடு"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Attendance is not agreement or influence. Meaningful participation requires a realistic chance to influence decisions.",
+        "ta": "கலந்துகொள்வது ஒப்புதலையோ தாக்கத்தையோ குறிக்காது. பொருளுள்ள பங்கேற்புக்கு முடிவுகளில் தாக்கம் செலுத்தும் உண்மையான வாய்ப்பு தேவை."
+      }
+    },
+    "ve-ch09-xi-4": {
+      "id": "ve-ch09-xi-4",
+      "question": {
+        "en": "A student claims a State institution denied a benefit in violation of a Fundamental Right. Friends say only the Supreme Court can hear the matter.\n\nProposed response: “Assume every complaint must go directly to the Supreme Court.” What does this overlook?",
+        "ta": "அரசு நிறுவனம் அடிப்படை உரிமையை மீறி ஒரு பயனை மறுத்ததாக மாணவர் கூறுகிறார். உச்சநீதிமன்றத்தை மட்டுமே அணுகலாம் என நண்பர்கள் கூறுகின்றனர்.\n\nமுன்மொழிவு: “ஒவ்வொரு புகாரையும் நேரடியாக உச்சநீதிமன்றத்தில்தான் அளிக்க வேண்டும் எனக் கருதுதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Popularity of a complaint",
+          "ta": "புகாருக்கான மக்கள் ஆதரவு"
+        },
+        {
+          "en": "Other available remedies",
+          "ta": "பிற தீர்வு வழிகள்"
+        },
+        {
+          "en": "Publicity for the dispute",
+          "ta": "விவகாரத்துக்குக் கிடைத்த விளம்பரம்"
+        },
+        {
+          "en": "Size of the audience",
+          "ta": "பார்வையாளர் அளவு"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "This overlooks High Court writ jurisdiction and other remedies. Articles 32 and 226 have distinct scopes; facts and procedure matter.",
+        "ta": "உயர்நீதிமன்றப் பேராணை அதிகாரத்தையும் பிற தீர்வுகளையும் இது புறக்கணிக்கிறது. 32, 226ஆம் உறுப்புகளின் அதிகார வரம்புகள் வேறுபடுகின்றன; உண்மைகளும் நடைமுறையும் முக்கியம்."
+      }
+    },
+    "ve-ch10-xi-4": {
+      "id": "ve-ch10-xi-4",
+      "question": {
+        "en": "An adult student privately reports harassment and fears retaliation. A class representative asks you to help.\n\nProposed response: “Post the allegation in the class group to gather support.” What does this overlook?",
+        "ta": "வயதுவந்த மாணவர் ஒருவர் தனிப்பட்ட முறையில் பாலியல் தொல்லை குறித்து தெரிவித்து பழிவாங்கப்படுவோமோ என அஞ்சுகிறார். வகுப்புப் பிரதிநிதி உதவுமாறு உங்களிடம் கேட்கிறார்.\n\nமுன்மொழிவு: “ஆதரவு பெற வகுப்புக் குழுவில் குற்றச்சாட்டைப் பதிவிடுதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Speed of collecting reactions",
+          "ta": "பதில்கள் கிடைக்கும் வேகம்"
+        },
+        {
+          "en": "Risk of exposing private details",
+          "ta": "தனிப்பட்ட விவரங்கள் வெளியாகும் ஆபத்து"
+        },
+        {
+          "en": "Number of active group members",
+          "ta": "செயலில் உள்ள உறுப்பினர் எண்ணிக்கை"
+        },
+        {
+          "en": "Choice of messaging platform",
+          "ta": "செய்தித் தளத் தேர்வு"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Public disclosure may expose the student and undermine privacy and a fair process. This respects agency and safety while allowing appropriate action. Explain any limits to confidentiality.",
+        "ta": "பொதுவில் வெளியிடுதல் மாணவரின் தனியுரிமையையும் நியாயமான நடைமுறையையும் பாதிக்கலாம். இது தன்னாட்சியையும் பாதுகாப்பையும் மதித்து உரிய நடவடிக்கைக்கு வழிவகுக்கும். தகவல் ரகசியத்திற்கான வரம்புகளையும் விளக்குக."
+      }
+    },
+    "ve-ch11-xi-4": {
+      "id": "ve-ch11-xi-4",
+      "question": {
+        "en": "A school plans a playground redesign without asking children who use it.\n\nProposed response: “Let children decide all construction and safety requirements.” What does this overlook?",
+        "ta": "விளையாட்டு மைதானத்தை மாற்றியமைக்கத் திட்டமிடும் பள்ளி அதைப் பயன்படுத்தும் குழந்தைகளின் கருத்தைக் கேட்கவில்லை.\n\nமுன்மொழிவு: “கட்டுமானம், பாதுகாப்பு உள்ளிட்ட அனைத்தையும் குழந்தைகளே தீர்மானிக்க அனுமதித்தல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Children’s interest in design",
+          "ta": "வடிவமைப்பில் குழந்தைகளின் ஆர்வம்"
+        },
+        {
+          "en": "Number of drawings submitted",
+          "ta": "தரப்பட்ட வரைபட எண்ணிக்கை"
+        },
+        {
+          "en": "Popularity of suggested games",
+          "ta": "பரிந்துரைத்த விளையாட்டுகளின் புகழ்"
+        },
+        {
+          "en": "Adult responsibility for safety",
+          "ta": "பாதுகாப்பில் பெரியவர் பொறுப்பு"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Participation does not transfer adult responsibility to children. Children's views matter alongside adult safeguarding responsibilities.",
+        "ta": "பங்கேற்பு என்பது பெரியவர்களின் பொறுப்பைக் குழந்தைகளிடம் மாற்றுவதல்ல. பெரியவர்களின் பாதுகாப்புப் பொறுப்புடன் குழந்தைகளின் கருத்துகளும் முக்கியம்."
+      }
+    },
+    "ve-ch12-xi-4": {
+      "id": "ve-ch12-xi-4",
+      "question": {
+        "en": "A public information desk offers a form in one language only. Some residents cannot understand the instructions.\n\nProposed response: “Assume everyone can learn the form language immediately.” What does this overlook?",
+        "ta": "பொதுத் தகவல் மையத்தில் ஒரே மொழியில் படிவம் வழங்கப்படுகிறது. சில குடியிருப்பாளர்களுக்கு அறிவுறுத்தல்கள் புரியவில்லை.\n\nமுன்மொழிவு: “அனைவரும் உடனடியாகப் படிவ மொழியைக் கற்றுக்கொள்ள முடியும் எனக் கருதுதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Future course preferences",
+          "ta": "எதிர்காலப் பாட விருப்பங்கள்"
+        },
+        {
+          "en": "Yearly printing costs",
+          "ta": "ஆண்டு அச்சுச் செலவு"
+        },
+        {
+          "en": "Form submission totals",
+          "ta": "சமர்ப்பித்த படிவ எண்ணிக்கை"
+        },
+        {
+          "en": "Current language barriers",
+          "ta": "தற்போதைய மொழித் தடைகள்"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "This overlooks actual communication barriers. Access improves without requiring people to abandon their linguistic identity.",
+        "ta": "நடைமுறைத் தகவல்தொடர்புத் தடைகளை இது புறக்கணிக்கிறது. மொழி அடையாளத்தைக் கைவிட வேண்டிய கட்டாயமின்றி அணுகல் மேம்படுகிறது."
+      }
+    },
+    "ve-ch13-xi-4": {
+      "id": "ve-ch13-xi-4",
+      "question": {
+        "en": "A student using a screen reader receives an image-only examination practice PDF.\n\nProposed response: “Offer a shorter paper with unrelated questions.” What does this overlook?",
+        "ta": "திரைவாசிப்பானைப் பயன்படுத்தும் மாணவருக்குப் படங்கள் மட்டுமே உள்ள தேர்வுப் பயிற்சி PDF வழங்கப்படுகிறது.\n\nமுன்மொழிவு: “தொடர்பற்ற வினாக்களுடன் சுருக்கமான வினாத்தாளை வழங்குதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Number of pages printed",
+          "ta": "அச்சிட்ட பக்க எண்ணிக்கை"
+        },
+        {
+          "en": "Time spent distributing papers",
+          "ta": "தாள் வழங்கும் நேரம்"
+        },
+        {
+          "en": "Comparable learning outcomes",
+          "ta": "ஒப்பிடத்தக்க கற்றல் விளைவுகள்"
+        },
+        {
+          "en": "Order of examination rooms",
+          "ta": "தேர்வு அறைகளின் வரிசை"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "It may change the intended learning outcomes. It provides access to the same learning content.",
+        "ta": "மதிப்பிட வேண்டிய கற்றல் விளைவுகளை மாற்றிவிடலாம். அதே கற்றல் உள்ளடக்கத்தைப் பயன்படுத்த வாய்ப்பளிக்கிறது."
+      }
+    },
+    "ve-ch14-xi-4": {
+      "id": "ve-ch14-xi-4",
+      "question": {
+        "en": "After a confidential reporting system begins, reported bullying incidents rise from 12 to 24.\n\nProposed response: “Declare bullying has exactly doubled.” What does this overlook?",
+        "ta": "ரகசியப் புகார் முறை தொடங்கிய பிறகு மாணவர் துன்புறுத்தல் பற்றிய புகார்கள் 12 இலிருந்து 24 ஆக உயர்கின்றன.\n\nமுன்மொழிவு: “துன்புறுத்தல் சரியாக இரட்டிப்பானதாக அறிவித்தல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Report length versus file size",
+          "ta": "அறிக்கை நீளமும் கோப்பு அளவும்"
+        },
+        {
+          "en": "Dates versus calendar weeks",
+          "ta": "தேதிகளும் வாரங்களும்"
+        },
+        {
+          "en": "Reporting versus occurrence",
+          "ta": "பதிவுக்கும் நிகழ்வுக்கும் வேறுபாடு"
+        },
+        {
+          "en": "Names versus reference numbers",
+          "ta": "பெயர்களும் குறிப்பு எண்களும்"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Reports and actual incidence are not identical. More reports may reflect better detection rather than more incidents.",
+        "ta": "புகார்களும் உண்மையான நிகழ்வுகளும் ஒன்றல்ல. அதிகப் புகார்கள் நிகழ்வுகள் அதிகரித்ததைவிட சிறப்பாகக் கண்டறியப்படுவதைக் குறிக்கலாம்."
+      }
+    },
+    "ve-ch15-xi-4": {
+      "id": "ve-ch15-xi-4",
+      "question": {
+        "en": "A classmate discloses difficulty controlling alcohol use and asks for help.\n\nProposed response: “Demand a promise to stop immediately without considering medical risk.” What does this overlook?",
+        "ta": "மது அருந்துவதைக் கட்டுப்படுத்த முடியாமல் இருப்பதாகச் சக மாணவர் தெரிவித்து உதவி கோருகிறார்.\n\nமுன்மொழிவு: “மருத்துவ அபாயத்தைக் கருத்தில் கொள்ளாமல் உடனே நிறுத்துவதாக உறுதிமொழி கோருதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Wording of the pledge",
+          "ta": "உறுதிமொழியின் சொற்கள்"
+        },
+        {
+          "en": "Number of witnesses",
+          "ta": "சாட்சிகளின் எண்ணிக்கை"
+        },
+        {
+          "en": "Need for qualified assessment",
+          "ta": "தகுதியானவரின் மதிப்பீட்டுத் தேவை"
+        },
+        {
+          "en": "Support for publicising a written pledge",
+          "ta": "எழுதிய உறுதிமொழியை வெளியிடுவதற்கான ஆதரவு"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "A promise is not treatment; abrupt cessation can be dangerous in some cases of dependence. Support and professional care address harm without treating dependence as a moral failure.",
+        "ta": "உறுதிமொழி சிகிச்சையல்ல; சில சார்புநிலைகளில் திடீரென நிறுத்துவது ஆபத்தாகலாம். சார்புநிலையை அறநெறித் தோல்வியாகக் கருதாமல் ஆதரவும் மருத்துவ உதவியும் தீங்கைக் கையாள்கின்றன."
+      }
+    },
+    "ve-ch16-xi-4": {
+      "id": "ve-ch16-xi-4",
+      "question": {
+        "en": "A household qualifies for a benefit but cannot afford repeated trips to the application office.\n\nProposed response: “Treat all non-applicants as ineligible.” What does this overlook?",
+        "ta": "நலத்திட்டப் பயனுக்குத் தகுதியுள்ள குடும்பத்தால் விண்ணப்ப அலுவலகத்திற்குப் பலமுறை சென்று வரச் செலவிட முடியவில்லை.\n\nமுன்மொழிவு: “விண்ணப்பிக்காத அனைவரையும் தகுதியற்றவர்களாகக் கருதுதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Order of approved names",
+          "ta": "ஒப்புதல் பட்டியல் வரிசை"
+        },
+        {
+          "en": "Number of approved forms",
+          "ta": "ஏற்ற படிவ எண்ணிக்கை"
+        },
+        {
+          "en": "Barriers to applying",
+          "ta": "விண்ணப்பிப்பதில் தடைகள்"
+        },
+        {
+          "en": "Date of award publication",
+          "ta": "அறிவிப்பு வெளியான தேதி"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Non-participation may reflect barriers rather than ineligibility. It addresses transaction costs that block effective access.",
+        "ta": "பங்கேற்காமை தகுதியின்மையைவிட தடைகளைக் குறிக்கலாம். உரிய பயனைப் பெறத் தடையாகும் நடைமுறைச் செலவுகளைக் குறைக்கிறது."
+      }
+    },
+    "ve-ch17-xi-4": {
+      "id": "ve-ch17-xi-4",
+      "question": {
+        "en": "A graduate works two hours daily and wants additional paid work. A survey classifies the graduate as employed under its stated criteria.\n\nProposed response: “Automatically classify every part-time worker as unemployed.” What does this overlook?",
+        "ta": "ஒரு பட்டதாரி தினமும் இரண்டு மணி நேரம் வேலை செய்து மேலும் ஊதிய வேலை விரும்புகிறார். ஆய்வின் குறிப்பிடப்பட்ட அளவுகோலின்படி அவர் வேலை செய்பவராக வகைப்படுத்தப்படுகிறார்.\n\nமுன்மொழிவு: “பகுதிநேரப் பணியாளர்கள் அனைவரையும் வேலையற்றவர்களாக வகைப்படுத்துதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Hours versus employment status",
+          "ta": "வேலை நேரமும் வேலை நிலையும்"
+        },
+        {
+          "en": "Wages versus household costs",
+          "ta": "ஊதியமும் குடும்பச் செலவும்"
+        },
+        {
+          "en": "Location versus travel time",
+          "ta": "இடமும் பயண நேரமும்"
+        },
+        {
+          "en": "Training versus experience",
+          "ta": "பயிற்சியும் அனுபவமும்"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Part-time work is not identical to unemployment. Employment status alone may conceal time-related underemployment.",
+        "ta": "பகுதிநேர வேலை வேலையின்மைக்குச் சமமல்ல. வேலை நிலை மட்டும் நேரம் சார்ந்த போதாமையான வேலைவாய்ப்பை மறைக்கலாம்."
+      }
+    },
+    "ve-ch18-xi-4": {
+      "id": "ve-ch18-xi-4",
+      "question": {
+        "en": "A forwarded message alleges that members of a religious community intend to disrupt a public event. No independent evidence is supplied.\n\nProposed response: “Forward with a warning saying it might be false.” What does this overlook?",
+        "ta": "ஒரு மதச் சமூகத்தைச் சேர்ந்தவர்கள் பொது நிகழ்ச்சியைச் சீர்குலைக்க இருப்பதாகப் பகிரப்பட்ட செய்தி கூறுகிறது. தனித்த ஆதாரம் எதுவும் இல்லை.\n\nமுன்மொழிவு: “பொய்யாக இருக்கலாம் என்ற எச்சரிக்கையுடன் மீளப் பகிர்தல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Further spread of the rumour",
+          "ta": "வதந்தி மேலும் பரவுதல்"
+        },
+        {
+          "en": "Shorter reading time",
+          "ta": "குறைந்த வாசிப்பு நேரம்"
+        },
+        {
+          "en": "Loss of original formatting",
+          "ta": "மூல வடிவம் மாறுதல்"
+        },
+        {
+          "en": "Reduced message length",
+          "ta": "செய்தி நீளம் குறைதல்"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Even a warning can amplify an unverified allegation. This reduces amplification and prioritises lawful safety measures.",
+        "ta": "எச்சரிக்கைகூட உறுதிப்படுத்தப்படாத குற்றச்சாட்டைப் பரப்பலாம். இது வதந்திப் பரவலைக் குறைத்து சட்டப்படியான பாதுகாப்புக்கு முன்னுரிமை அளிக்கிறது."
+      }
+    },
+    "ve-ch19-xi-4": {
+      "id": "ve-ch19-xi-4",
+      "question": {
+        "en": "A civic group proposes a flood-relief plan. Some members support it for religious reasons and others for humanitarian reasons.\n\nProposed response: “Exclude all members who express religious motivations.” What does this overlook?",
+        "ta": "குடிமை அமைப்பு வெள்ள நிவாரணத் திட்டத்தை முன்வைக்கிறது. சிலர் மத அடிப்படையிலும் மற்றவர்கள் மனிதநேய அடிப்படையிலும் ஆதரிக்கிறார்கள்.\n\nமுன்மொழிவு: “மத அடிப்படை உந்துதலைத் தெரிவிக்கும் அனைவரையும் விலக்குதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Venue capacity versus turnout",
+          "ta": "அரங்கு அளவும் வருகையும்"
+        },
+        {
+          "en": "Meeting time versus duration",
+          "ta": "கூட்டம் தொடங்கும் நேரமும் நீளமும்"
+        },
+        {
+          "en": "Budget versus total spending",
+          "ta": "வரவுசெலவுத் திட்டமும் செலவும்"
+        },
+        {
+          "en": "Belief versus fair civic conduct",
+          "ta": "நம்பிக்கையும் நியாயமான பொதுச் செயல்பாடும்"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Personal belief is not by itself a reason to exclude civic participation. Different personal motivations can coexist with equal civic treatment.",
+        "ta": "தனிப்பட்ட நம்பிக்கை மட்டும் குடிமைப் பங்கேற்பிலிருந்து விலக்கக் காரணமல்ல. வெவ்வேறு தனிப்பட்ட உந்துதல்கள் சமமான குடிமை அணுகுமுறையுடன் இணைந்து நிலவலாம்."
+      }
+    },
+    "ve-ch20-xi-4": {
+      "id": "ve-ch20-xi-4",
+      "question": {
+        "en": "A campus newsletter publishes an incorrect event venue and learns of the mistake after distribution.\n\nProposed response: “Silently change only the archived version.” What does this overlook?",
+        "ta": "கல்லூரிச் செய்திமடல் தவறான நிகழ்விடத்தை வெளியிட்டு, விநியோகித்த பிறகு பிழையை அறிகிறது.\n\nமுன்மொழிவு: “காப்பகப் பதிவை மட்டும் அமைதியாக மாற்றுதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Accuracy of the new typography",
+          "ta": "புதிய எழுத்தமைப்பின் துல்லியம்"
+        },
+        {
+          "en": "Reach among earlier readers",
+          "ta": "முந்தைய வாசகரைச் சென்றடைதல்"
+        },
+        {
+          "en": "Archive storage capacity",
+          "ta": "காப்பகச் சேமிப்புத் திறன்"
+        },
+        {
+          "en": "Frequency of backups",
+          "ta": "காப்புநகல் எடுக்கும் இடைவெளி"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Readers of the original may remain misinformed. A correction must reach the audience exposed to the error.",
+        "ta": "மூலப் பதிவைப் படித்தவர்கள் தவறான தகவலுடன் இருக்கலாம். பிழையான தகவலைப் பெற்றவர்களிடம் திருத்தமும் சென்றடைய வேண்டும்."
+      }
+    },
+    "ve-ch21-xi-4": {
+      "id": "ve-ch21-xi-4",
+      "question": {
+        "en": "A screenshot appears to show a scholarship cancellation. It has no link, date or issuing authority.\n\nProposed response: “Assume it is authentic because it uses a government logo.” What does this overlook?",
+        "ta": "உதவித்தொகை ரத்து செய்யப்பட்டதுபோல ஒரு திரைப்பிடிப்பு காட்டுகிறது. இணைப்பு, தேதி, வெளியிட்ட அதிகாரம் எதுவும் இல்லை.\n\nமுன்மொழிவு: “அரசு இலச்சினை இருப்பதால் உண்மை எனக் கருதுதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Readability of the logo",
+          "ta": "இலச்சினையின் தெளிவு"
+        },
+        {
+          "en": "Familiarity of the layout",
+          "ta": "வடிவமைப்பின் பரிச்சயம்"
+        },
+        {
+          "en": "Number of reposts",
+          "ta": "மறுபதிவு எண்ணிக்கை"
+        },
+        {
+          "en": "Verification of the issuer",
+          "ta": "வெளியிட்டவரை உறுதிப்படுத்துதல்"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "A logo can be copied. It is not proof of provenance. Original documents and independent corroboration offer stronger evidence.",
+        "ta": "இலச்சினையை நகலெடுக்கலாம்; அது மூலத்தின் சான்றல்ல. மூல ஆவணங்களும் தனித்த உறுதிச் சான்றுகளும் வலுவான ஆதாரங்கள்."
+      }
+    },
+    "ve-ch22-xi-4": {
+      "id": "ve-ch22-xi-4",
+      "question": {
+        "en": "A voluntary survey finds that students using phones longer sleep less. It contains no information about examinations or work schedules.\n\nProposed response: “Conclude phones alone caused sleep loss.” What does this overlook?",
+        "ta": "விருப்பத்துடன் பங்கேற்ற ஆய்வில் அதிக நேரம் கைப்பேசி பயன்படுத்தும் மாணவர்கள் குறைவாக உறங்குவதாகத் தெரிகிறது. தேர்வு அல்லது வேலை நேரம் பற்றிய தகவல் இல்லை.\n\nமுன்மொழிவு: “கைப்பேசி மட்டுமே உறக்கக் குறைவுக்குக் காரணம் என முடிவெடுத்தல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Choice of chart colours",
+          "ta": "வரைபட வண்ணத் தேர்வு"
+        },
+        {
+          "en": "Order of published tables",
+          "ta": "வெளியிட்ட அட்டவணை வரிசை"
+        },
+        {
+          "en": "Length of the report title",
+          "ta": "அறிக்கைத் தலைப்பின் நீளம்"
+        },
+        {
+          "en": "Other explanations and causal direction",
+          "ta": "பிற விளக்கங்களும் காரணத் திசையும்"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "The design does not identify sole causation. The survey cannot establish direction or eliminate confounding.",
+        "ta": "இந்த ஆய்வுமுறை ஒரே காரணத்தை அடையாளம் காணவில்லை. தொடர்பின் திசையையோ குழப்புக் காரணிகளின் தாக்கமின்மையையோ ஆய்வு நிரூபிக்காது."
+      }
+    },
+    "ve-ch23-xi-4": {
+      "id": "ve-ch23-xi-4",
+      "question": {
+        "en": "A platform recommends many posts supporting one policy to a student who previously watched similar posts.\n\nProposed response: “Treat the feed as the majority view of the entire population.” What does this overlook?",
+        "ta": "முன்பு ஒரு கொள்கையை ஆதரிக்கும் பதிவுகளைப் பார்த்த மாணவருக்கு அத்தகைய பதிவுகளை இணையத் தளம் அதிகம் பரிந்துரைக்கிறது.\n\nமுன்மொழிவு: “அப்பதிவுகளை முழு மக்கள்தொகையின் பெரும்பான்மைக் கருத்தாகக் கருதுதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Length of the chosen posts",
+          "ta": "பதிவுகளின் நீளம்"
+        },
+        {
+          "en": "Device screen brightness",
+          "ta": "திரையின் ஒளிர்வு"
+        },
+        {
+          "en": "Speed of comment updates",
+          "ta": "கருத்துகள் புதுப்பிக்கும் வேகம்"
+        },
+        {
+          "en": "Personalised selection of posts",
+          "ta": "தனிப்பயனாக்கப்பட்ட பதிவுத் தேர்வு"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Personalised selection biases exposure. A recommendation feed is not a representative survey.",
+        "ta": "தனிப்பயன் தேர்வு காணும் தகவலில் சார்பை ஏற்படுத்துகிறது. பரிந்துரைப் பதிவுகளின் தொகுப்பு பிரதிநிதித்துவ ஆய்வல்ல."
+      }
+    },
+    "ve-ch24-xi-4": {
+      "id": "ve-ch24-xi-4",
+      "question": {
+        "en": "Service A costs ₹99 for the first month and ₹299 for each subsequent month. Service B costs ₹220 every month. Both have equivalent features and no other charges.\n\nProposed response: “Choose A solely because its first month costs less.” What does this overlook?",
+        "ta": "A சேவைக்கு முதல் மாதம் ₹99, அடுத்த ஒவ்வொரு மாதமும் ₹299. B சேவைக்கு மாதந்தோறும் ₹220. இரண்டிலும் சமமான வசதிகளும் பிற கட்டணமின்மையும் உள்ளன.\n\nமுன்மொழிவு: “முதல் மாத விலை குறைவாக இருப்பதால் A ஐ மட்டும் தேர்வுசெய்தல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Headline discount size",
+          "ta": "விளம்பரத் தள்ளுபடி அளவு"
+        },
+        {
+          "en": "First payment date",
+          "ta": "முதல் கட்டண நாள்"
+        },
+        {
+          "en": "Opening price difference",
+          "ta": "தொடக்க விலை வேறுபாடு"
+        },
+        {
+          "en": "Later monthly charges",
+          "ta": "பிந்தைய மாதக் கட்டணங்கள்"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "It ignores recurring charges. A costs ₹1,594; B costs ₹1,320. Introductory prices can obscure later costs.",
+        "ta": "தொடர்ச்சிக் கட்டணங்களைப் புறக்கணிக்கிறது. A செலவு ₹1,594; B செலவு ₹1,320. அறிமுக விலை பிற்காலச் செலவை மறைக்கலாம்."
+      }
+    },
+    "ve-ch25-xi-4": {
+      "id": "ve-ch25-xi-4",
+      "question": {
+        "en": "A local craft cooperative wants to sell internationally without losing its Tamil descriptions and community identity.\n\nProposed response: “Replace all local descriptions with generic global marketing.” What does this overlook?",
+        "ta": "உள்ளூர் கைவினைக் கூட்டுறவு தனது தமிழ் விளக்கங்களையும் சமூக அடையாளத்தையும் இழக்காமல் உலகளவில் விற்பனை செய்ய விரும்புகிறது.\n\nமுன்மொழிவு: “உள்ளூர் விளக்கங்கள் அனைத்தையும் பொதுவான உலகச் சந்தை விளம்பரமாக மாற்றுதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Number of product images",
+          "ta": "பொருள் படங்களின் எண்ணிக்கை"
+        },
+        {
+          "en": "Local identity and origin",
+          "ta": "உள்ளூர் அடையாளமும் தோற்றமும்"
+        },
+        {
+          "en": "Website loading speed",
+          "ta": "தளம் திறக்கும் வேகம்"
+        },
+        {
+          "en": "Advertising schedule",
+          "ta": "விளம்பர அட்டவணை"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "This may erase meaningful identity and provenance. Global access and cultural agency can coexist.",
+        "ta": "முக்கியமான அடையாளமும் மூல வரலாறும் மறையலாம். உலகளாவிய அணுகலும் பண்பாட்டுத் தன்னாட்சியும் இணைந்து நிலவலாம்."
+      }
+    },
+    "ve-ch26-xi-4": {
+      "id": "ve-ch26-xi-4",
+      "question": {
+        "en": "A friend asks you to sign an attendance sheet for a class the friend missed.\n\nProposed response: “Sign because friendship overrides institutional rules.” What does this overlook?",
+        "ta": "நண்பர் கலந்துகொள்ளாத வகுப்பின் வருகைப் பதிவில் அவருக்காகக் கையொப்பமிடுமாறு கேட்கிறார்.\n\nமுன்மொழிவு: “நட்பு நிறுவன விதிகளைவிட மேலானது என்பதால் கையொப்பமிடுதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Accuracy of shared records",
+          "ta": "பொதுப் பதிவுகளின் துல்லியம்"
+        },
+        {
+          "en": "Number of signatures",
+          "ta": "கையொப்பங்களின் எண்ணிக்கை"
+        },
+        {
+          "en": "Age of the friendship",
+          "ta": "நட்பின் காலம்"
+        },
+        {
+          "en": "Speed of form processing",
+          "ta": "படிவப் பரிசீலனை வேகம்"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "It compromises record integrity and fairness to others. Loyalty does not require dishonesty; support can be offered without false records.",
+        "ta": "பதிவின் நேர்மையும் பிறருக்கான நியாயமும் பாதிக்கப்படுகிறது. பற்றுறுதிக்கு நேர்மையின்மை தேவையில்லை; பொய்ப் பதிவின்றி ஆதரவு வழங்கலாம்."
+      }
+    },
+    "ve-ch27-xi-4": {
+      "id": "ve-ch27-xi-4",
+      "question": {
+        "en": "A family needs care for an older relative. One member is expected to abandon study although others could share tasks.\n\nProposed response: “Assign all care by traditional gender roles.” What does this overlook?",
+        "ta": "குடும்பத்தில் முதியவரைப் பராமரிக்க வேண்டும். மற்றவர்கள் பணிகளைப் பகிர முடிந்தாலும் ஒருவரே படிப்பைக் கைவிட வேண்டும் என எதிர்பார்க்கப்படுகிறது.\n\nமுன்மொழிவு: “மரபான பாலினப் பொறுப்புகளால் அனைத்து பராமரிப்பையும் ஒதுக்குதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Length of the family tradition",
+          "ta": "குடும்ப மரபின் காலம்"
+        },
+        {
+          "en": "Actual capacity and availability",
+          "ta": "உண்மையான திறனும் கிடைக்கும் நேரமும்"
+        },
+        {
+          "en": "Number of previous gatherings",
+          "ta": "முந்தைய சந்திப்பு எண்ணிக்கை"
+        },
+        {
+          "en": "Seniority within the family",
+          "ta": "குடும்பத்தில் மூப்பு வரிசை"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Gender alone is not a fair measure of capacity or obligation. Care and the learner's autonomy both deserve consideration.",
+        "ta": "பாலினம் மட்டும் திறன் அல்லது கடமையை நிர்ணயிக்கும் நியாயமான அளவுகோலல்ல. பராமரிப்பும் கற்பவரின் தன்னாட்சியும் கவனிக்கப்பட வேண்டும்."
+      }
+    },
+    "ve-ch28-xi-4": {
+      "id": "ve-ch28-xi-4",
+      "question": {
+        "en": "Students leave water taps running because water is not billed to individuals.\n\nProposed response: “Blame only individual users without checking faulty taps.” What does this overlook?",
+        "ta": "தனிநபர்களுக்கு நீர்க் கட்டணம் வசூலிக்கப்படாததால் மாணவர்கள் குழாய்களை மூடாமல் விடுகின்றனர்.\n\nமுன்மொழிவு: “பழுதான குழாய்களைச் சோதிக்காமல் பயனர்களை மட்டும் குற்றம் சாட்டுதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Number of reminder posters",
+          "ta": "நினைவூட்டல் சுவரொட்டிகள்"
+        },
+        {
+          "en": "Infrastructure losses",
+          "ta": "கட்டமைப்புக் கோளாறால் இழப்பு"
+        },
+        {
+          "en": "Length of awareness talks",
+          "ta": "விழிப்புணர்வு உரை நேரம்"
+        },
+        {
+          "en": "Attendance at assemblies",
+          "ta": "கூட்ட வருகை"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Infrastructure may contribute to waste. Individual responsibility and institutional design reinforce each other.",
+        "ta": "கட்டமைப்பு வசதிகளும் வீணாக்கத்திற்குக் காரணமாகலாம். தனிநபர் பொறுப்பும் நிறுவன ஏற்பாடும் ஒன்றையொன்று வலுப்படுத்துகின்றன."
+      }
+    },
+    "ve-ch29-xi-4": {
+      "id": "ve-ch29-xi-4",
+      "question": {
+        "en": "A cultural programme includes an activity that some students choose not to join. Organisers want broad participation.\n\nProposed response: “Make participation compulsory to demonstrate respect.” What does this overlook?",
+        "ta": "பண்பாட்டு நிகழ்ச்சியில் சில மாணவர்கள் பங்கேற்க விரும்பாத ஒரு செயல்பாடு உள்ளது. ஏற்பாட்டாளர்கள் பரவலான பங்கேற்பை விரும்புகின்றனர்.\n\nமுன்மொழிவு: “மதிப்பைக் காட்ட பங்கேற்பைக் கட்டாயப்படுத்துதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Event size versus duration",
+          "ta": "நிகழ்ச்சி அளவும் நேரமும்"
+        },
+        {
+          "en": "Cost versus popularity",
+          "ta": "செலவும் புகழும்"
+        },
+        {
+          "en": "Choice versus forced conformity",
+          "ta": "விருப்பமும் கட்டாயக் கீழ்ப்படிதலும்"
+        },
+        {
+          "en": "Rehearsal versus performance",
+          "ta": "ஒத்திகையும் நிகழ்த்துதலும்"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Compulsion may confuse conformity with respect. Cultural continuity can coexist with freedom of choice.",
+        "ta": "கட்டாயம் இணங்குதலையும் மதிப்பையும் ஒன்றாகக் கருதச் செய்யலாம். பண்பாட்டுத் தொடர்ச்சியும் தேர்வுச் சுதந்திரமும் இணைந்து நிலவலாம்."
+      }
+    },
+    "ve-ch30-xi-4": {
+      "id": "ve-ch30-xi-4",
+      "question": {
+        "en": "Your team has a deadline. Two valid readings contradict the predicted result. A teammate proposes removing them without explanation.\n\nProposed response: “Remove them to produce a neat result.” What does this overlook?",
+        "ta": "உங்கள் குழுவுக்குக் காலக்கெடு உள்ளது. இரு செல்லுபடியாகும் அளவீடுகள் எதிர்பார்த்த முடிவுக்கு முரணாக உள்ளன. விளக்கமின்றி அவற்றை நீக்க சக மாணவர் முன்வைக்கிறார்.\n\nமுன்மொழிவு: “தெளிவான முடிவுக்காக அவற்றை நீக்குதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+      },
+      "options": [
+        {
+          "en": "Neatness of the final graph",
+          "ta": "இறுதி வரைபட நேர்த்தி"
+        },
+        {
+          "en": "Similarity to the expected result",
+          "ta": "எதிர்பார்த்த முடிவுடன் ஒற்றுமை"
+        },
+        {
+          "en": "Consistency of presentation style",
+          "ta": "வழங்கும் முறையின் சீர்மை"
+        },
+        {
+          "en": "Evidence justifying exclusions",
+          "ta": "நீக்கத்துக்கான ஆதாரம்"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Selective removal without justification can falsify the research record. This preserves integrity and permits reproducibility.",
+        "ta": "நியாயமான காரணமின்றித் தேர்ந்தெடுத்து நீக்குதல் தரவுத் திரிப்பாக அமையலாம். இது ஆய்வு நேர்மையையும் மீளச் செய்து உறுதிப்படுத்தும் வாய்ப்பையும் பேணுகிறது."
+      }
     }
   },
-  "definitions": {},
-  "sections": {}
+  "definitions": {
+    "ve-g031": {
+      "en": "Proportion of a population with a condition at a defined time or period.",
+      "ta": "குறிப்பிட்ட நேரத்தில் அல்லது காலப்பகுதியில் ஒரு குறிப்பிட்ட நிலை காணப்படும் நபர்களின் எண்ணிக்கையை மொத்த மக்கள்தொகையுடன் ஒப்பிடும் விகிதம்."
+    },
+    "ve-g039": {
+      "en": "Employed and unemployed persons meeting the survey definition.",
+      "ta": "ஆய்வின் வரையறைப்படி வேலையில் உள்ளவர்களும் வேலைவாய்ப்பற்றவர்களும் சேர்ந்ததே தொழிலாளர் படை."
+    },
+    "ve-g040": {
+      "en": "Unemployed persons as a percentage of the labour force.",
+      "ta": "தொழிலாளர் படையில் வேலைவாய்ப்பற்றவர்களின் சதவீதம்."
+    },
+    "ve-g051": {
+      "en": "Investigating a source through independent external evidence.",
+      "ta": "ஒரு தகவல் மூலத்தின் நம்பகத்தன்மையை அறிய, பிற சுயாதீன ஆதாரங்களுடன் ஒப்பிட்டு ஆராய்தல்."
+    },
+    "ve-g198": {
+      "en": "Software presenting screen content as speech or braille.",
+      "ta": "திரையில் உள்ள தகவலைக் குரல் வழியாகவோ பிரெயில் எழுத்து வழியாகவோ வழங்கும் மென்பொருள்."
+    }
+  },
+  "sections": {
+    "ve-ch19-s1": {
+      "en": "Secularism concerns the relationship between political authority and religion. Models differ: some emphasise institutional separation, while the Indian constitutional approach combines freedom of conscience, equal citizenship, non-discrimination and state regulation or reform of specified secular aspects of religious activity. Secularism is not hostility to religion, nor does it require citizens to abandon faith. The Constitution (Forty-second Amendment) Act, 1976 added “secular” to the Preamble with effect from 3 January 1977. Related protections existed in the original Constitution.",
+      "ta": "அரசியல் அதிகாரத்துக்கும் மதத்துக்கும் இடையிலான உறவைப் பற்றியது மதச்சார்பின்மை. சில நாடுகள் நிறுவன ரீதியான பிரிவை வலியுறுத்துகின்றன. இந்திய அரசமைப்பு அணுகுமுறை மனச்சாட்சிச் சுதந்திரம், சமக் குடியுரிமை, பாகுபாடின்மை, மதத்துடன் தொடர்புடைய குறிப்பிட்ட மதச்சார்பற்ற செயல்களின் அரசு ஒழுங்குமுறை அல்லது சீர்திருத்தம் ஆகியவற்றை இணைக்கிறது. மதச்சார்பின்மை மத விரோதம் அல்ல; நம்பிக்கையைத் துறக்குமாறும் கோருவதில்லை. 1976ஆம் ஆண்டின் 42ஆம் அரசமைப்புத் திருத்தச் சட்டத்தால் முகவுரையில் “மதச்சார்பற்ற” என்ற சொல் சேர்க்கப்பட்டது. இம்மாற்றம் 1977 ஜனவரி 3 அன்று நடைமுறைக்கு வந்தது. இது தொடர்பான பாதுகாப்புகள் தொடக்கத்திலேயே அரசமைப்பில் இருந்தன."
+    },
+    "ve-ch19-s2": {
+      "en": "Articles 25–28 establish religious freedom subject to constitutional conditions. Article 25 permits regulation of secular activities associated with religious practice and measures for social welfare and reform. Article 27 concerns compulsory taxation specifically appropriated to promote or maintain a particular religion; Article 28 distinguishes religious instruction in different categories of educational institutions. Article 15 addresses prohibited grounds of discrimination by the State. Separation of religion from politics means public power should not deny equal citizenship on religious grounds; it does not mean every religiously informed political opinion is unlawful.",
+      "ta": "25–28ஆம் உறுப்புகள் அரசமைப்பு நிபந்தனைகளுக்கு உட்பட்டு மதச் சுதந்திரத்தை வழங்குகின்றன. 25ஆம் உறுப்பு மத நடைமுறையுடன் தொடர்புடைய மதச்சார்பற்ற செயல்களை ஒழுங்குபடுத்தவும் சமூக நலம், சீர்திருத்தத்துக்கு நடவடிக்கை எடுக்கவும் அனுமதிக்கிறது. ஒரு குறிப்பிட்ட மதத்தை மேம்படுத்த அல்லது பராமரிக்கச் சிறப்பாக ஒதுக்கப்படும் வரியைச் செலுத்தக் கட்டாயப்படுத்துவதைப் பற்றி 27ஆம் உறுப்பு கூறுகிறது. வெவ்வேறு வகைக் கல்வி நிறுவனங்களில் மதப் போதனை குறித்த வேறுபாடுகளை 28ஆம் உறுப்பு வகுக்கிறது. குறிப்பிட்ட காரணங்களின் அடிப்படையில் அரசு பாகுபாடு காட்டுவதை 15ஆம் உறுப்பு தடை செய்கிறது. மதத்தின் அடிப்படையில் அரசு சமக் குடியுரிமையை மறுக்கக் கூடாது; மதக் கருத்து கொண்ட அனைத்து அரசியல் நிலைப்பாடுகளும் சட்டவிரோதமானவை என்பதல்ல."
+    },
+    "ve-ch05-s1": {
+      "en": "Sex refers broadly to biological characteristics; gender includes socially shaped roles, expectations and identities. Gender inequality arises when these expectations restrict education, employment, mobility, property rights, political voice or bodily autonomy. Patriarchy describes social arrangements that privilege male authority, not a claim that every man is powerful or every woman powerless.",
+      "ta": "உயிரியல் பால் என்பது பொதுவாக உடலின் உயிரியல் பண்புகளைக் குறிக்கிறது. பாலினம் என்பது சமூகம் வடிவமைக்கும் பங்குகள், எதிர்பார்ப்புகள், அடையாளங்கள் ஆகியவற்றை உள்ளடக்கியது. இவை கல்வி, வேலைவாய்ப்பு, நடமாட்டம், சொத்துரிமை, அரசியலில் கருத்துத் தெரிவிக்கும் வாய்ப்பு அல்லது தன் உடல் குறித்த முடிவுகளைத் தானே எடுக்கும் உரிமையைக் கட்டுப்படுத்தும்போது பாலின ஏற்றத்தாழ்வு ஏற்படுகிறது. ஆண்களின் அதிகாரத்துக்கு முன்னுரிமை அளிக்கும் சமூக அமைப்பே ஆணாதிக்கம். இதனால் எல்லா ஆண்களும் அதிகாரம் கொண்டவர்கள் என்றோ எல்லாப் பெண்களும் அதிகாரமற்றவர்கள் என்றோ பொருளல்ல."
+    },
+    "ve-ch21-s1": {
+      "en": "Media and information literacy is the ability to access, understand, analyse, evaluate, create and share information responsibly. It includes recognising authorship, purpose, evidence, context, ownership, persuasion and technological mediation. Misinformation is false or inaccurate information shared without necessarily intending deception; disinformation involves deliberate deception; harmful use of genuine private information may be termed malinformation. Intent is often difficult to establish, so assess evidence before assigning motives.",
+      "ta": "தகவலை அணுகுதல், புரிந்துகொள்ளுதல், பகுப்பாய்வு செய்தல், மதிப்பிடுதல், உருவாக்குதல், பொறுப்புடன் பகிர்தல் ஆகிய திறன்களின் தொகுப்பே ஊடக மற்றும் தகவல் அறிவாற்றல். தகவலின் ஆசிரியர், நோக்கம், ஆதாரம், சூழல், உரிமையாளர் நலன், சம்மதிக்க வைக்கும் உத்தி, தொழில்நுட்பத் தாக்கம் ஆகியவற்றை அறிதலும் இதில் அடங்கும். தவறான தகவலை ஒருவர் உண்மை என நம்பிப் பகிரலாம். பிறரை ஏமாற்றுவதற்காகத் தெரிந்தே பொய்த் தகவலைப் பரப்புவது வேறு. உண்மையான தனிப்பட்ட தகவலையும் ஒருவருக்குத் தீங்கு விளைவிக்கப் பயன்படுத்தலாம். பகிர்ந்தவரின் நோக்கத்தை முடிவு செய்யச் சான்றுகள் தேவை."
+    },
+    "ve-ch24-s2": {
+      "en": "Commercial persuasion is not necessarily deceptive. Students should distinguish demonstrable claims from aspirational imagery, testimonials and sponsored recommendations. Dark patterns are interface designs that manipulate or obstruct informed choices, such as hiding cancellation routes or preselecting unnecessary add-ons. Greenwashing presents misleading environmental claims. Consumer literacy involves comparing total cost, quality, durability, terms, independent evidence and genuine need. The Consumer Protection Act, 2019 provides an Indian statutory framework; legal remedies depend on the facts and applicable rules.",
+      "ta": "வணிக விளம்பரம் அனைத்தும் ஏமாற்று அல்ல. நிரூபிக்கக்கூடிய கூற்று, ஆசையைத் தூண்டும் காட்சி, தனிநபர் பரிந்துரை, கட்டண விளம்பரம் ஆகியவற்றை வேறுபடுத்த வேண்டும். சந்தாவை ரத்து செய்வதைச் சிக்கலாக்குதல், தேவையற்ற கூடுதல் பொருட்களை முன்தேர்வு செய்தல் போன்ற பயனாளரின் தகவலறிந்த முடிவைத் தடுக்கும் உத்திகள் வஞ்சக வடிவமைப்புகள் எனப்படுகின்றன. சுற்றுச்சூழலுக்கு நன்மை தருவதாகத் தவறான தோற்றத்தை உருவாக்குவதே பசுமைச் சாயம் பூசுதல். மொத்தச் செலவு, தரம், நீடித்த பயன்பாடு, விதிமுறைகள், சுயாதீன ஆதாரம், உண்மையான தேவை ஆகியவற்றை ஒப்பிடுவது நுகர்வோர் அறிவாற்றல். 2019ஆம் ஆண்டு நுகர்வோர் பாதுகாப்புச் சட்டம் இந்தியாவில் சட்டக் கட்டமைப்பை வழங்குகிறது."
+    },
+    "ve-ch20-s2": {
+      "en": "Media functions include surveillance of public events, interpretation, education, entertainment, cultural transmission, mobilisation and public accountability. Journalism can investigate misuse of power and provide a forum for debate. Media also select what becomes visible: agenda-setting concerns which issues receive attention, framing concerns how those issues are presented, and gatekeeping concerns selection and exclusion of material. These processes need not involve deliberate deception; deadlines, professional routines, ownership and audience demand influence them.",
+      "ta": "பொதுநிகழ்வுகளைக் கண்காணித்தல், விளக்கமளித்தல், கல்வி, பொழுதுபோக்கு, பண்பாட்டுப் பரிமாற்றம், மக்களைச் செயல்படுத்துதல், அதிகாரத்தைப் பொறுப்புக்கூறச் செய்தல் ஆகியவை ஊடகப் பணிகள். எந்தப் பிரச்சினைக்கு அதிக கவனம் கிடைக்கிறது என்பது கவனப் பொருள் நிர்ணயம் (Agenda-setting); அது எவ்வாறு முன்வைக்கப்படுகிறது என்பது செய்திச் சட்டகமிடல் (Framing); எதைத் தேர்ந்தெடுத்து எதை விலக்குகிறார்கள் என்பது செய்தித் தேர்வு. காலக்கெடு, தொழில்முறை நடைமுறை, உரிமையாளர் நலன், வாசகர் தேவை ஆகியவை இவற்றைப் பாதிக்கலாம்."
+    },
+    "ve-ch21-s2": {
+      "en": "Verification begins by pausing before sharing. Trace the original source; check publication date, author expertise and evidence; read beyond the headline; consult independent authoritative sources; examine image provenance with reverse-image search where appropriate; check whether statistics use comparable populations and periods. Lateral reading means leaving the original page to investigate what credible independent sources say about it. A screenshot, blue tick, large follower count or official-looking logo is not proof.",
+      "ta": "பகிர்வதற்கு முன் நிறுத்திச் சிந்திப்பதே சரிபார்ப்பின் தொடக்கம். மூலத் தகவலைத் தேடுக; வெளியீட்டுத் தேதி, ஆசிரியர் தகுதி, ஆதாரம் ஆகியவற்றைப் பாருங்கள்; தலைப்புக்கு அப்பால் முழுச் செய்தியைப் படியுங்கள்; சுயாதீன அதிகாரப்பூர்வ ஆதாரங்களை ஒப்பிடுங்கள்; தேவையானபோது படத்தின் மூலத்தை எதிர்ப்படத் தேடல் மூலம் கண்டறியுங்கள். புள்ளிவிவரங்களின் மக்கள்தொகையும் காலப்பகுதியும் ஒப்பிடத்தக்கவையா எனப் பாருங்கள். ஒரு பக்கத்தில் மட்டும் நிற்காமல் பிற நம்பத்தகுந்த ஆதாரங்களைத் தேடுவதே பிற ஆதாரங்களுடன் ஒப்பிட்டு வாசித்தல். திரைப்பிடிப்பு, நீலச் சரிபார்ப்புக் குறி, அதிகப் பின்தொடர்வோர் எண்ணிக்கை ஆகியவை உண்மைக்குச் சான்றல்ல."
+    }
+  }
 }

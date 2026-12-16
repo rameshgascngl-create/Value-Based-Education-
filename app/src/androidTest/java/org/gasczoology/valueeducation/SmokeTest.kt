@@ -157,6 +157,9 @@ class SmokeTest {
             open(7,label)
             systemBack()
             compose.onNodeWithText("VALUE EDUCATION").assertExists()
+            open(7,label)
+            edgeBack()
+            compose.onNodeWithText("VALUE EDUCATION").assertExists()
         }
         open(2,"1. Social Justice")
         open(7,"Unit review quiz")
@@ -190,6 +193,9 @@ class SmokeTest {
         val units=androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().context.assets.open("content.json").bufferedReader().use {
             org.json.JSONObject(it.readText()).getJSONArray("units")
         }
+        val corrections=androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().context.assets.open("phase12.json").bufferedReader().use {
+            org.json.JSONObject(it.readText()).getJSONObject("sections")
+        }
         val started=android.os.SystemClock.elapsedRealtime()
         var maxPss=0
         var count=0
@@ -208,7 +214,7 @@ class SmokeTest {
         loaded()
                     for (k in 0 until sections.length()) {
                         val section=sections.getJSONObject(k)
-                        val body=section.getJSONObject("body")
+                        val body=corrections.optJSONObject(section.getString("id")) ?: section.getJSONObject("body")
                         val en=body.getString("en")
                         val ta=body.getString("ta")
                         val expected=when(mode) {
@@ -269,6 +275,35 @@ class SmokeTest {
         compose.onNodeWithText("Access gap\n\nஅணுகல் இடைவெளி").assertExists()
     }
 
+    private fun edgeBack() {
+        val metrics=compose.activity.resources.displayMetrics
+        val x=metrics.widthPixels
+        val y=metrics.heightPixels/2
+        val ui=androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().uiAutomation
+        val command="input touchscreen swipe ${x-2} $y ${x/2} $y 190"
+        android.os.ParcelFileDescriptor.AutoCloseInputStream(ui.executeShellCommand(command)).use { it.readBytes() }
+        android.os.SystemClock.sleep(500)
+        loaded()
+    }
+
+    @Test fun returnToChapter() {
+        englishHome()
+        open(2,"1. Social Justice")
+        open(1,"1. Meaning and Need for Social Justice")
+        for(label in listOf("Check your understanding","Exam preparation","Case studies",
+            "Decision laboratory","Flashcards","Revision and misconceptions")) {
+            for (method in 0..2) {
+                open(6,label)
+                when(method) {
+                    0 -> systemBack()
+                    1 -> compose.onNodeWithText("Back").performClick()
+                    else -> edgeBack()
+                }
+                compose.onNodeWithText(label).assertExists()
+            }
+        }
+    }
+
     private fun systemBack() {
         androidx.test.platform.app.InstrumentationRegistry.getInstrumentation()
             .sendKeyDownUpSync(android.view.KeyEvent.KEYCODE_BACK)
@@ -287,17 +322,23 @@ class SmokeTest {
             ime.hideSoftInputFromWindow(activity.window.decorView.windowToken,0)
         }
         compose.waitForIdle()
+        var savedBytes=0
         compose.runOnUiThread {
-            val state=android.os.Bundle()
-            androidx.test.platform.app.InstrumentationRegistry.getInstrumentation()
-                .callActivityOnSaveInstanceState(compose.activity,state)
-            val parcel=android.os.Parcel.obtain()
-            try {
-                parcel.writeBundle(state)
-                android.util.Log.i("ReadingAudit","savedBytes="+parcel.dataSize())
-                org.junit.Assert.assertTrue(parcel.dataSize()<256*1024)
-            } finally { parcel.recycle() }
+            compose.activity.stateObserver={ state ->
+                val parcel=android.os.Parcel.obtain()
+                try {
+                    parcel.writeBundle(state)
+                    savedBytes=parcel.dataSize()
+                    android.util.Log.i("ReadingAudit","savedBytes="+savedBytes)
+                } finally { parcel.recycle() }
+            }
         }
+        compose.activityRule.scenario.recreate()
+        compose.waitUntil(30000) {
+            compose.onAllNodesWithText("Back").fetchSemanticsNodes().isNotEmpty()
+        }
+        loaded()
+        org.junit.Assert.assertTrue(savedBytes in 1 until 256*1024)
         compose.onNodeWithText("Back").performClick()
         compose.onNodeWithText("Keep working").performClick()
         pop()

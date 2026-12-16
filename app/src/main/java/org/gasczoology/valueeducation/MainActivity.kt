@@ -123,6 +123,12 @@ private fun library(context:Context):Content = synchronized(Content::class.java)
 }
 
 class MainActivity:ComponentActivity(){
+    internal var stateObserver: ((Bundle)->Unit)?=null
+    override fun onSaveInstanceState(outState:Bundle) {
+        super.onSaveInstanceState(outState)
+        stateObserver?.invoke(outState)
+    }
+
     override fun onCreate(savedInstanceState:Bundle?){super.onCreate(savedInstanceState);enableEdgeToEdge();setContent{
         val dark=isSystemInDarkTheme()
         MaterialTheme(colorScheme=if(dark) darkColorScheme(primary=Color(0xFF8BD3CB)) else lightColorScheme(primary=Color(0xFF125B58),secondary=Color(0xFF69572D),surface=Color(0xFFFFFBF5))){

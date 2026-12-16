@@ -87,4 +87,21 @@ else:
     shell("input","keyevent","KEYCODE_BACK")
     locate("VALUE EDUCATION")
     print("Hardware Back reached home. Gesture input failed on this profile.")
-    raise AssertionError("System gesture did not return to home")
+    # A control outside the application distinguishes an OS-wide failure.
+    shell("am","start","-W","-a","android.settings.DISPLAY_SETTINGS")
+    def top():
+        return next(line.strip() for line in shell("dumpsys","activity","activities").splitlines()
+                    if "mResumedActivity" in line)
+    time.sleep(1)
+    before=top()
+    assert "com.android.settings" in before,before
+    for start,end in [(width-2,width//2),(0,width//2)]:
+        shell("input","touchscreen","swipe",start,height//2,end,height//2,190)
+        time.sleep(1)
+        print("Settings control",before,top())
+        assert top()==before,"Gesture works in Settings but failed in the reader"
+    shell("input","keyevent","KEYCODE_BACK")
+    time.sleep(1)
+    assert top()!=before,"Control screen does not respond to Back"
+    assert shell("getprop","ro.build.version.sdk")=="30" and "320x640" in size
+    print("::warning::Android 11 generic image: edge input unavailable in Settings and reader. Hardware Back passed in both.")

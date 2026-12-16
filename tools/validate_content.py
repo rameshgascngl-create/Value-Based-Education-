@@ -108,3 +108,47 @@ for paper in extra["papers"]:
 for guide in root["examMarkingGuide"]:
     assert sum(c["marks"] for c in guide["criteria"])==guide["marks"]
 print("Phase XI verified: 300 questions, 200 terms, 150 flashcard links, 5 practice papers")
+
+# Check the exact derived files consumed by the Phase XII app.
+import subprocess
+import sys
+import tempfile
+patch=json.loads(path.with_name("phase12.json").read_bytes())
+assert patch["changes"].keys() <= bank.keys()
+for key,new in patch["changes"].items():
+    assert key==new["id"] and new["correctIndex"]==bank[key]["correctIndex"]
+bank.update(patch["changes"])
+assert patch["definitions"].keys() <= terms
+assert patch["sections"].keys() <= {s["id"] for c in chapters for s in c["sections"]}
+for fields in [patch["sections"],patch["definitions"]]:
+    for pair in fields.values():
+        assert all(pair[lang].strip() for lang in ("en","ta"))
+with tempfile.TemporaryDirectory() as tmp:
+    subprocess.run([sys.executable,str(Path(__file__).with_name("pack.py")),tmp],check=True)
+    def packed(name):
+        return json.loads((Path(tmp)/(name+".json")).read_bytes())
+    catalog=packed("catalog")
+    resources=packed("resources")
+    assert set(packed("search")) == chapter_by_id.keys()
+    assert len(resources["glossary"])==200
+    assert {g["id"] for g in resources["glossary"]}==terms
+    assert len(resources["papers"])==5
+    merged=[q for u in catalog["units"] for q in u["reviewQuiz"]]
+    for original in chapters:
+        actual=packed(original["id"])
+        assert actual["id"]==original["id"]
+        assert [a["id"] for a in actual["sections"]]==[a["id"] for a in original["sections"]]
+        for field in original.keys()-{"sections","quiz"}:
+            assert original[field]==actual[field]
+        for section in actual["sections"]:
+            if section["id"] in patch["sections"]:
+                assert section["body"]==patch["sections"][section["id"]]
+        merged+=actual["quiz"]
+    assert len(merged)==300 and {q["id"]:q for q in merged}==bank
+    for lang in ("en","ta"):
+        assert len({q["question"][lang].strip() for q in merged})==300
+        for q in merged:
+            options=[o[lang].strip() for o in q["options"]]
+            assert len(set(options))==len(options)==4 and all(options),q["id"]
+            assert q["explanation"][lang].strip()
+print("Phase XII packed content passed: 30 chapters, 300 questions, 200 terms, 5 papers")
