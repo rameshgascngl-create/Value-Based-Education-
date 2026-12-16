@@ -3270,8 +3270,8 @@
         ],
         "correctIndex": 0,
         "explanation": {
-          "en": "Looking after others without monetary compensation.",
-          "ta": "பணம் பெறாமல் பிறரைப் பராமரிக்கும் பணி."
+          "en": "The sibling receives care and the student receives no wage. Count the time even when no money changes hands.",
+          "ta": "தம்பிக்கு பராமரிப்பு கிடைக்கிறது. மாணவருக்கு ஊதியம் இல்லை. பணப் பரிமாற்றம் இல்லாவிட்டாலும் உழைத்த நேரத்தைக் கணக்கிட வேண்டும்."
         }
       },
       {
@@ -3604,8 +3604,8 @@
         ],
         "correctIndex": 2,
         "explanation": {
-          "en": "Accountability and human dignity can coexist.",
-          "ta": "பொறுப்புக்கூறலும் மனிதக் கண்ணியமும் இணைந்து நிலவ முடியும்."
+          "en": "A fair process can hold a student accountable while protecting dignity. Humiliation adds no evidence about the conduct.",
+          "ta": "நியாயமான நடைமுறையில் மாணவரின் கண்ணியத்தைக் காத்துப் பொறுப்பையும் உறுதிசெய்யலாம். அவமானப்படுத்துவது நடத்தைக்கான சான்றைச் சேர்ப்பதில்லை."
         }
       }
     ],
@@ -3892,8 +3892,8 @@
         },
         "options": [
           {
-            "en": "Retaliation",
-            "ta": "பழிவாங்கல்"
+            "en": "Equivalent learning outcome",
+            "ta": "சமமான கற்றல் விளைவு"
           },
           {
             "en": "Survivor-centred response",
@@ -4124,8 +4124,8 @@
         ],
         "correctIndex": 3,
         "explanation": {
-          "en": "Enabling participation across language differences.",
-          "ta": "மொழி வேறுபாடுகளைக் கடந்து பங்கேற்க உதவுதல்."
+          "en": "Interpretation removes a language barrier and lets residents contribute directly to the discussion.",
+          "ta": "மொழிபெயர்ப்பு மொழித் தடையை நீக்கிக் குடியிருப்போர் நேரடியாகக் கலந்துரையாட உதவுகிறது."
         }
       },
       {
@@ -4246,8 +4246,8 @@
         ],
         "correctIndex": 1,
         "explanation": {
-          "en": "Text conveying the relevant meaning of an image.",
-          "ta": "படத்தின் தேவையான பொருளைத் தெரிவிக்கும் உரை."
+          "en": "The text communicates the pattern in the chart instead of merely naming the image file.",
+          "ta": "படத்தின் கோப்புப் பெயரை மட்டும் கூறாமல் வரைபடம் காட்டும் போக்கை உரை விளக்குகிறது."
         }
       },
       {
@@ -4366,8 +4366,8 @@
         ],
         "correctIndex": 2,
         "explanation": {
-          "en": "The total stays at 80. (50 + 18) ÷ 80 × 100 = 85%.",
-          "ta": "மொத்தம் 80 ஆகவே உள்ளது. (50 + 18) ÷ 80 × 100 = 85%."
+          "en": "The 18 fixed files join the original 50. The denominator stays at 80 documents. 68 ÷ 80 × 100 = 85%.",
+          "ta": "முதலில் இருந்த 50 உடன் திருத்தப்பட்ட 18 சேர்கின்றன. மொத்தம் 80 ஆவணங்கள் மாறவில்லை. 68 ÷ 80 × 100 = 85%."
         }
       }
     ],
@@ -4398,8 +4398,8 @@
         ],
         "correctIndex": 3,
         "explanation": {
-          "en": "The share of events that reach a reporting channel.",
-          "ta": "நிகழ்வுகளில் புகார் வழியாகப் பதிவாகும் பங்கு."
+          "en": "The office heard of 30 out of 100 events. That measures reporting rather than the frequency of events in a population.",
+          "ta": "100 நிகழ்வுகளில் 30 மட்டுமே அலுவலகத்தை எட்டின. இது பதிவான பங்கைக் காட்டுகிறது. மக்களிடையே நிகழும் வீதத்தை அல்ல."
         }
       },
       {
@@ -4520,8 +4520,8 @@
         ],
         "correctIndex": 2,
         "explanation": {
-          "en": "Actively approaching a person or service for support.",
-          "ta": "ஆதரவுக்காக ஒருவரையோ சேவையையோ அணுகுதல்."
+          "en": "Requesting an appointment is an active step towards obtaining help. The outcome of that appointment is still unknown.",
+          "ta": "சந்திப்பைக் கோருவது உதவி பெறுவதற்கான செயல். அதன் விளைவு இன்னும் தெரியவில்லை."
         }
       },
       {
@@ -4642,8 +4642,8 @@
         ],
         "correctIndex": 0,
         "explanation": {
-          "en": "An eligible person misses out on a benefit.",
-          "ta": "தகுதியுள்ளவர் நலத்திட்டப் பயனைப் பெறாமல் விடுபடுதல்."
+          "en": "The family qualifies but receives nothing because of an administrative error. Eligibility alone does not guarantee receipt.",
+          "ta": "தகுதி இருந்தும் நிர்வாகப் பிழையால் குடும்பம் விடுபட்டது. தகுதி மட்டுமே பயன் கிடைப்பதை உறுதி செய்யாது."
         }
       },
       {
@@ -5282,8 +5282,8 @@
         ],
         "correctIndex": 0,
         "explanation": {
-          "en": "Support for a claim from a separate origin.",
-          "ta": "வேறொரு மூலத்திலிருந்து கூற்றுக்குக் கிடைக்கும் ஆதாரம்."
+          "en": "The timetable originates separately from the eyewitness. Repeating the same account would not supply a second source.",
+          "ta": "நேர அட்டவணையும் நேரில் கண்டவரின் கூற்றும் தனித்தனி மூலங்கள். அதே கூற்றை மீண்டும் சொல்வது புதிய சான்றாகாது."
         }
       },
       {

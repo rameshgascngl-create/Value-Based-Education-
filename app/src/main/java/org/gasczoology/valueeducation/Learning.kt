@@ -11,7 +11,7 @@ internal fun norm(value: String) = Normalizer.normalize(
 ).lowercase(Locale.ROOT).replace(spaces, " ").trim()
 
 // Restrict stemming to known terms. Arbitrary suffix removal changes Tamil meanings.
-'private val terms = mapOf(
+private val terms = mapOf(
     "சமூகநீதிக்கு" to "சமூக நீதி", "சமூகநீதியில்" to "சமூக நீதி",
     "அரசியலமைப்புச்" to "அரசமைப்பு", "அரசியலமைப்பை" to "அரசமைப்பு",
     "உரிமைகள்" to "உரிமை", "உரிமைகளின்" to "உரிமை", "உரிமைகளை" to "உரிமை",

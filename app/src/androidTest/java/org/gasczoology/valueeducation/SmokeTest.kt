@@ -230,6 +230,13 @@ class SmokeTest {
         open(1,"1. Meaning and Need for Social Justice")
         open(6,"Flashcards")
         open(0,"Show answer")
-        compose.onNodeWithText("Hide answer").assertExists()
+        compose.onNodeWithText("Hide answer").assertHasClickAction()
+        compose.onNodeWithText("Access gap").assert(
+            SemanticsMatcher.keyIsDefined(androidx.compose.ui.semantics.SemanticsProperties.Heading)
+        )
+        compose.onNodeWithText("தமிழ்").performClick()
+        compose.onNodeWithText("அணுகல் இடைவெளி").assertExists()
+        compose.onNodeWithText("Both").performClick()
+        compose.onNodeWithText("Access gap\n\nஅணுகல் இடைவெளி").assertExists()
     }
 }
