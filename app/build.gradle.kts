@@ -3,15 +3,27 @@ plugins {
     id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.compose")
 }
+val libraryDir = layout.buildDirectory.dir("generated/reader")
+val packLibrary by tasks.registering(Exec::class) {
+    val packer = rootProject.file("tools/pack.py")
+    inputs.file(packer)
+    inputs.dir("src/main/assets")
+    outputs.dir(libraryDir)
+    val python = if (System.getProperty("os.name").startsWith("Windows")) "python" else "python3"
+    commandLine(python, packer.absolutePath, libraryDir.get().asFile.absolutePath)
+}
+tasks.named("preBuild") { dependsOn(packLibrary) }
 android {
+    sourceSets["main"].assets.setSrcDirs(listOf(libraryDir.get().asFile))
+    sourceSets["androidTest"].assets.srcDir("src/main/assets")
     namespace = "org.gasczoology.valueeducation"
     compileSdk = 35
     defaultConfig {
         applicationId = "org.gasczoology.valueeducation"
         minSdk = 23
         targetSdk = 35
-        versionCode = 3
-        versionName = "0.3.0"
+        versionCode = 4
+        versionName = "0.4.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     buildFeatures { compose = true }

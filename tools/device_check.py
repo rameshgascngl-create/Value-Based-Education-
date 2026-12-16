@@ -36,6 +36,8 @@ if shell("getprop","ro.kernel.qemu") != "1":
     raise RuntimeError("A disposable emulator is required")
 shell("cmd","overlay","enable-exclusive","--category","com.android.internal.systemui.navbar.gestural")
 shell("settings","put","system","font_scale","1.3")
+print("Profile",shell("getprop","ro.build.version.sdk"),shell("wm","size"))
+print("System UI",shell("cmd","overlay","list","com.android.systemui")[:500])
 time.sleep(2)
 print("Font scale",shell("settings","get","system","font_scale"))
 print("Navigation mode",shell("settings","get","secure","navigation_mode"))

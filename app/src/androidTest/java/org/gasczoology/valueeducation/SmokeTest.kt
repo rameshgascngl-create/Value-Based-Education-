@@ -12,6 +12,13 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class SmokeTest {
+    private fun loaded() {
+        compose.waitForIdle()
+        compose.waitUntil(30000) {
+            compose.onAllNodesWithTag("loading").fetchSemanticsNodes().isEmpty()
+        }
+        compose.waitForIdle()
+    }
     @get:Rule val compose = createAndroidComposeRule<MainActivity>()
 
     @Test fun launchAndOpenSearch() {
@@ -19,7 +26,9 @@ class SmokeTest {
             compose.onAllNodesWithText("VALUE EDUCATION").fetchSemanticsNodes().isNotEmpty()
         }
         compose.onNodeWithText("English", ignoreCase = false).performClick()
+        loaded()
         compose.onNodeWithText("Search all chapters").performClick()
+        loaded()
         compose.onNodeWithText("Search English or Tamil").assertIsDisplayed()
     }
 
@@ -29,18 +38,23 @@ class SmokeTest {
         }
         fun click(label: String) {
             compose.onNodeWithText(label).performScrollTo().performClick()
+        loaded()
         }
         fun back() = compose.runOnUiThread { compose.activity.onBackPressedDispatcher.onBackPressed() }
         val title = "சமூக நீதியின் பொருளும் தேவையும்"
         compose.onNodeWithText("English").performClick()
+        loaded()
         click("Search all chapters")
         compose.onNode(hasSetTextAction()).performTextInput(java.text.Normalizer.normalize(title, java.text.Normalizer.Form.NFD))
         click("Meaning and Need for Social Justice")
         compose.onNodeWithText("தமிழ்").performClick()
+        loaded()
         compose.onNodeWithText("1. $title").assertExists()
         compose.onNodeWithText("Both").performClick()
+        loaded()
         compose.onNodeWithText("1. Meaning and Need for Social Justice\n\n$title").assertExists()
         compose.onNodeWithText("English").performClick()
+        loaded()
         click("Bookmark")
         click("Mark read")
         compose.activityRule.scenario.recreate()
@@ -67,12 +81,14 @@ class SmokeTest {
         }
         fun click(label: String) {
             compose.onNodeWithText(label).performScrollTo().performClick()
+        loaded()
         }
         fun back() {
             compose.runOnUiThread { compose.activity.onBackPressedDispatcher.onBackPressed() }
             compose.waitForIdle()
         }
         compose.onNodeWithText("English").performClick()
+        loaded()
         at(2)
         click("1. Social Justice")
         click("1. Meaning and Need for Social Justice")
@@ -86,11 +102,13 @@ class SmokeTest {
         at(6)
         click("Exam preparation")
         compose.onAllNodesWithText("+ Model answer")[0].performScrollTo().performClick()
+        loaded()
         compose.onNodeWithText("− Model answer").assertExists()
         back()
         at(6)
         click("Case studies")
         compose.onAllNodesWithText("+ Model reasoning")[0].performScrollTo().performClick()
+        loaded()
         compose.onNodeWithText("− Model reasoning").assertExists()
         back()
         at(6)
@@ -110,6 +128,7 @@ class SmokeTest {
         compose.onNodeWithText("reads bundled content offline", substring = true).assertExists()
         click("Clear study data")
         compose.onNodeWithText("Cancel").performClick()
+        loaded()
     }
 
     private fun englishHome() {
@@ -117,10 +136,12 @@ class SmokeTest {
             compose.onAllNodesWithText("VALUE EDUCATION").fetchSemanticsNodes().isNotEmpty()
         }
         compose.onNodeWithText("English").performClick()
+        loaded()
     }
     private fun open(index:Int, text:String) {
         compose.onNode(hasScrollToIndexAction()).performScrollToIndex(index)
         compose.onNodeWithText(text).performScrollTo().performClick()
+        loaded()
     }
     private fun pop() {
         compose.runOnUiThread { compose.activity.onBackPressedDispatcher.onBackPressed() }
@@ -153,6 +174,7 @@ class SmokeTest {
         pop()
         open(1,"Continue reading · Meaning and Need for Social Justice")
         compose.onNodeWithText("Bookmark").performClick()
+        loaded()
         pop()
         open(1,"Bookmarks")
         open(0,"Remove bookmark")
@@ -163,7 +185,7 @@ class SmokeTest {
 
     @Test fun allLessons() {
         englishHome()
-        val units=compose.activity.assets.open("content.json").bufferedReader().use {
+        val units=androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().context.assets.open("content.json").bufferedReader().use {
             org.json.JSONObject(it.readText()).getJSONArray("units")
         }
         val started=android.os.SystemClock.elapsedRealtime()
@@ -181,6 +203,7 @@ class SmokeTest {
                 val sections=c.getJSONArray("sections")
                 for (mode in listOf("English","தமிழ்","Both")) {
                     compose.onNodeWithText(mode).performClick()
+        loaded()
                     for (k in 0 until sections.length()) {
                         val section=sections.getJSONObject(k)
                         val body=section.getJSONObject("body")
@@ -198,6 +221,7 @@ class SmokeTest {
                     count++
                 }
                 compose.onNodeWithText("English").performClick()
+        loaded()
                 if((c.optJSONArray("evidenceLabs")?.length() ?: 0) > 0) {
                     open(sections.length()+1,"Evidence exercises")
                     pop()
@@ -222,6 +246,7 @@ class SmokeTest {
         pop()
         compose.onNode(hasScrollToIndexAction()).performScrollToIndex(7)
         compose.onAllNodesWithText("Concept map")[0].performScrollTo().performClick()
+        loaded()
         compose.onNode(hasScrollToIndexAction()).performScrollToIndex(0)
         compose.onNodeWithText("Resource allocation").assertExists()
         pop()
@@ -235,8 +260,10 @@ class SmokeTest {
             SemanticsMatcher.keyIsDefined(androidx.compose.ui.semantics.SemanticsProperties.Heading)
         )
         compose.onNodeWithText("தமிழ்").performClick()
+        loaded()
         compose.onNodeWithText("அணுகல் இடைவெளி").assertExists()
         compose.onNodeWithText("Both").performClick()
+        loaded()
         compose.onNodeWithText("Access gap\n\nஅணுகல் இடைவெளி").assertExists()
     }
 }

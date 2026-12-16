@@ -18,6 +18,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - run: python3 tools/validate_content.py
       - run: ./gradlew :app:testDebugUnitTest :app:assembleDebug :app:lintDebug :app:assembleDebugAndroidTest --stacktrace
+      - name: Verify APK signature
+        run: $ANDROID_HOME/build-tools/35.0.0/apksigner verify --verbose app/build/outputs/apk/debug/app-debug.apk
       - uses: actions/upload-artifact@v4
         with:
           name: ValueEducation-debug
@@ -51,3 +53,81 @@ jobs:
             app/build/reports/
             app/build/outputs/androidTest-results/
 
+
+  performance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+      - run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Archive and instrument the exact Phase XI baseline
+        run: |
+          mkdir baseline
+          git archive f6b226937491b2b85154ceca2411e65f93e34d6e | tar -x -C baseline
+          python3 tools/instrument_baseline.py baseline
+          ./gradlew -p baseline assembleDebug
+          cp baseline/app/build/outputs/apk/debug/app-debug.apk baseline/
+          ./gradlew assembleDebug
+      - name: Enable KVM
+        run: sudo chmod 666 /dev/kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          profile: pixel_2
+          arch: x86_64
+          disable-animations: true
+          ram-size: 1536M
+          heap-size: 192M
+          script: |
+            adb shell wm size 720x1280
+            adb shell wm density 320
+            adb shell cat /proc/meminfo | head -1
+            python3 tools/benchmark.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: startup-benchmark
+          path: timings.json
+  android11:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+      - run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
+      - uses: gradle/actions/setup-gradle@v4
+      - run: ./gradlew assembleDebug
+      - name: Enable KVM
+        run: sudo chmod 666 /dev/kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          target: google_apis
+          profile: pixel_2
+          arch: x86_64
+          disable-animations: true
+          ram-size: 1536M
+          heap-size: 192M
+          script: |
+            adb shell wm size 720x1280
+            adb shell wm density 320
+            adb shell cat /proc/meminfo | head -1
+            adb install app/build/outputs/apk/debug/app-debug.apk
+            python3 tools/device_check.py
