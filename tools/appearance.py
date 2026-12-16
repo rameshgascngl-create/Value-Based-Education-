@@ -29,16 +29,41 @@ out.mkdir(exist_ok=True)
 tap("English")
 tap("Continue reading")
 tap("தமிழ்")
-for scale in ["1.0","1.3","1.5","2.0"]:
-    shell("settings","put","system","font_scale",scale)
-    for rotation in ["0","1"]:
-        shell("wm","user-rotation","lock",rotation)
-        time.sleep(2)
-        xml=tree()
+# Rotate once per group. Wait for the actual accessibility tree and for
+# configuration changes to settle instead of assuming a fixed delay.
+for rotation in ["0","1"]:
+    shell("settings","put","system","accelerometer_rotation","0")
+    shell("settings","put","system","user_rotation",rotation)
+    shell("wm","user-rotation","lock",rotation)
+    for scale in ["1.0","1.3","1.5","2.0"]:
+        shell("settings","put","system","font_scale",scale)
+        time.sleep(3)
+        for attempt in range(8):
+            xml=tree()
+            root=ET.fromstring(xml)
+            if root.get("rotation")==rotation and "தமிழ்" in xml and "சமூக" in xml:
+                break
+            time.sleep(1)
+            shell("wm","user-rotation","lock",rotation)
         name=scale+"-"+rotation
         (out/(name+".xml")).write_text(xml,encoding="utf8")
         (out/(name+".png")).write_bytes(adb("exec-out","screencap","-p"))
-        root=ET.fromstring(xml)
         assert root.get("rotation")==rotation,(name,root.get("rotation"))
         assert "தமிழ்" in xml and "சமூக" in xml,name
-        print("Captured",name)
+        assert float(shell("settings","get","system","font_scale"))==float(scale)
+        print("Captured",name,flush=True)
+    # Capture a paragraph at the largest scale as well as the chapter controls.
+    if rotation=="0":
+        y1,y2="1120","530"
+    else:
+        y1,y2="620","340"
+    for attempt in range(7):
+        shell("input","swipe","300",y1,"300",y2,"600")
+        time.sleep(.7)
+        xml=tree()
+        if "கண்ணியத்துடன்" in xml: break
+    (out/("body-"+rotation+".png")).write_bytes(adb("exec-out","screencap","-p"))
+    assert "கண்ணியத்துடன்" in xml,"Paragraph could not be reached"
+    for _ in range(3):
+        shell("input","swipe","300",y2,"300",y1,"100")
+        time.sleep(.4)

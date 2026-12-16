@@ -1,0 +1,287 @@
+[
+  {
+    "build": "before",
+    "mode": "cold",
+    "iteration": 1,
+    "homeMs": 14674,
+    "compositionToFramesMs": 515,
+    "phasesUs": {
+      "read-base": "1102232",
+      "validation": "1010",
+      "parse-base": "1219380",
+      "read-overlay": "7598",
+      "parse-overlay": "29052",
+      "merge": "6796",
+      "indexes": "9328593",
+      "restore": "2349"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "warm",
+    "iteration": 1,
+    "homeMs": 5714,
+    "compositionToFramesMs": 167,
+    "phasesUs": {
+      "read-base": "294266",
+      "validation": "466",
+      "parse-base": "333417",
+      "read-overlay": "17650",
+      "parse-overlay": "79510",
+      "merge": "3114",
+      "indexes": "3730994",
+      "restore": "838"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "cold",
+    "iteration": 2,
+    "homeMs": 8530,
+    "compositionToFramesMs": 333,
+    "phasesUs": {
+      "read-base": "508927",
+      "validation": "1181",
+      "parse-base": "343459",
+      "read-overlay": "13682",
+      "parse-overlay": "43995",
+      "merge": "14880",
+      "indexes": "5074880",
+      "restore": "27961"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "warm",
+    "iteration": 2,
+    "homeMs": 3490,
+    "compositionToFramesMs": 116,
+    "phasesUs": {
+      "read-base": "158920",
+      "validation": "510",
+      "parse-base": "200213",
+      "read-overlay": "41023",
+      "parse-overlay": "60329",
+      "merge": "6421",
+      "indexes": "2473135",
+      "restore": "761"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "cold",
+    "iteration": 3,
+    "homeMs": 11187,
+    "compositionToFramesMs": 547,
+    "phasesUs": {
+      "read-base": "381164",
+      "validation": "894",
+      "parse-base": "412329",
+      "read-overlay": "17207",
+      "parse-overlay": "49238",
+      "merge": "17820",
+      "indexes": "7724018",
+      "restore": "7709"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "warm",
+    "iteration": 3,
+    "homeMs": 4310,
+    "compositionToFramesMs": 116,
+    "phasesUs": {
+      "read-base": "203201",
+      "validation": "394",
+      "parse-base": "91159",
+      "read-overlay": "9450",
+      "parse-overlay": "26458",
+      "merge": "1594",
+      "indexes": "3528893",
+      "restore": "1045"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "cold",
+    "iteration": 4,
+    "homeMs": 6100,
+    "compositionToFramesMs": 266,
+    "phasesUs": {
+      "read-base": "272145",
+      "validation": "840",
+      "parse-base": "187554",
+      "read-overlay": "18563",
+      "parse-overlay": "37820",
+      "merge": "9020",
+      "indexes": "3931470",
+      "restore": "2423"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "warm",
+    "iteration": 4,
+    "homeMs": 2706,
+    "compositionToFramesMs": 96,
+    "phasesUs": {
+      "read-base": "158894",
+      "validation": "408",
+      "parse-base": "131648",
+      "read-overlay": "4461",
+      "parse-overlay": "20785",
+      "merge": "2692",
+      "indexes": "2097334",
+      "restore": "855"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "cold",
+    "iteration": 5,
+    "homeMs": 6123,
+    "compositionToFramesMs": 249,
+    "phasesUs": {
+      "read-base": "368466",
+      "validation": "852",
+      "parse-base": "208356",
+      "read-overlay": "6646",
+      "parse-overlay": "20510",
+      "merge": "5440",
+      "indexes": "4155441",
+      "restore": "5929"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "warm",
+    "iteration": 5,
+    "homeMs": 5473,
+    "compositionToFramesMs": 165,
+    "phasesUs": {
+      "read-base": "184298",
+      "validation": "685",
+      "parse-base": "181662",
+      "read-overlay": "9257",
+      "parse-overlay": "25032",
+      "merge": "8088",
+      "indexes": "4565045",
+      "restore": "1038"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "cold",
+    "iteration": 1,
+    "homeMs": 1636,
+    "compositionToFramesMs": 269,
+    "phasesUs": {
+      "read-catalog": "52702",
+      "parse-catalog": "38252",
+      "validation": "253",
+      "restore": "7055"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "warm",
+    "iteration": 1,
+    "homeMs": 485,
+    "compositionToFramesMs": 283,
+    "phasesUs": {
+      "restore": "22461"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "cold",
+    "iteration": 2,
+    "homeMs": 1926,
+    "compositionToFramesMs": 246,
+    "phasesUs": {
+      "read-catalog": "45775",
+      "parse-catalog": "16698",
+      "validation": "279",
+      "restore": "6396"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "warm",
+    "iteration": 2,
+    "homeMs": 330,
+    "compositionToFramesMs": 180,
+    "phasesUs": {
+      "restore": "1325"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "cold",
+    "iteration": 3,
+    "homeMs": 1317,
+    "compositionToFramesMs": 148,
+    "phasesUs": {
+      "read-catalog": "10023",
+      "parse-catalog": "21021",
+      "validation": "224",
+      "restore": "7025"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "warm",
+    "iteration": 3,
+    "homeMs": 387,
+    "compositionToFramesMs": 225,
+    "phasesUs": {
+      "restore": "1906"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "cold",
+    "iteration": 4,
+    "homeMs": 1383,
+    "compositionToFramesMs": 165,
+    "phasesUs": {
+      "read-catalog": "24959",
+      "parse-catalog": "27489",
+      "validation": "228",
+      "restore": "9329"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "warm",
+    "iteration": 4,
+    "homeMs": 480,
+    "compositionToFramesMs": 280,
+    "phasesUs": {
+      "restore": "7398"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "cold",
+    "iteration": 5,
+    "homeMs": 1433,
+    "compositionToFramesMs": 228,
+    "phasesUs": {
+      "read-catalog": "7846",
+      "parse-catalog": "26691",
+      "validation": "229",
+      "restore": "4024"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "warm",
+    "iteration": 5,
+    "homeMs": 427,
+    "compositionToFramesMs": 297,
+    "phasesUs": {
+      "restore": "13517"
+    }
+  }
+]

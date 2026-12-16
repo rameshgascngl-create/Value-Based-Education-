@@ -88,20 +88,32 @@ else:
     locate("VALUE EDUCATION")
     print("Hardware Back reached home. Gesture input failed on this profile.")
     # A control outside the application distinguishes an OS-wide failure.
-    shell("am","start","-W","-a","android.settings.DISPLAY_SETTINGS")
     def top():
-        return next(line.strip() for line in shell("dumpsys","activity","activities").splitlines()
+        return next(line.strip().split(" u0 ")[1].split()[0] for line in shell("dumpsys","activity","activities").splitlines()
                     if "mResumedActivity" in line)
-    time.sleep(1)
-    before=top()
-    assert "com.android.settings" in before,before
-    for start,end in [(width-2,width//2),(0,width//2)]:
-        shell("input","touchscreen","swipe",start,height//2,end,height//2,190)
-        time.sleep(1)
-        print("Settings control",before,top())
-        assert top()==before,"Gesture works in Settings but failed in the reader"
+    def display_settings():
+        shell("am","start","-W","-a","android.settings.DISPLAY_SETTINGS")
+        time.sleep(.8)
+        assert "DisplaySettings" in top(),top()
+    # Establish the actual Back destination. A tap into Wallpaper also
+    # changes the resumed activity, but that is forward navigation.
+    display_settings()
     shell("input","keyevent","KEYCODE_BACK")
     time.sleep(1)
-    assert top()!=before,"Control screen does not respond to Back"
+    parent=top()
+    assert "DisplaySettings" not in parent,parent
+    for start,end in [(width-2,width//2),(0,width//2)]:
+        display_settings()
+        shell("input","touchscreen","swipe",start,height//2,end,height//2,190)
+        time.sleep(1)
+        result=top()
+        print("Settings edge destination",result,"hardware Back destination",parent)
+        assert result!=parent,"Edge Back works in Settings but failed in the reader"
+        assert "com.android.settings" in result,result
+        for _ in range(3):
+            if top()==parent: break
+            shell("input","keyevent","KEYCODE_BACK")
+            time.sleep(.7)
+        assert top()==parent,"Could not reproduce hardware Back destination"
     assert shell("getprop","ro.build.version.sdk")=="30" and "320x640" in size
-    print("::warning::Android 11 generic image: edge input unavailable in Settings and reader. Hardware Back passed in both.")
+    print("::warning::Android 11 generic image: edge Back unavailable in Settings and reader. Hardware Back passed in both.")
