@@ -26,6 +26,10 @@ import org.json.JSONObject
 import org.json.JSONArray
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.semantics.isTraversalGroup
+import androidx.compose.ui.semantics.traversalIndex
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.platform.testTag
 
@@ -207,10 +211,8 @@ class MainActivity:ComponentActivity(){
     }
     val ch=if(ready) parts.getOrNull(1)?.takeIf{it in data.byId}?.let{data.chapter(it)} else null
     var recent by remember { mutableStateOf(prefs.getString("recent",null)) }
-    remember {
-        Log.i("ReaderTiming","restore="+(SystemClock.elapsedRealtimeNanos()-restoreStart)/1000+"us")
-        Unit
-    }
+    val restoreUs=remember { (SystemClock.elapsedRealtimeNanos()-restoreStart)/1000 }
+    LaunchedEffect(Unit) { Log.i("ReaderTiming","restore="+restoreUs+"us") }
     LaunchedEffect(route,ready) {
         if (page=="chapter" && ch!=null) {
             recent=ch.str("id")
@@ -218,10 +220,10 @@ class MainActivity:ComponentActivity(){
         }
     }
     BackHandler(stack.size>1){back()}
-    Scaffold(topBar={TopAppBar(title={Text(if(page=="home")"VALUE EDUCATION" else tr(lang,"Study centre","கற்றல் மையம்"))},navigationIcon={if(stack.size>1)TextButton(onClick={back()}){Text(tr(lang,"Back","பின்"))}})}){p->
+    Scaffold(topBar={TopAppBar(modifier=Modifier.semantics { isTraversalGroup=true; traversalIndex=-2f },title={Text(if(page=="home")"VALUE EDUCATION" else tr(lang,"Study centre","கற்றல் மையம்"),maxLines=1,overflow=TextOverflow.Ellipsis,modifier=Modifier.semantics{heading()})},navigationIcon={if(stack.size>1)TextButton(onClick={back()}){Text(tr(lang,"Back","பின்"))}})}){p->
         Column(Modifier.fillMaxSize().padding(p)){
-            Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal=12.dp),horizontalArrangement=Arrangement.spacedBy(8.dp)){
-                listOf("en" to "English","ta" to "தமிழ்","both" to "Both").forEach{(code,label)->FilterChip(selected=lang==code,onClick={lang=code;prefs.edit().putString("language",code).apply()},label={Text(label)})}
+            Row(Modifier.fillMaxWidth().semantics { isTraversalGroup=true; traversalIndex=-1f }.horizontalScroll(rememberScrollState()).padding(horizontal=12.dp),horizontalArrangement=Arrangement.spacedBy(8.dp)){
+                listOf("en" to "English","ta" to "தமிழ்","both" to "Both").forEach{(code,label)->FilterChip(modifier=Modifier.heightIn(min=48.dp),selected=lang==code,onClick={lang=code;prefs.edit().putString("language",code).apply()},label={Text(label)})}
             }
             if(failed) Para(tr(lang,"Unable to load this section. Go back and retry.","இப்பகுதியைத் திறக்க இயலவில்லை. பின்சென்று மீண்டும் முயல்க."))
             else if(!ready) CircularProgressIndicator(Modifier.testTag("loading"))
@@ -229,7 +231,7 @@ class MainActivity:ComponentActivity(){
                 "home"-> LazyColumn(contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(12.dp)){
                     item{Text("விழுமியக் கல்வி",style=MaterialTheme.typography.headlineMedium);Para(data.catalog.t("objective",lang));Text(tr(lang,"Completed chapters: ${done.size}/30","முடித்த பாடங்கள்: ${done.size}/30"));LinearProgressIndicator(progress={done.size/30f},modifier=Modifier.fillMaxWidth())}
                     item{Tile(tr(lang,"Search all chapters","அனைத்துப் பாடங்களிலும் தேடுக")){go("search")};Tile(tr(lang,"Bookmarks","பக்கக்குறிகள்")){go("saved")}
-                        data.byId[recent]?.let { c ->
+                        recent?.let { data.byId[it] }?.let { c ->
                             Tile(tr(lang,"Continue reading","தொடர்ந்து படிக்கவும்")+" · "+c.t("title",lang)){go("chapter|"+c.str("id"))}
                         }
                     }
@@ -311,8 +313,8 @@ class MainActivity:ComponentActivity(){
 }
 @Composable private fun Heading(text:String){if(text.isNotBlank())Text(text,style=MaterialTheme.typography.titleLarge,fontWeight=FontWeight.SemiBold,lineHeight=34.sp,modifier=Modifier.semantics { heading() }.padding(top=12.dp,bottom=6.dp))}
 @Composable private fun Para(text:String, modifier:Modifier=Modifier){if(text.isNotBlank())SelectionContainer{Text(text,style=MaterialTheme.typography.bodyLarge,fontSize=18.sp,lineHeight=31.sp,letterSpacing=0.sp,modifier=modifier.padding(vertical=8.dp))}}
-@Composable private fun Tile(text:String,onClick:()->Unit){OutlinedCard(onClick=onClick,modifier=Modifier.fillMaxWidth().padding(vertical=4.dp)){Text(text,modifier=Modifier.padding(16.dp),style=MaterialTheme.typography.titleMedium)}}
-@Composable private fun Reveal(label:String,text:String){if(text.isNotBlank()){var visible by rememberSaveable(label){mutableStateOf(false)};TextButton(onClick={visible=!visible}){Text(if(visible)"− $label" else "+ $label")};if(visible)Para(text)}}
+@Composable private fun Tile(text:String,onClick:()->Unit){OutlinedCard(onClick=onClick,modifier=Modifier.fillMaxWidth().heightIn(min=48.dp).padding(vertical=4.dp)){Text(text,modifier=Modifier.padding(16.dp),style=MaterialTheme.typography.titleMedium)}}
+@Composable private fun Reveal(label:String,text:String){if(text.isNotBlank()){var visible by rememberSaveable{mutableStateOf(false)};TextButton(modifier=Modifier.semantics{stateDescription=if(visible)"Expanded / விரிந்துள்ளது" else "Collapsed / சுருங்கியுள்ளது"},onClick={visible=!visible}){Text(if(visible)"− $label" else "+ $label")};if(visible)Para(text)}}
 @Composable private fun Ref(o:JSONObject){Para(o.str("title"));Para(o.str("url"))}
 @Composable private fun Quiz(qs:List<JSONObject>,l:String,answers:JSONObject,update:((JSONObject)->Unit)->Unit){
     if(qs.isEmpty()){Para(tr(l,"No questions available.","வினாக்கள் இல்லை."));return}
@@ -321,7 +323,7 @@ class MainActivity:ComponentActivity(){
     val quizList=androidx.compose.foundation.lazy.rememberLazyListState()
     LaunchedEffect(pos){quizList.scrollToItem(0)}
     LazyColumn(state=quizList,contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(10.dp)){
-        item{Text("${pos+1}/${qs.size} • ${tr(l,"Score","மதிப்பெண்")}: $score/$attempted");Heading(q.t("question",l));Para(q.str("cognitiveLevel"))};items(q.arr("options").size){i->val option=q.arr("options")[i];OutlinedCard(onClick={if(selected<0)update { it.put(id,i) }},modifier=Modifier.fillMaxWidth()){Row(Modifier.padding(10.dp)){RadioButton(selected=selected==i,onClick=null);Text(bilingual(option,l),modifier=Modifier.padding(8.dp))}}};if(selected>=0)item{Heading(if(selected==correct)tr(l,"Correct","சரி") else tr(l,"Review the answer","விடையை மீள்பார்க்கவும்"));Para(q.arr("options").getOrNull(correct)?.let{bilingual(it,l)}.orEmpty());Para(q.t("explanation",l))};item{Row(horizontalArrangement=Arrangement.spacedBy(12.dp)){OutlinedButton(onClick={pos--},enabled=pos>0){Text(tr(l,"Previous","முந்தையது"))};Button(onClick={pos++},enabled=pos<qs.lastIndex){Text(tr(l,"Next","அடுத்தது"))}}}
+        item{Text("${pos+1}/${qs.size} • ${tr(l,"Score","மதிப்பெண்")}: $score/$attempted");Heading(q.t("question",l));Para(q.str("cognitiveLevel"))};items(q.arr("options").size){i->val option=q.arr("options")[i];OutlinedCard(onClick={if(selected<0)update { it.put(id,i) }},modifier=Modifier.fillMaxWidth()){Row(Modifier.padding(10.dp)){RadioButton(selected=selected==i,onClick=null);Text(bilingual(option,l),modifier=Modifier.padding(8.dp))}}};if(selected>=0)item{Heading(if(selected==correct)tr(l,"Correct","சரி") else tr(l,"Review the answer","விடையை மீள்பார்க்கவும்"));Para(q.arr("options").getOrNull(correct)?.let{bilingual(it,l)}.orEmpty());Para(q.t("explanation",l))};item{Column{OutlinedButton(onClick={pos--},enabled=pos>0){Text(tr(l,"Previous","முந்தையது"))};Button(onClick={pos++},enabled=pos<qs.lastIndex){Text(tr(l,"Next","அடுத்தது"))}}}
         item { TextButton(onClick={reset=true}){ Text(tr(l,"Restart quiz","வினாடி வினாவை மீண்டும் தொடங்குக")) } }
     }
     if(reset) AlertDialog(onDismissRequest={reset=false},title={Text(tr(l,"Clear answers for this quiz?","இந்த வினாக்களுக்கான விடைகளை அழிக்கவா?"))},confirmButton={TextButton(onClick={update { copy -> qs.forEach { copy.remove(it.str("id")) } };pos=0;reset=false}){Text(tr(l,"Restart","மீண்டும் தொடங்குக"))}},dismissButton={TextButton(onClick={reset=false}){Text(tr(l,"Cancel","வேண்டாம்"))}})

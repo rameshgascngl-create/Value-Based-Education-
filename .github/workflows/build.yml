@@ -40,10 +40,12 @@ jobs:
             adb shell wm size 720x1280
             adb shell wm density 320
             adb shell cat /proc/meminfo | head -1
+            adb shell cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.gestural
             ./gradlew connectedDebugAndroidTest
             adb logcat -d -s ReadingAudit:I
             adb install -r app/build/outputs/apk/debug/app-debug.apk
             python3 tools/device_check.py
+            python3 tools/appearance.py
             adb logcat -d -s ReadingAudit:I
       - uses: actions/upload-artifact@v4
         if: always()
@@ -52,6 +54,7 @@ jobs:
           path: |
             app/build/reports/
             app/build/outputs/androidTest-results/
+            appearance/
 
 
   performance:
@@ -99,6 +102,14 @@ jobs:
           name: startup-benchmark
           path: timings.json
   android11:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - profile: pixel_2
+            target: google_apis
+          - profile: ''
+            target: default
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -119,8 +130,8 @@ jobs:
       - uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 30
-          target: google_apis
-          profile: pixel_2
+          target: ${{ matrix.target }}
+          profile: ${{ matrix.profile }}
           arch: x86_64
           disable-animations: true
           ram-size: 1536M

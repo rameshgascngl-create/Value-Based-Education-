@@ -1,1 +1,906 @@
-{"changes": {}, "definitions": {}, "sections": {}}
+{
+  "changes": {
+    "ve-ch01-xi-2": {
+      "id": "ve-ch01-xi-2",
+      "question": {
+        "en": "A lab lends devices first to students who lack one at home. Which allocation principle guides the priority?",
+        "ta": "வீட்டில் கருவி இல்லாத மாணவர்களுக்கு ஆய்வகம் முதலில் கருவிகளை இரவலாக வழங்குகிறது. முன்னுரிமையின் அடிப்படை என்ன?"
+      },
+      "options": [
+        {
+          "en": "Formal equality",
+          "ta": "விதிசார் சமத்துவம்"
+        },
+        {
+          "en": "Substantive equality",
+          "ta": "நடைமுறைச் சமத்துவம்"
+        },
+        {
+          "en": "Equity",
+          "ta": "சமநீதி"
+        },
+        {
+          "en": "Procedural justice",
+          "ta": "நடைமுறைசார் நீதி"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Fair support responsive to different needs and barriers. Compare with Formal equality Application of equal rules without prohibited distinctions.",
+        "ta": "மாறுபட்ட தேவைகள் மற்றும் தடைகளுக்கேற்ற நியாயமான ஆதரவு. இதனுடன் ஒப்பிடுக விதிசார் சமத்துவம் தடைசெய்யப்பட்ட வேறுபாடுகளின்றிச் சமமான விதிகளைப் பயன்படுத்துதல்."
+      }
+    },
+    "ve-ch02-xi-2": {
+      "id": "ve-ch02-xi-2",
+      "question": {
+        "en": "Overall attendance is steady. An analyst separates the figures by bus route and finds a decline on one route. Which step revealed it?",
+        "ta": "மொத்த வருகை மாறவில்லை. பேருந்துத் தடம் வாரியாகப் பார்த்தபோது ஒரு தடத்தில் மட்டும் வருகை குறைந்துள்ளது. எது இதை வெளிப்படுத்தியது?"
+      },
+      "options": [
+        {
+          "en": "Percentage point",
+          "ta": "சதவீதப் புள்ளி"
+        },
+        {
+          "en": "Denominator",
+          "ta": "கீழெண் (பின்னத்தின் பகுதி)"
+        },
+        {
+          "en": "Relative change",
+          "ta": "ஒப்பீட்டு மாற்றம்"
+        },
+        {
+          "en": "Disaggregation",
+          "ta": "பிரிவுவாரிப் பகுப்பாய்வு"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Separating data into relevant subgroups to examine differences. Compare with Percentage point Absolute difference between two percentages.",
+        "ta": "வேறுபாடுகளை ஆராயத் தரவுகளைப் பொருத்தமான துணைக் குழுக்களாகப் பிரித்தல். இதனுடன் ஒப்பிடுக சதவீதப் புள்ளி இரு சதவீத விகிதங்களுக்கு இடையிலான நேரடி வேறுபாடு."
+      }
+    },
+    "ve-ch03-xi-2": {
+      "id": "ve-ch03-xi-2",
+      "question": {
+        "en": "Missed classes reduce access to mentoring. Without mentoring, fewer students secure placements. What describes the chain as a whole?",
+        "ta": "வகுப்புக்கு வராததால் வழிகாட்டல் கிடைப்பதில்லை. வழிகாட்டல் இல்லாததால் வேலை பெறும் வாய்ப்பும் குறைகிறது. இந்தத் தொடர் விளைவைக் குறிப்பது எது?"
+      },
+      "options": [
+        {
+          "en": "Indirect discrimination",
+          "ta": "மறைமுகப் பாகுபாடு"
+        },
+        {
+          "en": "Institutional barrier",
+          "ta": "நிறுவன அமைப்புசார் தடை"
+        },
+        {
+          "en": "Selection criteria",
+          "ta": "தேர்வு அளவுகோல்கள்"
+        },
+        {
+          "en": "Cumulative disadvantage",
+          "ta": "படிப்படியாகக் குவியும் பாதகங்கள்"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "A process in which earlier disadvantages contribute to later ones. Compare with Indirect discrimination An apparently neutral rule that unfairly disadvantages a group; legal tests vary.",
+        "ta": "முந்தைய பாதகங்கள் பிந்தைய பாதகங்களை உருவாக்கும் செயல்முறை. இதனுடன் ஒப்பிடுக மறைமுகப் பாகுபாடு நடுநிலையாகத் தோன்றியும் ஒரு குழுவை நியாயமின்றிப் பாதிக்கும் விதி; சட்ட அளவுகோல்கள் மாறுபடும்."
+      }
+    },
+    "ve-ch04-xi-2": {
+      "id": "ve-ch04-xi-2",
+      "question": {
+        "en": "A student is enrolled but never receives invitations to study groups or access to shared notes. What describes the resulting lack of participation?",
+        "ta": "மாணவர் சேர்க்கை பெற்றும் படிப்புக் குழு அழைப்போ பகிரப்படும் குறிப்புகளோ அவருக்குக் கிடைப்பதில்லை. இப்பங்கேற்பின்மையைக் குறிப்பது எது?"
+      },
+      "options": [
+        {
+          "en": "Stereotype",
+          "ta": "ஒருபடித்தான பொதுமதிப்பீடு"
+        },
+        {
+          "en": "Social exclusion",
+          "ta": "சமூக விலக்கல்"
+        },
+        {
+          "en": "Social stratification",
+          "ta": "சமூகப் படிநிலையாக்கம்"
+        },
+        {
+          "en": "Discrimination",
+          "ta": "பாகுபாடு"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Processes preventing meaningful participation in society. Compare with Stereotype An oversimplified belief about members of a group.",
+        "ta": "சமூகத்தில் பொருளுள்ள பங்கேற்பைத் தடுக்கும் செயல்முறைகள். இதனுடன் ஒப்பிடுக ஒருபடித்தான பொதுமதிப்பீடு ஒரு குழுவினரைப் பற்றிய மிகையான எளிமைப்படுத்தப்பட்ட பொதுக் கருத்து."
+      }
+    },
+    "ve-ch05-xi-2": {
+      "id": "ve-ch05-xi-2",
+      "question": {
+        "en": "After paid work and caring for relatives, a student has enough money for books but no hours left to read. What is the immediate constraint?",
+        "ta": "ஊதிய வேலைக்கும் குடும்பப் பராமரிப்புக்கும் பிறகு நூல் வாங்கப் பணம் இருந்தும் படிக்க நேரமில்லை. உடனடித் தடை என்ன?"
+      },
+      "options": [
+        {
+          "en": "Agency",
+          "ta": "தன்னாட்சி ஆற்றல்"
+        },
+        {
+          "en": "Patriarchy",
+          "ta": "ஆணாதிக்கம்"
+        },
+        {
+          "en": "Time poverty",
+          "ta": "நேர வறுமை"
+        },
+        {
+          "en": "Intersectionality",
+          "ta": "ஒன்றிணையும் சமூகப் பாதிப்புகள்"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Insufficient discretionary time after necessary work and care. Compare with Agency Capacity to act and influence decisions affecting one's life.",
+        "ta": "அவசியமான வேலை, பராமரிப்புக்குப் பிறகு தனக்கான நேரமின்மை. இதனுடன் ஒப்பிடுக தன்னாட்சி ஆற்றல் தன் வாழ்க்கையைப் பாதிக்கும் முடிவுகளில் செயல்படவும் செல்வாக்குச் செலுத்தவும் உள்ள ஆற்றல்."
+      }
+    },
+    "ve-ch06-xi-2": {
+      "id": "ve-ch06-xi-2",
+      "question": {
+        "en": "To study a reform meeting, a historian consults the original minutes written that day. How should this record be classified?",
+        "ta": "சீர்திருத்தக் கூட்டத்தை ஆராய வரலாற்றாசிரியர் அன்றே எழுதிய அசல் கூட்டக் குறிப்பைப் பார்க்கிறார். அது எந்த வகைச் சான்று?"
+      },
+      "options": [
+        {
+          "en": "Secondary source",
+          "ta": "இரண்டாம் நிலை ஆதாரம்"
+        },
+        {
+          "en": "Historical context",
+          "ta": "வரலாற்றுச் சூழல்"
+        },
+        {
+          "en": "Primary source",
+          "ta": "முதன்மை ஆதாரம்"
+        },
+        {
+          "en": "Outcome evaluation",
+          "ta": "விளைவு மதிப்பீடு"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Original evidence directly related to a historical event, statement or observation. Compare with Secondary source A work interpreting or synthesising primary or other sources.",
+        "ta": "வரலாற்று நிகழ்வு, கூற்று அல்லது அளவீட்டுடன் நேரடியாகத் தொடர்புடைய மூலச் சான்று. இதனுடன் ஒப்பிடுக இரண்டாம் நிலை ஆதாரம் முதன்மை அல்லது பிற ஆதாரங்களை விளக்கும் அல்லது தொகுக்கும் படைப்பு."
+      }
+    },
+    "ve-ch07-xi-2": {
+      "id": "ve-ch07-xi-2",
+      "question": {
+        "en": "A student asks a college to remove a barrier to participation. In the claim, what role does the student occupy?",
+        "ta": "பங்கேற்புக்கான தடையை நீக்குமாறு மாணவர் கல்லூரியிடம் கோருகிறார். இந்த உரிமைக் கோரிக்கையில் மாணவரின் நிலை என்ன?"
+      },
+      "options": [
+        {
+          "en": "Duty-bearer",
+          "ta": "கடமை கொண்டவர்"
+        },
+        {
+          "en": "Rights-holder",
+          "ta": "உரிமை கொண்டவர்"
+        },
+        {
+          "en": "Accountability",
+          "ta": "பொறுப்புக்கூறல்"
+        },
+        {
+          "en": "Human rights",
+          "ta": "மனித உரிமைகள்"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "A person or group entitled to a right. Compare with Duty-bearer An actor or institution with an obligation regarding a right.",
+        "ta": "ஓர் உரிமையைப் பெறத் தகுதியுடைய நபர் அல்லது குழு. இதனுடன் ஒப்பிடுக கடமை கொண்டவர் ஓர் உரிமை தொடர்பாகக் கடமை கொண்ட நபர் அல்லது நிறுவனம்."
+      }
+    },
+    "ve-ch08-xi-2": {
+      "id": "ve-ch08-xi-2",
+      "question": {
+        "en": "Two rules achieve the same safety goal. A committee prefers the one that restricts access less. What test is it applying?",
+        "ta": "இரு விதிகள் சம அளவு பாதுகாப்பு தருகின்றன. அணுகலைக் குறைவாகக் கட்டுப்படுத்தும் விதியைக் குழு தேர்வு செய்கிறது. எந்த நெறியைப் பயன்படுத்துகிறது?"
+      },
+      "options": [
+        {
+          "en": "Universality",
+          "ta": "உலகளாவிய தன்மை"
+        },
+        {
+          "en": "Proportionality",
+          "ta": "அளவுடைமை"
+        },
+        {
+          "en": "Inalienability",
+          "ta": "பறிக்க முடியாத தன்மை"
+        },
+        {
+          "en": "Indivisibility",
+          "ta": "பிரிக்க முடியாத தன்மை"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Assessment of whether a restriction is justified in relation to its purpose and harm. Compare with Universality The principle that human rights belong to everyone.",
+        "ta": "ஒரு கட்டுப்பாடு அதன் நோக்கத்திற்கும் பாதிப்பிற்கும் ஏற்ப நியாயமான அளவில் உள்ளதா என மதிப்பிடுதல். இதனுடன் ஒப்பிடுக உலகளாவிய தன்மை மனித உரிமைகள் அனைவருக்கும் உரியவை என்ற கொள்கை."
+      }
+    },
+    "ve-ch09-xi-2": {
+      "id": "ve-ch09-xi-2",
+      "question": {
+        "en": "A student sorts study cards into protected freedoms, policy principles, citizen duties and court orders. Which label belongs on the court-order card?",
+        "ta": "மாணவர் படிப்பு அட்டைகளை உரிமைகள், கொள்கை நெறிகள், குடிமக்களின் கடமைகள், நீதிமன்ற ஆணைகள் எனப் பிரிக்கிறார். நீதிமன்ற ஆணைக்கான அட்டையில் எந்தச் சொல் பொருந்தும்?"
+      },
+      "options": [
+        {
+          "en": "Writ",
+          "ta": "நீதிப்பேராணை"
+        },
+        {
+          "en": "Fundamental Rights",
+          "ta": "அடிப்படை உரிமைகள்"
+        },
+        {
+          "en": "Directive Principles",
+          "ta": "அரசின் வழிகாட்டும் நெறிமுறைகள்"
+        },
+        {
+          "en": "Fundamental Duties",
+          "ta": "அடிப்படைக் கடமைகள்"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "A formal judicial order under applicable legal authority. Compare with Fundamental Rights Constitutionally protected rights enforceable through legal remedies.",
+        "ta": "பொருந்தும் சட்ட அதிகாரத்தின்படி வழங்கப்படும் முறையான நீதிமன்ற ஆணை. இதனுடன் ஒப்பிடுக அடிப்படை உரிமைகள் சட்டத் தீர்வுகள் மூலம் நிலைநாட்டக்கூடிய அரசமைப்பால் பாதுகாக்கப்பட்ட உரிமைகள்."
+      }
+    },
+    "ve-ch10-xi-2": {
+      "id": "ve-ch10-xi-2",
+      "question": {
+        "en": "A support worker asks what the person needs, explains available options and respects informed choices. Which approach covers all three steps?",
+        "ta": "உதவியாளர் தேவையைக் கேட்டறிந்து வழிகளை விளக்கி, விவரமறிந்து எடுக்கும் முடிவை மதிக்கிறார். மூன்றையும் உள்ளடக்கிய அணுகுமுறை எது?"
+      },
+      "options": [
+        {
+          "en": "Equivalent learning outcome",
+          "ta": "சமமான கற்றல் விளைவு"
+        },
+        {
+          "en": "Survivor-centred response",
+          "ta": "பாதிக்கப்பட்டவரை மையமாகக் கொண்ட நடவடிக்கை"
+        },
+        {
+          "en": "Reporting bias",
+          "ta": "புகார் அல்லது தகவல் பதிவுச் சார்பு"
+        },
+        {
+          "en": "Confidentiality",
+          "ta": "தகவல் ரகசியத்தன்மை"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "A response prioritising safety, dignity and informed choice within legal duties. Compare with Retaliation Adverse treatment for reporting or participating in a complaint.",
+        "ta": "சட்டக் கடமைகளுக்குள் பாதுகாப்பு, கண்ணியம், தகவலறிந்த தேர்வுக்கு முன்னுரிமை அளிக்கும் நடவடிக்கை. இதனுடன் ஒப்பிடுக பழிவாங்கல் புகாரளித்ததற்காக அல்லது புகாரில் பங்கேற்றதற்காக ஏற்படுத்தும் பாதகமான நடத்தை."
+      }
+    },
+    "ve-ch11-xi-2": {
+      "id": "ve-ch11-xi-2",
+      "question": {
+        "en": "Before a school trip, adults identify hazards, allocate supervision and provide a way to report concerns. What is the shared purpose?",
+        "ta": "பள்ளிச் சுற்றுலாவுக்கு முன் இடர்களைக் கண்டறிந்து கண்காணிப்புப் பொறுப்பைப் பகிர்ந்து கவலைகளைத் தெரிவிக்க வழி செய்கின்றனர். இவற்றின் பொது நோக்கம் என்ன?"
+      },
+      "options": [
+        {
+          "en": "Autonomy",
+          "ta": "தன்னாட்சி"
+        },
+        {
+          "en": "Safeguarding",
+          "ta": "பாதுகாப்பு உறுதிப்படுத்தல்"
+        },
+        {
+          "en": "Informed consent",
+          "ta": "தகவலறிந்த ஒப்புதல்"
+        },
+        {
+          "en": "Consent",
+          "ta": "ஒப்புதல்"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Measures to prevent harm and respond appropriately to risks or abuse. Compare with Autonomy Capacity and freedom to make one's own decisions.",
+        "ta": "தீங்கைத் தடுத்து ஆபத்து அல்லது துன்புறுத்தலுக்கு உரிய நடவடிக்கை எடுக்கும் ஏற்பாடுகள். இதனுடன் ஒப்பிடுக தன்னாட்சி தனக்கான முடிவுகளை எடுக்கும் திறனும் சுதந்திரமும்."
+      }
+    },
+    "ve-ch12-xi-2": {
+      "id": "ve-ch12-xi-2",
+      "question": {
+        "en": "A group retains seats on a council but gradually loses influence over budgets and priorities. Which process describes this shift to the margins?",
+        "ta": "மன்றத்தில் இடங்கள் இருந்தும் வரவுசெலவிலும் முன்னுரிமைகளிலும் ஒரு குழுவின் செல்வாக்கு படிப்படியாகக் குறைகிறது. இந்த மாற்றம் எதைக் காட்டுகிறது?"
+      },
+      "options": [
+        {
+          "en": "Pluralism",
+          "ta": "பன்மைத்துவம்"
+        },
+        {
+          "en": "Marginalisation",
+          "ta": "விளிம்புநிலைக்குத் தள்ளப்படுதல்"
+        },
+        {
+          "en": "Social exclusion",
+          "ta": "சமூக விலக்கல்"
+        },
+        {
+          "en": "Cultural agency",
+          "ta": "பண்பாட்டுத் தன்னாட்சி ஆற்றல்"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Processes reducing access to power, resources and participation. Compare with Pluralism Recognition and accommodation of diverse identities and convictions.",
+        "ta": "அதிகாரம், வளங்கள், பங்கேற்புக்கான அணுகலைக் குறைக்கும் செயல்முறைகள். இதனுடன் ஒப்பிடுக பன்மைத்துவம் பல்வேறு அடையாளங்களையும் நம்பிக்கைகளையும் அங்கீகரித்து இடமளித்தல்."
+      }
+    },
+    "ve-ch13-xi-2": {
+      "id": "ve-ch13-xi-2",
+      "question": {
+        "en": "A form works with keyboard, voice and touch from its first release. Which design strategy anticipated varied users?",
+        "ta": "முதற்பதிப்பிலிருந்தே படிவத்தை விசைப்பலகை, குரல், தொடுதல் மூலம் பயன்படுத்தலாம். பலவகைப் பயனர்களை முன்கூட்டியே கருதிய வடிவமைப்பு எது?"
+      },
+      "options": [
+        {
+          "en": "Universal design",
+          "ta": "அனைவருக்குமான வடிவமைப்பு"
+        },
+        {
+          "en": "Reasonable accommodation",
+          "ta": "தேவைக்கேற்ற நியாயமான ஏற்பாடு"
+        },
+        {
+          "en": "Accessibility",
+          "ta": "அணுகத்தக்க தன்மை"
+        },
+        {
+          "en": "Print disability",
+          "ta": "அச்சு நூல் அணுகல் சார்ந்த மாற்றுத்திறன்"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Design usable by the widest possible range of people. Compare with Reasonable accommodation Necessary individual adjustment within the applicable legal standard.",
+        "ta": "இயன்ற அளவு பலரும் பயன்படுத்தக்கூடிய வடிவமைப்பு. இதனுடன் ஒப்பிடுக தேவைக்கேற்ற நியாயமான ஏற்பாடு பொருந்தும் சட்டத் தரநிலைக்கு உட்பட்ட தேவையான தனிநபர் ஏற்பாடு."
+      }
+    },
+    "ve-ch14-xi-2": {
+      "id": "ve-ch14-xi-2",
+      "question": {
+        "en": "A college counts only students who first experienced housing insecurity this term. Which measure does this count inform?",
+        "ta": "இப்பருவத்தில் முதன்முறையாகத் தங்குமிடப் பாதுகாப்பின்மையை எதிர்கொண்டவர்களை மட்டும் கல்லூரி கணக்கிடுகிறது. எந்த அளவீட்டுக்கு இது உதவும்?"
+      },
+      "options": [
+        {
+          "en": "Prevalence",
+          "ta": "குறிப்பிட்ட காலத்தில் நிலவும் பாதிப்பின் விகிதம்"
+        },
+        {
+          "en": "Incidence",
+          "ta": "புதிதாக ஏற்படும் நிகழ்வுகள்"
+        },
+        {
+          "en": "Micro-level analysis",
+          "ta": "நுண்நிலை ஆய்வு"
+        },
+        {
+          "en": "Macro-level analysis",
+          "ta": "பெருநிலை ஆய்வு"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "New cases occurring within a defined population and period. Compare with Prevalence Proportion of a population with a condition at a defined time or period.",
+        "ta": "வரையறுக்கப்பட்ட மக்கள்தொகையிலும் காலத்திலும் புதிதாக நிகழும் பாதிப்புகள். இதனுடன் ஒப்பிடுக குறிப்பிட்ட காலத்தில் நிலவும் பாதிப்பின் விகிதம் குறிப்பிட்ட நேரத்தில் அல்லது காலத்தில் ஒரு நிலை கொண்ட மக்கள்தொகையின் விகிதம்."
+      }
+    },
+    "ve-ch15-xi-2": {
+      "id": "ve-ch15-xi-2",
+      "question": {
+        "en": "A learner fears being labelled inferior for seeking help, even before anyone responds. Which social barrier is anticipated?",
+        "ta": "உதவி கேட்டால் தன்னைத் தாழ்வாகக் கருதுவார்களோ என்று பிறர் பதிலளிக்கும் முன்பே மாணவர் அஞ்சுகிறார். அவர் எதிர்பார்க்கும் சமூகத் தடை எது?"
+      },
+      "options": [
+        {
+          "en": "Stigma",
+          "ta": "சமூக இழிவுமுத்திரை"
+        },
+        {
+          "en": "Substance dependence",
+          "ta": "போதைப்பொருள் சார்புநிலை"
+        },
+        {
+          "en": "Risk communication",
+          "ta": "ஆபத்து பற்றிய தகவல்தொடர்பு"
+        },
+        {
+          "en": "Retaliation",
+          "ta": "பழிவாங்கல்"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Social devaluation associated with a characteristic or condition. Compare with Substance dependence A condition involving impaired control over substance use and associated features.",
+        "ta": "ஒரு பண்பு அல்லது நிலையின் காரணமாகச் சமூகத்தில் மதிப்பிழக்கச் செய்தல். இதனுடன் ஒப்பிடுக போதைப்பொருள் சார்புநிலை பொருள் பயன்பாட்டைக் கட்டுப்படுத்துவதில் குறைபாடு உள்ளிட்ட பண்புகள் கொண்ட நிலை."
+      }
+    },
+    "ve-ch16-xi-2": {
+      "id": "ve-ch16-xi-2",
+      "question": {
+        "en": "A survey records school attendance, housing and access to healthcare alongside income. Which approach to poverty fits this design?",
+        "ta": "வருமானத்துடன் பள்ளி வருகை, வீட்டுவசதி, மருத்துவச் சேவை கிடைக்கும் நிலை ஆகியவற்றையும் ஆய்வு பதிவு செய்கிறது. இது வறுமையை அளவிடும் எந்த அணுகுமுறை?"
+      },
+      "options": [
+        {
+          "en": "Capability",
+          "ta": "திறன்வாய்ப்பு"
+        },
+        {
+          "en": "Multidimensional poverty",
+          "ta": "பலபரிமாண வறுமை"
+        },
+        {
+          "en": "Labour force participation rate",
+          "ta": "தொழிலாளர் பங்கேற்பு விகிதம்"
+        },
+        {
+          "en": "Headcount ratio",
+          "ta": "பாதிப்புக்குட்பட்டோர் விகிதம்"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Poverty assessed through multiple specified deprivations rather than income alone. Compare with Capability A person's real opportunity to do or be something valued.",
+        "ta": "வருமானத்துடன் நின்றுவிடாமல் பல குறிப்பிட்ட பற்றாக்குறைகளின் வழியாக மதிப்பிடப்படும் வறுமை. இதனுடன் ஒப்பிடுக திறன்வாய்ப்பு மதிப்புடைய ஒரு செயலைச் செய்யவோ நிலையை அடையவோ ஒருவருக்குள்ள உண்மையான வாய்ப்பு."
+      }
+    },
+    "ve-ch17-xi-2": {
+      "id": "ve-ch17-xi-2",
+      "question": {
+        "en": "An analyst divides 24 unemployed people by a labour force of 300 and multiplies by 100. What does the resulting 8% measure?",
+        "ta": "வேலையற்றோர் 24 பேரைத் தொழிலாளர் படையின் எண்ணிக்கையான 300 ஆல் வகுத்து நூறால் பெருக்குகின்றனர். கிடைக்கும் 8% எதைக் குறிக்கிறது?"
+      },
+      "options": [
+        {
+          "en": "Labour force",
+          "ta": "தொழிலாளர் தொகுப்பு"
+        },
+        {
+          "en": "Labour force participation rate",
+          "ta": "தொழிலாளர் பங்கேற்பு விகிதம்"
+        },
+        {
+          "en": "Unemployment rate",
+          "ta": "வேலையின்மை விகிதம்"
+        },
+        {
+          "en": "Worker population ratio",
+          "ta": "மக்கள் தொகையில் வேலை செய்பவர் விகிதம்"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Unemployed persons as a percentage of the labour force. Compare with Labour force Employed and unemployed persons meeting the survey definition.",
+        "ta": "தொழிலாளர் தொகுப்பில் வேலையற்றோரின் சதவீதம். இதனுடன் ஒப்பிடுக தொழிலாளர் தொகுப்பு ஆய்வு வரையறையின்படி வேலை செய்வோர் மற்றும் வேலையற்றோர் சேர்ந்த தொகுப்பு."
+      }
+    },
+    "ve-ch18-xi-2": {
+      "id": "ve-ch18-xi-2",
+      "question": {
+        "en": "A rumour attributes one individual’s misconduct to everyone sharing that person’s faith. Which mistake assigns responsibility beyond the evidence?",
+        "ta": "ஒருவரின் தவறுக்கு அவரது மதத்தைச் சேர்ந்த அனைவரையும் வதந்தி பொறுப்பாக்குகிறது. சான்றை மீறிப் பொறுப்பைச் சுமத்தும் தவறு எது?"
+      },
+      "options": [
+        {
+          "en": "Communal harmony",
+          "ta": "மத நல்லிணக்கம்"
+        },
+        {
+          "en": "Pluralism",
+          "ta": "பன்மைத்துவம்"
+        },
+        {
+          "en": "Stereotype",
+          "ta": "ஒருபடித்தான பொதுமதிப்பீடு"
+        },
+        {
+          "en": "Collective blame",
+          "ta": "கூட்டாகக் குற்றம் சாட்டுதல்"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Assigning responsibility to an entire group without individual evidence. Compare with Communal harmony Peaceful, equitable coexistence across religious communities.",
+        "ta": "தனிநபர் சார்ந்த ஆதாரமின்றி ஒரு குழு முழுவதையும் பொறுப்புடையதாகக் கருதுதல். இதனுடன் ஒப்பிடுக மத நல்லிணக்கம் மதச் சமூகங்களிடையே அமைதியான, நியாயமான இணைவாழ்வு."
+      }
+    },
+    "ve-ch19-xi-2": {
+      "id": "ve-ch19-xi-2",
+      "question": {
+        "en": "A council justifies its choice of a public hall by capacity and access, reasons residents of different beliefs can examine. What is illustrated?",
+        "ta": "கூடத்தின் கொள்ளளவையும் அணுகலையும் அடிப்படையாகக் கொண்டு மன்றம் தன் தேர்வை விளக்குகிறது. வெவ்வேறு நம்பிக்கையுள்ளோரும் ஆராயக்கூடிய இந்த விளக்கம் எதற்கு எடுத்துக்காட்டு?"
+      },
+      "options": [
+        {
+          "en": "Civil society",
+          "ta": "குடிமைச் சமூகம்"
+        },
+        {
+          "en": "Public reason",
+          "ta": "பொதுவில் நியாயப்படுத்தக்கூடிய காரணவிளக்கம்"
+        },
+        {
+          "en": "Reporting bias",
+          "ta": "புகார் அல்லது தகவல் பதிவுச் சார்பு"
+        },
+        {
+          "en": "Freedom of conscience",
+          "ta": "மனச்சான்றின் சுதந்திரம்"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Justifying public decisions with reasons accessible to citizens of different convictions. Compare with Civil society Voluntary collective activity outside direct state administration.",
+        "ta": "வேறுபட்ட நம்பிக்கையுடைய குடிமக்களும் புரிந்துகொள்ளும் காரணங்களால் பொதுமுடிவுகளை நியாயப்படுத்துதல். இதனுடன் ஒப்பிடுக குடிமைச் சமூகம் நேரடி அரசு நிர்வாகத்துக்கு வெளியே நிகழும் தன்னார்வக் கூட்டுச் செயல்பாடு."
+      }
+    },
+    "ve-ch20-xi-2": {
+      "id": "ve-ch20-xi-2",
+      "question": {
+        "en": "Of twenty submitted letters, an editor admits four for publication. Which concept describes the decision about entry into the publication?",
+        "ta": "வந்த இருபது கடிதங்களில் நான்கை மட்டும் ஆசிரியர் வெளியிடத் தேர்கிறார். எவை வெளியீட்டில் இடம்பெறும் என்ற முடிவைக் குறிப்பது எது?"
+      },
+      "options": [
+        {
+          "en": "Gatekeeping",
+          "ta": "செய்தித் தேர்வு"
+        },
+        {
+          "en": "Mass media",
+          "ta": "வெகுமக்கள் ஊடகம்"
+        },
+        {
+          "en": "Agenda-setting",
+          "ta": "கவனப் பொருள் தேர்வு"
+        },
+        {
+          "en": "Feedback",
+          "ta": "பின்னூட்டம்"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Selection of information for publication or distribution. Compare with Mass media Communication channels reaching large audiences.",
+        "ta": "வெளியீடு அல்லது பரவலுக்கான தகவலைத் தேர்ந்தெடுத்தல். இதனுடன் ஒப்பிடுக வெகுமக்கள் ஊடகம் பெருமளவு மக்களைச் சென்றடையும் தகவல்தொடர்பு வழிகள்."
+      }
+    },
+    "ve-ch21-xi-2": {
+      "id": "ve-ch21-xi-2",
+      "question": {
+        "en": "Rather than stay on an unfamiliar site, a reader opens independent sources to check its publisher. Which verification technique is this?",
+        "ta": "அறிமுகமில்லாத தளத்திலேயே தேடாமல் அதன் வெளியீட்டாளரைப் பற்றி வேறு சுயாதீன ஆதாரங்களை வாசகர் பார்க்கிறார். இது எந்தச் சரிபார்ப்பு முறை?"
+      },
+      "options": [
+        {
+          "en": "Lateral reading",
+          "ta": "ஒப்பிட்டு வாசித்தல்"
+        },
+        {
+          "en": "Provenance",
+          "ta": "மூலப் பதிவுத் தொடர்"
+        },
+        {
+          "en": "Misinformation",
+          "ta": "தவறான தகவல்"
+        },
+        {
+          "en": "Disinformation",
+          "ta": "திட்டமிட்ட தவறான தகவல்"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Investigating a source through independent external evidence. Compare with Provenance Information about the origin and history of an item or record.",
+        "ta": "சுயாதீனப் பிற ஆதாரங்கள் மூலம் ஒரு தகவல் மூலத்தை ஆராய்தல். இதனுடன் ஒப்பிடுக மூலப் பதிவுத் தொடர் ஒரு பொருள் அல்லது பதிவின் தோற்றம் மற்றும் வரலாறு பற்றிய தகவல்."
+      }
+    },
+    "ve-ch22-xi-2": {
+      "id": "ve-ch22-xi-2",
+      "question": {
+        "en": "Assignment deadlines increase both late-night messaging and lost sleep. What problem arises if deadlines are omitted when relating messaging to sleep?",
+        "ta": "பணி முடிக்க வேண்டிய காலக்கெடு இரவுநேரச் செய்திப் பரிமாற்றத்தையும் தூக்க இழப்பையும் அதிகரிக்கிறது. இரண்டின் தொடர்பை ஆராயும்போது காலக்கெடுவைக் கணக்கில் கொள்ளாவிட்டால் என்ன சிக்கல்?"
+      },
+      "options": [
+        {
+          "en": "Reverse causation",
+          "ta": "தலைகீழ்க் காரணத் தொடர்பு"
+        },
+        {
+          "en": "Correlation",
+          "ta": "புள்ளியியல் தொடர்பு"
+        },
+        {
+          "en": "Confounding",
+          "ta": "குழப்புக் காரணியின் தாக்கம்"
+        },
+        {
+          "en": "Causation",
+          "ta": "காரணத் தொடர்பு"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Distortion of an observed association by a factor linked to both exposure and outcome. Compare with Reverse causation The possibility that the presumed outcome influences the presumed cause.",
+        "ta": "ஆய்வுக்குரிய காரணி மற்றும் விளைவு இரண்டுடனும் தொடர்புடைய மற்றொரு காரணியால் காணப்படும் தொடர்பு திரிபடைதல். இதனுடன் ஒப்பிடுக தலைகீழ்க் காரணத் தொடர்பு விளைவாகக் கருதப்படுவது காரணமாகக் கருதப்படுவதைப் பாதிக்கும் சாத்தியம்."
+      }
+    },
+    "ve-ch23-xi-2": {
+      "id": "ve-ch23-xi-2",
+      "question": {
+        "en": "One headline describes a fee as an investment and another as a burden. Both quote the same amount. What explains the difference in presentation?",
+        "ta": "ஒரு தலைப்பு கட்டணத்தை முதலீடு என்றும் மற்றொன்று சுமை என்றும் கூறுகிறது. தொகை ஒன்றே. பார்வை வேறுபாட்டைக் குறிப்பது எது?"
+      },
+      "options": [
+        {
+          "en": "Engagement metric",
+          "ta": "பயனர் ஈடுபாட்டுக் குறியீடு"
+        },
+        {
+          "en": "Algorithm",
+          "ta": "கணிமுறை"
+        },
+        {
+          "en": "Media reach",
+          "ta": "ஊடகச் சென்றடைவு"
+        },
+        {
+          "en": "Framing",
+          "ta": "செய்திச் சட்டகம்"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "The manner in which an issue is presented and interpreted. Compare with Engagement metric Measure of interaction such as views, reactions or comments.",
+        "ta": "ஒரு பிரச்சினை சித்திரிக்கப்பட்டு விளக்கப்படும் முறை. இதனுடன் ஒப்பிடுக பயனர் ஈடுபாட்டுக் குறியீடு பார்வைகள், எதிர்வினைகள், கருத்துகள் போன்ற தொடர்பாடலை அளவிடும் குறியீடு."
+      }
+    },
+    "ve-ch24-xi-2": {
+      "id": "ve-ch24-xi-2",
+      "question": {
+        "en": "Joining a service takes one tap. Cancellation requires several hidden steps while charges continue. Which practice is the concern?",
+        "ta": "ஒரே தொடுதலில் சேவையில் சேரலாம். விலகுவதற்கான பல படிகள் மறைந்துள்ளன. கட்டணம் தொடர்கிறது. எந்த நடைமுறை சிக்கலாகிறது?"
+      },
+      "options": [
+        {
+          "en": "Recurring price",
+          "ta": "தொடர்ச்சிக் கட்டணம்"
+        },
+        {
+          "en": "Subscription trap",
+          "ta": "சந்தா வலை"
+        },
+        {
+          "en": "Introductory price",
+          "ta": "அறிமுக விலை"
+        },
+        {
+          "en": "Total cost",
+          "ta": "மொத்தச் செலவு"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "A design that makes recurring payments easy to start but difficult to stop. Compare with Recurring price The price payable in each recurring billing period.",
+        "ta": "தொடர்ச்சிக் கட்டணத்தைத் தொடங்க எளிதாகவும் நிறுத்தக் கடினமாகவும் செய்யும் வடிவமைப்பு. இதனுடன் ஒப்பிடுக தொடர்ச்சிக் கட்டணம் ஒவ்வொரு தொடர்ச்சிக் கட்டணக் காலத்திலும் செலுத்த வேண்டிய விலை."
+      }
+    },
+    "ve-ch25-xi-2": {
+      "id": "ve-ch25-xi-2",
+      "question": {
+        "en": "Both towns have mobile coverage. Learners in one cannot use the course because it lacks their language. Which gap persists?",
+        "ta": "இரு ஊர்களிலும் கைப்பேசி இணைப்பு உண்டு. ஓர் ஊர் மாணவர்களின் மொழியில் பாடம் இல்லாததால் பயன்படுத்த இயலவில்லை. எந்த இடைவெளி தொடர்கிறது?"
+      },
+      "options": [
+        {
+          "en": "Globalisation",
+          "ta": "உலகமயமாக்கல்"
+        },
+        {
+          "en": "Media literacy",
+          "ta": "ஊடக அறிவுத்திறன்"
+        },
+        {
+          "en": "Digital divide",
+          "ta": "எண்ணிம அணுகல் இடைவெளி"
+        },
+        {
+          "en": "Transaction cost",
+          "ta": "பயன் பெறுவதற்கான நடைமுறைச் செலவு"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Inequality in access, skills and meaningful use of digital technologies. Compare with Globalisation Intensification of connections across national borders.",
+        "ta": "மின்னணுத் தொழில்நுட்ப அணுகல், திறன், பயனுள்ள பயன்பாட்டில் சமமின்மை. இதனுடன் ஒப்பிடுக உலகமயமாக்கல் தேசிய எல்லைகளைக் கடந்த தொடர்புகளின் தீவிரமடைதல்."
+      }
+    },
+    "ve-ch26-xi-2": {
+      "id": "ve-ch26-xi-2",
+      "question": {
+        "en": "A cashier reports an unnoticed overpayment that would personally benefit them. Which quality aligns conduct with an avowed commitment to honesty?",
+        "ta": "தனக்குப் பயன் தரக்கூடிய கூடுதல் தொகையை யாரும் கவனிக்காதபோதும் காசாளர் தெரிவிக்கிறார். சொல்லுக்கும் செயலுக்கும் உள்ள இந்த ஒற்றுமை எந்தப் பண்பு?"
+      },
+      "options": [
+        {
+          "en": "Ethics",
+          "ta": "அறநெறி"
+        },
+        {
+          "en": "Values",
+          "ta": "விழுமியங்கள்"
+        },
+        {
+          "en": "Integrity",
+          "ta": "நேர்மை"
+        },
+        {
+          "en": "Empathy",
+          "ta": "பிறர்நிலையை உணரும் திறன்"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Consistency between ethical commitments and conduct. Compare with Ethics Systematic reasoning about right conduct and responsibilities.",
+        "ta": "அறக் கடப்பாடுகளுக்கும் நடத்தைக்கும் இடையிலான ஒத்திசைவு. இதனுடன் ஒப்பிடுக அறநெறி சரியான நடத்தை, பொறுப்புகள் குறித்த முறையான அறச் சிந்தனை."
+      }
+    },
+    "ve-ch27-xi-2": {
+      "id": "ve-ch27-xi-2",
+      "question": {
+        "en": "One sibling provides transport during exams. Later the other helps with childcare during a shift change. Which principle links these exchanges?",
+        "ta": "தேர்வு நேரத்தில் ஒருவர் தன் உடன்பிறந்தவருக்குப் போக்குவரத்து உதவி செய்கிறார். பணி நேரம் மாறும்போது மற்றவர் குழந்தையைப் பார்த்துக்கொள்கிறார். இப்பரிமாற்றத்தின் நெறி எது?"
+      },
+      "options": [
+        {
+          "en": "Autonomy",
+          "ta": "தன்னாட்சி"
+        },
+        {
+          "en": "Reciprocity",
+          "ta": "பரஸ்பரப் பொறுப்பு"
+        },
+        {
+          "en": "Empathy",
+          "ta": "பிறர்நிலையை உணரும் திறன்"
+        },
+        {
+          "en": "Informed consent",
+          "ta": "தகவலறிந்த ஒப்புதல்"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Mutual responsiveness and exchange, not necessarily identical contributions. Compare with Autonomy Capacity and freedom to make one's own decisions.",
+        "ta": "ஒரே அளவு பங்களிப்பு என்ற கட்டாயமின்றிப் பரஸ்பரம் பதிலளித்தலும் பங்களித்தலும். இதனுடன் ஒப்பிடுக தன்னாட்சி தனக்கான முடிவுகளை எடுக்கும் திறனும் சுதந்திரமும்."
+      }
+    },
+    "ve-ch28-xi-2": {
+      "id": "ve-ch28-xi-2",
+      "question": {
+        "en": "A resident acting alone documents a broken public light and petitions the council for repair. What type of participation is this?",
+        "ta": "குடியிருப்பாளர் ஒருவர் தனியாகப் பழுதான தெருவிளக்கைப் பதிவுசெய்து மன்றத்திடம் பழுதுநீக்க மனு தருகிறார். இது எத்தகைய பங்கேற்பு?"
+      },
+      "options": [
+        {
+          "en": "Collective action",
+          "ta": "கூட்டுச் செயல்பாடு"
+        },
+        {
+          "en": "Public good",
+          "ta": "பொதுப் பயன் தரும் பொருள் அல்லது சேவை"
+        },
+        {
+          "en": "Civic action",
+          "ta": "குடிமைச் செயல்பாடு"
+        },
+        {
+          "en": "Common-pool resource",
+          "ta": "பகிரப்படும் வரம்புடைய வளம்"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Lawful individual or collective participation in addressing public concerns. Compare with Collective action Coordinated efforts by people towards a shared objective.",
+        "ta": "பொதுப் பிரச்சினைகளைத் தீர்க்கும் சட்டப்படியான தனிநபர் அல்லது கூட்டுப் பங்கேற்பு. இதனுடன் ஒப்பிடுக கூட்டுச் செயல்பாடு பொதுவான நோக்கத்தை அடைய மக்கள் ஒருங்கிணைந்து செயல்படுதல்."
+      }
+    },
+    "ve-ch29-xi-2": {
+      "id": "ve-ch29-xi-2",
+      "question": {
+        "en": "Young performers decide which inherited songs to retain and which to reinterpret. What describes their power to shape their own tradition?",
+        "ta": "இளம் கலைஞர்கள் மரபுப் பாடல்களில் எவற்றைத் தொடர்வது, எவற்றுக்குப் புதுவிளக்கம் தருவது என முடிவு செய்கிறார்கள். தங்கள் மரபை வடிவமைக்கும் ஆற்றல் எது?"
+      },
+      "options": [
+        {
+          "en": "Pluralism",
+          "ta": "பன்மைத்துவம்"
+        },
+        {
+          "en": "Cultural agency",
+          "ta": "பண்பாட்டுத் தன்னாட்சி ஆற்றல்"
+        },
+        {
+          "en": "Collective blame",
+          "ta": "கூட்டாகக் குற்றம் சாட்டுதல்"
+        },
+        {
+          "en": "Values",
+          "ta": "விழுமியங்கள்"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The ability of people to interpret, maintain or change cultural expressions. Compare with Pluralism Recognition and accommodation of diverse identities and convictions.",
+        "ta": "பண்பாட்டு வெளிப்பாடுகளை விளக்க, பேண அல்லது மாற்ற மக்களுக்குள்ள ஆற்றல். இதனுடன் ஒப்பிடுக பன்மைத்துவம் பல்வேறு அடையாளங்களையும் நம்பிக்கைகளையும் அங்கீகரித்து இடமளித்தல்."
+      }
+    },
+    "ve-ch30-xi-2": {
+      "id": "ve-ch30-xi-2",
+      "question": {
+        "en": "A team measured all samples but selectively deleted inconvenient results before reporting. Which breach alters existing evidence?",
+        "ta": "குழு எல்லா மாதிரிகளையும் அளந்தது. அறிக்கை தருமுன் தங்களுக்குச் சாதகமற்ற முடிவுகளை மட்டும் நீக்கியது. ஏற்கெனவே உள்ள சான்றை மாற்றிய இத்தவறு எது?"
+      },
+      "options": [
+        {
+          "en": "Fabrication",
+          "ta": "போலித் தரவு உருவாக்குதல்"
+        },
+        {
+          "en": "Plagiarism",
+          "ta": "பிறர் படைப்பைத் தமது படைப்பாகக் காட்டுதல்"
+        },
+        {
+          "en": "Falsification",
+          "ta": "தரவுத் திரிப்பு"
+        },
+        {
+          "en": "Recusal",
+          "ta": "முடிவெடுப்பிலிருந்து விலகல்"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Misleading manipulation or omission of research materials, data or results. Compare with Fabrication Inventing data or results and recording or reporting them as genuine.",
+        "ta": "ஆய்வுப் பொருட்கள், தரவுகள் அல்லது முடிவுகளைத் தவறாக வழிநடத்தும் வகையில் மாற்றுதல் அல்லது நீக்குதல். இதனுடன் ஒப்பிடுக போலித் தரவு உருவாக்குதல் இல்லாத தரவு அல்லது முடிவுகளை உருவாக்கி உண்மையானவைபோல் பதிவுசெய்தல் அல்லது அறிவித்தல்."
+      }
+    }
+  },
+  "definitions": {},
+  "sections": {}
+}

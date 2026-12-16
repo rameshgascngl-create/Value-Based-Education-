@@ -5,7 +5,7 @@ main=next(Path(sys.argv[1]).glob("app/src/main/java/**/MainActivity.kt"))
 source=main.read_text("utf8")
 reader=next(Path("app/src/main/java").rglob("MainActivity.kt")).read_text("utf8")
 probe=reader[reader.index("    val firstRender="):reader.index("    val context=LocalContext.current")]
-restore=reader[reader.index('    remember {\n        Log.i("ReaderTiming","restore='):reader.index('    LaunchedEffect(route,ready)')]
+restore=reader[reader.index("    val restoreUs="):reader.index("    LaunchedEffect(route,ready)")]
 source=source.replace("import android.os.Bundle","import android.os.Bundle\nimport android.os.SystemClock\nimport android.util.Log")
 source=source.replace("    val context=LocalContext.current",probe+"    val context=LocalContext.current")
 source=source.replace("    LaunchedEffect(route) {",restore+"    LaunchedEffect(route) {")

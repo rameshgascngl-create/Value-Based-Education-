@@ -152,8 +152,10 @@ class SmokeTest {
         for (label in listOf("Social reformers","Glossary","All assessment questions",
                 "Classroom guide","Marking guide and sources","Privacy and about","Constitutional literacy")) {
             open(7,label)
-            compose.onNodeWithText("Back").assertExists()
-            pop()
+            compose.onNodeWithText("Back").assertHasClickAction().performClick()
+            compose.onNodeWithText("VALUE EDUCATION").assertExists()
+            open(7,label)
+            systemBack()
             compose.onNodeWithText("VALUE EDUCATION").assertExists()
         }
         open(2,"1. Social Justice")
@@ -265,5 +267,54 @@ class SmokeTest {
         compose.onNodeWithText("Both").performClick()
         loaded()
         compose.onNodeWithText("Access gap\n\nஅணுகல் இடைவெளி").assertExists()
+    }
+
+    private fun systemBack() {
+        androidx.test.platform.app.InstrumentationRegistry.getInstrumentation()
+            .sendKeyDownUpSync(android.view.KeyEvent.KEYCODE_BACK)
+        loaded()
+    }
+
+    @Test fun unfinishedPaperAndSavedStateBudget() {
+        englishHome()
+        open(7,"Practice and examinations")
+        open(1,"Practice paper 1")
+        compose.onNode(hasScrollToIndexAction()).performScrollToIndex(11)
+        compose.onAllNodes(hasSetTextAction())[0].performTextInput("கல்வி".repeat(900))
+        compose.runOnUiThread {
+            val activity=compose.activity
+            val ime=activity.getSystemService(android.content.Context.INPUT_METHOD_SERVICE) as android.view.inputmethod.InputMethodManager
+            ime.hideSoftInputFromWindow(activity.window.decorView.windowToken,0)
+        }
+        compose.waitForIdle()
+        compose.runOnUiThread {
+            val state=android.os.Bundle()
+            androidx.test.platform.app.InstrumentationRegistry.getInstrumentation()
+                .callActivityOnSaveInstanceState(compose.activity,state)
+            val parcel=android.os.Parcel.obtain()
+            try {
+                parcel.writeBundle(state)
+                android.util.Log.i("ReadingAudit","savedBytes="+parcel.dataSize())
+                org.junit.Assert.assertTrue(parcel.dataSize()<256*1024)
+            } finally { parcel.recycle() }
+        }
+        compose.onNodeWithText("Back").performClick()
+        compose.onNodeWithText("Keep working").performClick()
+        pop()
+        compose.onNodeWithText("Discard").performClick()
+        compose.onNode(hasScrollToIndexAction()).performScrollToIndex(0)
+        compose.onNodeWithText("Examination mode").assertExists()
+    }
+
+    @Test fun removeStudyData() {
+        englishHome()
+        val prefs=compose.activity.getSharedPreferences("study",0)
+        prefs.edit().putString("test-key","temporary").apply()
+        open(7,"Privacy and about")
+        compose.onNodeWithText("rameshgascngl@gmail.com",substring=true).assertExists()
+        open(0,"Clear study data")
+        compose.onNodeWithText("Clear").performClick()
+        compose.waitForIdle()
+        org.junit.Assert.assertTrue(prefs.all.isEmpty())
     }
 }
