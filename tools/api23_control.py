@@ -9,14 +9,25 @@ package = "org.gasczoology.valueeducation"
 
 
 def shell(*args):
-    return subprocess.check_output(["adb", "shell", *map(str, args)]).decode().strip()
+    for attempt in range(4):
+        output = subprocess.check_output(["adb", "shell", *map(str, args)]).decode().strip()
+        if "Aborted" not in output and "System has crashed" not in output:
+            return output
+        print("Android shell failure", args[0], output[:100], flush=True)
+        time.sleep(1)
+    raise RuntimeError((args[0], output[:200]))
 
 
 def find(label, tap=False, scroll=False):
+    root = ET.Element("empty")
     for attempt in range(10):
         time.sleep(.5)
-        shell("uiautomator", "dump", "/sdcard/control.xml")
-        root = ET.fromstring(shell("cat", "/sdcard/control.xml"))
+        path = "/sdcard/control.xml"
+        output = shell("uiautomator", "dump", path)
+        if "dumped to" not in output.lower():
+            print("No fresh dump", output[:150], flush=True)
+            continue
+        root = ET.fromstring(shell("cat", path))
         for node in root.iter("node"):
             if node.get("text", "").startswith(label):
                 if tap:
