@@ -1821,6 +1821,22 @@
     "ve-g198": {
       "en": "Software presenting screen content as speech or braille.",
       "ta": "திரையில் உள்ள தகவலைக் குரல் வழியாகவோ பிரெயில் எழுத்து வழியாகவோ வழங்கும் மென்பொருள்."
+    },
+    "ve-g003": {
+      "en": "Fair support tailored to a barrier. Lending a device to someone without one is an equitable measure. Check separately whether it actually makes the course accessible.",
+      "ta": "தடைக்கேற்ப வழங்கப்படும் நியாயமான ஆதரவு. சாதனம் இல்லாதவருக்கு ஒன்றை இரவலாக வழங்குவது சமநீதிக்கான நடவடிக்கை. அதனால் அவர் உண்மையில் பாடத்தைப் படிக்க முடிகிறதா என்பதையும் ஆராய வேண்டும்."
+    },
+    "ve-g066": {
+      "en": "Equality in practice. Examine who can actually participate and benefit, even when the rules are the same for everyone.",
+      "ta": "நடைமுறையில் நிலவும் சமத்துவம். அனைவருக்கும் ஒரே விதிகள் இருந்தாலும் யாரால் உண்மையில் பங்கேற்றுப் பயனடைய முடிகிறது என்பதை ஆராய வேண்டும்."
+    },
+    "ve-g026": {
+      "en": "Freedom and capacity to decide for oneself. A student can seek advice and still make a voluntary choice.",
+      "ta": "தனக்கான முடிவைத் தானே எடுக்கும் சுதந்திரமும் திறனும். ஆலோசனை கேட்ட பின்னரும் ஒரு மாணவர் தன் விருப்பப்படி முடிவெடுக்க முடியும்."
+    },
+    "ve-g073": {
+      "en": "Capacity to act on a goal and influence decisions affecting one’s life. Students exercise agency when they organise to change an inaccessible timetable.",
+      "ta": "ஒரு நோக்கத்திற்காகச் செயல்பட்டுத் தம் வாழ்க்கையைப் பாதிக்கும் முடிவுகளில் செல்வாக்குச் செலுத்தும் ஆற்றல். வகுப்பில் பங்கேற்கத் தடையாக உள்ள நேர அட்டவணையை மாற்ற மாணவர்கள் ஒன்றிணைந்து செயல்படுவது ஓர் எடுத்துக்காட்டு."
     }
   },
   "sections": {

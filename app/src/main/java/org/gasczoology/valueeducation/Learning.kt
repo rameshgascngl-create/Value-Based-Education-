@@ -31,9 +31,11 @@ private val terms = mapOf(
 private val separators = Regex("[\\p{P}\\s]+")
 internal fun searchable(value: String) = norm(value).split(separators)
     .joinToString(" ") { terms[it] ?: it }.trim()
-internal fun matchesText(index: String, query: String): Boolean {
-    val words = searchable(query)
-    return words.isNotBlank() && words.split(" ").all { index.contains(it) }
+internal fun matchesText(index: String, query: String) = SearchQuery(query).matches(index)
+
+internal class SearchQuery(query: String) {
+    private val words = searchable(query).split(" ").filter { it.isNotEmpty() }.distinct()
+    fun matches(index: String) = words.isNotEmpty() && words.all { index.contains(it) }
 }
 
 internal fun parseBook(raw: String): JSONObject {

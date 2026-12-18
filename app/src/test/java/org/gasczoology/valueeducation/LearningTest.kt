@@ -15,6 +15,12 @@ class LearningTest {
         assertFalse(matchesText(index,"ஊடகம்"))
         assertFalse(matchesText(index,"  "))
     }
+    @Test fun reusableQuery() {
+        val query = SearchQuery("RIGHTS, சமூகநீதியை rights")
+        assertTrue(query.matches(searchable("சமூக நீதி and rights")))
+        assertFalse(query.matches(searchable("rights")))
+        assertFalse(SearchQuery("…?!").matches("anything"))
+    }
     @Test fun parse() {
         val units=parseBook(File("src/main/assets/content.json").readText()).getJSONArray("units")
         assertEquals(5,units.length())

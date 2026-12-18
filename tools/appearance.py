@@ -32,6 +32,9 @@ tap("தமிழ்")
 # Rotate once per group. Wait for the actual accessibility tree and for
 # configuration changes to settle instead of assuming a fixed delay.
 for rotation in ["0","1"]:
+    mode = "yes" if rotation == "1" else "no"
+    shell("cmd","uimode","night",mode)
+    assert mode in shell("cmd","uimode","night").lower()
     shell("settings","put","system","accelerometer_rotation","0")
     shell("settings","put","system","user_rotation",rotation)
     shell("wm","user-rotation","lock",rotation)
