@@ -1,0 +1,287 @@
+[
+  {
+    "build": "before",
+    "mode": "cold",
+    "iteration": 1,
+    "homeMs": 27660,
+    "compositionToFramesMs": 417,
+    "phasesUs": {
+      "read-base": "308091",
+      "validation": "1080",
+      "parse-base": "456481",
+      "read-overlay": "46140",
+      "parse-overlay": "142953",
+      "merge": "2434",
+      "indexes": "20927310",
+      "restore": "16118"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "warm",
+    "iteration": 1,
+    "homeMs": 7126,
+    "compositionToFramesMs": 283,
+    "phasesUs": {
+      "read-base": "249418",
+      "validation": "478",
+      "parse-base": "823002",
+      "read-overlay": "47675",
+      "parse-overlay": "70344",
+      "merge": "6790",
+      "indexes": "4567206",
+      "restore": "1337"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "cold",
+    "iteration": 2,
+    "homeMs": 10974,
+    "compositionToFramesMs": 367,
+    "phasesUs": {
+      "read-base": "455272",
+      "validation": "1105",
+      "parse-base": "552308",
+      "read-overlay": "10347",
+      "parse-overlay": "36725",
+      "merge": "10522",
+      "indexes": "6679459",
+      "restore": "2544"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "warm",
+    "iteration": 2,
+    "homeMs": 4923,
+    "compositionToFramesMs": 167,
+    "phasesUs": {
+      "read-base": "279034",
+      "validation": "17994",
+      "parse-base": "119708",
+      "read-overlay": "34620",
+      "parse-overlay": "74315",
+      "merge": "3828",
+      "indexes": "3693905",
+      "restore": "903"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "cold",
+    "iteration": 3,
+    "homeMs": 8276,
+    "compositionToFramesMs": 452,
+    "phasesUs": {
+      "read-base": "669567",
+      "validation": "1364",
+      "parse-base": "304003",
+      "read-overlay": "12973",
+      "parse-overlay": "35300",
+      "merge": "9731",
+      "indexes": "4902455",
+      "restore": "6553"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "warm",
+    "iteration": 3,
+    "homeMs": 5759,
+    "compositionToFramesMs": 150,
+    "phasesUs": {
+      "read-base": "82812",
+      "validation": "591",
+      "parse-base": "541604",
+      "read-overlay": "15366",
+      "parse-overlay": "44527",
+      "merge": "2709",
+      "indexes": "4593451",
+      "restore": "1090"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "cold",
+    "iteration": 4,
+    "homeMs": 12942,
+    "compositionToFramesMs": 349,
+    "phasesUs": {
+      "read-base": "740575",
+      "validation": "1041",
+      "parse-base": "422153",
+      "read-overlay": "23062",
+      "parse-overlay": "124525",
+      "merge": "35409",
+      "indexes": "7734951",
+      "restore": "3242"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "warm",
+    "iteration": 4,
+    "homeMs": 6030,
+    "compositionToFramesMs": 252,
+    "phasesUs": {
+      "read-base": "181463",
+      "validation": "509",
+      "parse-base": "155419",
+      "read-overlay": "12791",
+      "parse-overlay": "52656",
+      "merge": "2468",
+      "indexes": "4890866",
+      "restore": "3046"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "cold",
+    "iteration": 5,
+    "homeMs": 7443,
+    "compositionToFramesMs": 300,
+    "phasesUs": {
+      "read-base": "242971",
+      "validation": "1151",
+      "parse-base": "417647",
+      "read-overlay": "10302",
+      "parse-overlay": "30999",
+      "merge": "10384",
+      "indexes": "4573540",
+      "restore": "2715"
+    }
+  },
+  {
+    "build": "before",
+    "mode": "warm",
+    "iteration": 5,
+    "homeMs": 4754,
+    "compositionToFramesMs": 194,
+    "phasesUs": {
+      "read-base": "222357",
+      "validation": "445",
+      "parse-base": "209636",
+      "read-overlay": "10509",
+      "parse-overlay": "61905",
+      "merge": "2837",
+      "indexes": "3609191",
+      "restore": "904"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "cold",
+    "iteration": 1,
+    "homeMs": 2440,
+    "compositionToFramesMs": 284,
+    "phasesUs": {
+      "read-catalog": "85553",
+      "parse-catalog": "100982",
+      "validation": "307",
+      "restore": "21034"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "warm",
+    "iteration": 1,
+    "homeMs": 800,
+    "compositionToFramesMs": 434,
+    "phasesUs": {
+      "restore": "2335"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "cold",
+    "iteration": 2,
+    "homeMs": 2890,
+    "compositionToFramesMs": 477,
+    "phasesUs": {
+      "read-catalog": "16866",
+      "parse-catalog": "92069",
+      "validation": "334",
+      "restore": "13994"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "warm",
+    "iteration": 2,
+    "homeMs": 735,
+    "compositionToFramesMs": 406,
+    "phasesUs": {
+      "restore": "17055"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "cold",
+    "iteration": 3,
+    "homeMs": 2770,
+    "compositionToFramesMs": 690,
+    "phasesUs": {
+      "read-catalog": "48151",
+      "parse-catalog": "74068",
+      "validation": "286",
+      "restore": "25207"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "warm",
+    "iteration": 3,
+    "homeMs": 578,
+    "compositionToFramesMs": 355,
+    "phasesUs": {
+      "restore": "58814"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "cold",
+    "iteration": 4,
+    "homeMs": 2139,
+    "compositionToFramesMs": 344,
+    "phasesUs": {
+      "read-catalog": "78500",
+      "parse-catalog": "102493",
+      "validation": "367",
+      "restore": "27008"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "warm",
+    "iteration": 4,
+    "homeMs": 708,
+    "compositionToFramesMs": 258,
+    "phasesUs": {
+      "restore": "18252"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "cold",
+    "iteration": 5,
+    "homeMs": 2179,
+    "compositionToFramesMs": 339,
+    "phasesUs": {
+      "read-catalog": "59845",
+      "parse-catalog": "29311",
+      "validation": "770",
+      "restore": "47745"
+    }
+  },
+  {
+    "build": "after",
+    "mode": "warm",
+    "iteration": 5,
+    "homeMs": 771,
+    "compositionToFramesMs": 317,
+    "phasesUs": {
+      "restore": "6516"
+    }
+  }
+]

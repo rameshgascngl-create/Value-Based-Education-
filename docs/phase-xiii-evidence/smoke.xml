@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="org.gasczoology.valueeducation.SmokeTest" tests="10" failures="0" errors="0" skipped="0" time="94.102" timestamp="2026-12-18T03:48:01" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="majorRoutes" classname="org.gasczoology.valueeducation.SmokeTest" time="21.858" />
+  <testcase name="chapterActivitiesAndPrivacy" classname="org.gasczoology.valueeducation.SmokeTest" time="4.226" />
+  <testcase name="offlineJourney" classname="org.gasczoology.valueeducation.SmokeTest" time="5.759" />
+  <testcase name="practiceAndPapers" classname="org.gasczoology.valueeducation.SmokeTest" time="2.896" />
+  <testcase name="unfinishedPaperAndSavedStateBudget" classname="org.gasczoology.valueeducation.SmokeTest" time="3.094" />
+  <testcase name="removeStudyData" classname="org.gasczoology.valueeducation.SmokeTest" time="2.006" />
+  <testcase name="launchAndOpenSearch" classname="org.gasczoology.valueeducation.SmokeTest" time="1.618" />
+  <testcase name="tamilSearchAndProgressSurviveNavigation" classname="org.gasczoology.valueeducation.SmokeTest" time="2.719" />
+  <testcase name="returnToChapter" classname="org.gasczoology.valueeducation.SmokeTest" time="8.328" />
+  <testcase name="allLessons" classname="org.gasczoology.valueeducation.SmokeTest" time="40.206" />
+</testsuite>

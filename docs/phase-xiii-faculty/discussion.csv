@@ -1,0 +1,533 @@
+﻿ID,Key,Answer,விடை,Reason,விளக்கம்,EN and TA equivalent?,Options to revise,Decision,Retest
+ve-ch01-q01,C,Accessible entrance according to need,தேவைக்கேற்ற அணுகத்தக்க நுழைவாயில்,"Equity removes unfair barriers, not academic standards.",சமநீதி நியாயமற்ற தடைகளை நீக்குகிறது; கல்வித் தரத்தை அல்ல.,,,,
+ve-ch01-q02,D,Equity,சமநீதி,It addresses a specific barrier to participation rather than guaranteeing identical results.,ஒரே விளைவை உறுதிப்படுத்தாமல் பங்கேற்புக்கான குறிப்பிட்ட தடையைச் சரிசெய்கிறது.,,,,
+ve-ch01-q03,B,The procedure may reproduce inequality despite transparency,வெளிப்படைத் தன்மை இருந்தும் நடைமுறை சமமின்மையைத் தொடரச் செய்யலாம்,A formally transparent rule may still create unequal access; investigate the necessity and cost of the certificate.,வெளிப்படையான விதிகூட சமமற்ற அணுகலை உருவாக்கலாம்; சான்றின் அவசியத்தையும் செலவையும் ஆராய வேண்டும்.,,,,
+ve-ch01-q04,D,Corrective justice,திருத்துசார் நீதி,Restoring the wrongly denied opportunity directly remedies a prior harm.,தவறாக மறுக்கப்பட்ட வாய்ப்பை மீண்டும் அளிப்பது முந்தைய பாதிப்பை நேரடியாகச் சரிசெய்கிறது.,,,,
+ve-ch01-q-phase7-01,A,Substantive equality,நடைமுறைச் சமத்துவம்,Equal resources are not necessarily equally usable; adaptations can enable comparable opportunity.,சமமான வளங்கள் சமமாகப் பயன்பட வேண்டும் என்பது கட்டாயமல்ல; மாற்றங்கள் சமமான வாய்ப்பை ஏற்படுத்தலாம்.,,,,
+ve-ch01-xi-1,C,Access gap,அணுகல் இடைவெளி,The same tutorial is offered at both campuses. The last bus determines who can stay.,இரு வளாகங்களிலும் ஒரே பயிற்சி கிடைக்கிறது. கடைசிப் பேருந்து புறப்படும் நேரமே யாரால் பயிற்சியில் பங்கேற்க முடியும் என்பதைத் தீர்மானிக்கிறது.,,,,
+ve-ch01-xi-2,C,Equity,சமநீதி,"Equity guides the allocation of devices according to need. To assess substantive equality, check whether students can actually participate after receiving a device.","தேவைக்கேற்ப சாதனங்களை வழங்குவதற்கு அடிப்படையாக இருப்பது சமநீதி. நடைமுறைச் சமத்துவத்தை மதிப்பிட, சாதனத்தைப் பெற்ற பின்னர் மாணவர்களால் உண்மையில் பங்கேற்க முடிகிறதா என ஆராய வேண்டும்.",,,,
+ve-ch01-xi-3,A,Formal equality → Substantive equality,விதிசார் சமத்துவம் → நடைமுறைச் சமத்துவம்,"Formal equality Application of equal rules without prohibited distinctions. Substantive equality Equality concerned with real opportunities and effects, including barriers.",விதிசார் சமத்துவம் தடைசெய்யப்பட்ட வேறுபாடுகளின்றிச் சமமான விதிகளைப் பயன்படுத்துதல். நடைமுறைச் சமத்துவம் தடைகளையும் உண்மையான வாய்ப்புகளையும் விளைவுகளையும் கருத்தில் கொள்ளும் சமத்துவம்.,,,,
+ve-ch01-xi-4,D,Differences in travel constraints,பயணக் கட்டுப்பாடுகளில் வேறுபாடு,"A common schedule may affect students differently.
+
+A better response — Survey actual use, trial a staggered opening schedule and review the results. It balances fair access with staffing constraints and measures actual benefit.","ஒரே நேர அட்டவணை மாணவர்களை வெவ்வேறு விதமாகப் பாதிக்கலாம்.
+
+சிறந்த அணுகுமுறை — மாணவர்களின் பயன்பாட்டை ஆய்வு செய்து, மாறுபட்ட நேர அட்டவணையைச் சோதித்து அதன் விளைவை மதிப்பிடுதல். பணியாளர் பற்றாக்குறையைக் கருத்தில் கொண்டே நியாயமான பயன்பாட்டு வாய்ப்பை ஏற்படுத்தி, அதன் பயனை அளவிடுகிறது.",,,,
+ve-ch02-q01,D,To identify group-specific barriers,பிரிவு சார்ந்த தடைகளைக் கண்டறிய,A combined average can conceal lower access in one group. Compare coverage within each group using its own eligible population.,ஒட்டுமொத்த சராசரி ஒரு குழுவின் குறைந்த அணுகலை மறைக்கலாம். ஒவ்வொரு குழுவிலும் தகுதியுள்ளோர் எண்ணிக்கையை அடிப்படையாகக் கொண்டு பயனடைந்தோர் விகிதத்தை ஒப்பிடுக.,,,,
+ve-ch02-q02,A,5 percentage points,5 சதவீதப் புள்ளிகள்,80% minus 75% equals five percentage points. Raw beneficiary counts are not comparable rates.,80% கழித்தல் 75% என்பது ஐந்து சதவீதப் புள்ளிகள். பயனாளிகளின் எண்ணிக்கைகள் விகிதங்களல்ல.,,,,
+ve-ch02-q03,D,A leads by 20 percentage points; investigate causes,A குழு 20 சதவீதப் புள்ளிகள் முன்னிலை; காரணங்களை ஆராய வேண்டும்,80% minus 60% is 20 percentage points. A disparity is not alone proof of intent.,80% இலிருந்து 60% ஐக் கழித்தால் 20 சதவீதப் புள்ளிகள். இடைவெளி மட்டும் நோக்கத்தை நிரூபிக்காது.,,,,
+ve-ch02-q04,C,A has a higher success rate by 20 percentage points.,A பிரிவின் வெற்றி விகிதம் 20 சதவீதப் புள்ளிகள் அதிகம்.,The rates are 50% and 30%; this does not establish the cause of the difference.,"விகிதங்கள் 50%, 30%; இதனால் வேறுபாட்டின் காரணம் நிறுவப்படுவதில்லை.",,,,
+ve-ch02-q05,A,The second group has a 20 percentage-point higher success rate.,இரண்டாம் பிரிவின் வெற்றி விகிதம் 20 சதவீதப் புள்ளிகள் அதிகம்.,The rates are 40% and 60%; their difference alone does not establish cause.,"விகிதங்கள் 40%, 60%; வேறுபாடு மட்டும் காரணத்தை நிறுவவில்லை.",,,,
+ve-ch02-q-phase7-01,B,"15, 50%","15, 50%","45 − 30 = 15 percentage points. Relative change compares the gain with the starting value, so 15 ÷ 30 × 100 = 50%.",45 − 30 = 15 சதவீதப் புள்ளிகள். சார்பு மாற்றம் தொடக்க அளவுடன் உயர்வை ஒப்பிடுவதால் 15 ÷ 30 × 100 = 50%.,,,,
+ve-ch02-xi-1,C,Baseline,தொடக்க நிலை,Compare attendance before and after the change using the same counting rule.,நேர மாற்றத்திற்கு முன்னும் பின்னும் ஒரே முறையில் வருகையைக் கணக்கிட்டு ஒப்பிட வேண்டும்.,,,,
+ve-ch02-xi-2,D,Disaggregation,பிரிவுவாரிப் பகுப்பாய்வு,"Disaggregation — Separating data into relevant subgroups to examine differences.
+
+Percentage point — Absolute difference between two percentages.","பிரிவுவாரிப் பகுப்பாய்வு — வேறுபாடுகளை ஆராயத் தரவுகளைப் பொருத்தமான துணைக் குழுக்களாகப் பிரித்தல்.
+
+சதவீதப் புள்ளி — இரு சதவீத விகிதங்களுக்கு இடையிலான நேரடி வேறுபாடு.",,,,
+ve-ch02-xi-3,B,Percentage point → Denominator,சதவீதப் புள்ளி → கீழெண் (பின்னத்தின் பகுதி),Percentage point Absolute difference between two percentages. Denominator The quantity by which the numerator is divided.,சதவீதப் புள்ளி இரு சதவீத விகிதங்களுக்கு இடையிலான நேரடி வேறுபாடு. கீழெண் (பின்னத்தின் பகுதி) பின்னத்தின் கோட்டுக்குக் கீழே உள்ள எண் அல்லது அளவு; மேலெண்ணை வகுக்கும் அளவு.,,,,
+ve-ch02-xi-4,B,Number applying in each group,ஒவ்வொரு குழுவிலும் விண்ணப்பித்தோர் எண்ணிக்கை,"It overlooks different applicant totals.
+
+A better response — Report counts and rates, then compare eligibility and funding. A awards more in number, but B has a higher award rate. Neither measure alone establishes fairness.","விண்ணப்பதாரர்களின் மாறுபட்ட மொத்த எண்ணிக்கையைப் புறக்கணிக்கிறது.
+
+சிறந்த அணுகுமுறை — எண்ணிக்கைகளையும் விகிதங்களையும் தெரிவித்து, தகுதி விதிகளையும் நிதியையும் ஒப்பிடுதல். A அதிக எண்ணிக்கையில் வழங்குகிறது; B இன் வழங்கல் விகிதம் அதிகம். எந்த அளவீடும் தனித்து நியாயத்தை நிரூபிக்காது.",,,,
+ve-ch02-xi-5,B,B 10,ஆ 10,"A = 54/90 = 60%. B = 42/60 = 70%. Compare rates, not award counts.",அ = 54/90 = 60%. ஆ = 42/60 = 70%. எண்ணிக்கைக்குப் பதிலாக விகிதங்களை ஒப்பிடுக.,,,,
+ve-ch03-q01,C,Institutional disadvantage,நிறுவனம்சார் பாதிப்பு,Institutional practices can produce unequal effects without explicit hostility.,வெளிப்படையான பகைமை இல்லாமலேயே நிறுவன நடைமுறைகள் சமமற்ற விளைவுகளை ஏற்படுத்தலாம்.,,,,
+ve-ch03-q02,A,Whether the rule has a legitimate purpose and less exclusionary alternatives,விதியின் நியாயமான நோக்கமும் குறைந்த விலக்கலை ஏற்படுத்தும் மாற்று வழிகளும்,"Indirect discrimination requires examination of disadvantage, purpose and justification.","மறைமுகப் பாகுபாட்டை மதிப்பிட பாதிப்பு, நோக்கம், நியாயம் ஆகியவற்றை ஆராய வேண்டும்.",,,,
+ve-ch03-q03,A,Cumulative disadvantage,படிப்படியாகக் குவியும் பாதகங்கள்,Each disadvantage influences the next; a targeted intervention can interrupt the sequence.,ஒரு பாதகம் அடுத்ததை உருவாக்குகிறது; குறிப்பிட்ட தீர்வு இந்தச் சுழற்சியைத் தடுக்கலாம்.,,,,
+ve-ch03-q04,B,Whether the requirement is relevant and creates avoidable barriers.,"அத்தேவை பணிக்குப் பொருத்தமானதா, தவிர்க்கக்கூடிய தடைகளை உருவாக்குகிறதா என்பதை.",A uniform requirement can be exclusionary when it is unrelated to competence and difficult to access.,"திறனுடன் தொடர்பற்ற, பெறக் கடினமான ஒரே விதியும் விலக்கலை உருவாக்கலாம்.",,,,
+ve-ch03-q-phase7-01,C,Social capital,சமூக மூலதனம்,Social networks may provide information and referrals independently of qualifications.,தகுதிகளுக்கு அப்பாற்பட்டு சமூகத் தொடர்புகள் தகவலையும் பரிந்துரையையும் வழங்கலாம்.,,,,
+ve-ch03-xi-1,A,Network advantage,தொடர்பு வலையால் கிடைக்கும் முன்னிலை,An early tip gives the candidate extra time to prepare even if selection is open.,தேர்வு அனைவருக்கும் திறந்திருந்தாலும் முன்கூட்டியே தகவல் கிடைப்பதால் தயாராகக் கூடுதல் நேரம் கிடைக்கிறது.,,,,
+ve-ch03-xi-2,D,Cumulative disadvantage,படிப்படியாகக் குவியும் பாதகங்கள்,"Cumulative disadvantage — A process in which earlier disadvantages contribute to later ones.
+
+Indirect discrimination — An apparently neutral rule that unfairly disadvantages a group; legal tests vary.","படிப்படியாகக் குவியும் பாதகங்கள் — முந்தைய பாதகங்கள் பிந்தைய பாதகங்களை உருவாக்கும் செயல்முறை.
+
+மறைமுகப் பாகுபாடு — நடுநிலையாகத் தோன்றியும் ஒரு குழுவை நியாயமின்றிப் பாதிக்கும் விதி; சட்ட அளவுகோல்கள் மாறுபடும்.",,,,
+ve-ch03-xi-3,C,Indirect discrimination → Institutional barrier,மறைமுகப் பாகுபாடு → நிறுவன அமைப்புசார் தடை,"Indirect discrimination An apparently neutral rule that unfairly disadvantages a group; legal tests vary. Institutional barrier A rule, practice or design that impedes meaningful access.","மறைமுகப் பாகுபாடு நடுநிலையாகத் தோன்றியும் ஒரு குழுவை நியாயமின்றிப் பாதிக்கும் விதி; சட்ட அளவுகோல்கள் மாறுபடும். நிறுவன அமைப்புசார் தடை உண்மையான அணுகலைத் தடுக்கும் நிறுவன விதி, நடைமுறை அல்லது வடிவமைப்பு.",,,,
+ve-ch03-xi-4,C,Differences in ability to pay,செலவை ஏற்கும் திறனில் வேறுபாடு,"Identical rules can preserve unequal access. Check whether travel is essential.
+
+A better response — Review costs with students, arrange support or equivalent placements and use common assessment criteria. This addresses the barrier while preserving learning outcomes.","ஒரே விதி சமமற்ற அணுகலைத் தொடரச் செய்யலாம். பயணம் அவசியமா என ஆராய்க.
+
+சிறந்த அணுகுமுறை — மாணவர்களுடன் செலவை ஆராய்ந்து ஆதரவு அல்லது சமமான மாற்று இடங்களை ஏற்பாடு செய்து ஒரே மதிப்பீட்டு அளவுகோலைப் பயன்படுத்துதல். கற்றல் இலக்குகளைப் பேணியபடியே தடையை நீக்குகிறது.",,,,
+ve-ch04-q01,A,Article 17,உறுப்பு 17,Article 17 abolishes untouchability and forbids its practice in any form.,17ஆம் உறுப்பு தீண்டாமையை ஒழித்து அதன் அனைத்து வடிவங்களையும் தடை செய்கிறது.,,,,
+ve-ch04-q02,C,Publish opportunities and transparent selection criteria,வாய்ப்புகளையும் வெளிப்படையான தேர்வு விதிகளையும் வெளியிடுதல்,Open information reduces unequal access to network-based opportunities.,வெளிப்படையான தகவல் தொடர்பு வட்டம் சார்ந்த வாய்ப்பு வேறுபாட்டைக் குறைக்கிறது.,,,,
+ve-ch04-q03,C,Publish criteria and permit open applications,தகுதிகளை வெளியிட்டு திறந்த விண்ணப்ப முறையை ஏற்படுத்துதல்,Open recruitment reduces dependence on existing connections without eliminating evaluation.,திறந்த தேர்வு முறை மதிப்பீட்டை நீக்காமல் ஏற்கெனவே உள்ள தொடர்புகளைச் சார்ந்திருப்பதைக் குறைக்கிறது.,,,,
+ve-ch04-q04,B,Participation by previously excluded students before and after,முன்பு விலக்கப்பட்டோரின் முந்தைய மற்றும் பிந்தைய பங்கேற்பு,"Posters measure outreach effort. A change in who participates tests access more directly, though other causes remain possible.",சுவரொட்டிகள் முயற்சியைக் காட்டும். பங்கேற்போர் மாற்றம் அணுகலை நேரடியாக அளவிடும். பிற காரணங்களும் இருக்கலாம்.,,,,
+ve-ch04-q-phase7-01,D,The experiment supports differential treatment linked to the manipulated signal in that setting.,அந்தச் சூழலில் மாற்றப்பட்ட அடையாளத்துடன் தொடர்புடைய வேறுபட்ட அணுகுமுறைக்கு சோதனை ஆதரவளிக்கிறது.,"A controlled comparison can identify differential responses in the tested setting, not all motives or outcomes.",கட்டுப்படுத்தப்பட்ட ஒப்பீடு சோதிக்கப்பட்ட சூழலின் வேறுபட்ட பதில்களை அடையாளம் காணலாம்; எல்லா உந்துதல்களையோ விளைவுகளையோ அல்ல.,,,,
+ve-ch04-xi-1,B,Social closure,சமூக நுழைவுத் தடை,Kinship decides who may even apply. Capable outsiders lose the chance to compete.,உறவுமுறையே விண்ணப்பிக்கத் தகுதியை நிர்ணயிப்பதால் திறமையுள்ள பிறருக்குப் போட்டியிட வாய்ப்பு மறுக்கப்படுகிறது.,,,,
+ve-ch04-xi-2,B,Social exclusion,சமூக விலக்கல்,"Social exclusion — Processes preventing meaningful participation in society.
+
+Stereotype — An oversimplified belief about members of a group.","சமூக விலக்கல் — சமூகத்தில் பொருளுள்ள பங்கேற்பைத் தடுக்கும் செயல்முறைகள்.
+
+ஒருபடித்தான பொதுமதிப்பீடு — ஒரு குழுவினரைப் பற்றிய மிகையான எளிமைப்படுத்தப்பட்ட பொதுக் கருத்து.",,,,
+ve-ch04-xi-3,A,Stereotype → Social stratification,ஒருபடித்தான பொதுமதிப்பீடு → சமூகப் படிநிலையாக்கம்,Stereotype An oversimplified belief about members of a group. Social stratification Structured ranking of groups in society.,ஒருபடித்தான பொதுமதிப்பீடு ஒரு குழுவினரைப் பற்றிய மிகையான எளிமைப்படுத்தப்பட்ட பொதுக் கருத்து. சமூகப் படிநிலையாக்கம் சமூகக் குழுக்களை அமைப்புரீதியாகப் படிநிலைப்படுத்துதல்.,,,,
+ve-ch04-xi-4,A,Responsibility for the exclusion,விலக்கலுக்கான பொறுப்பு,"It may shift the burden to the excluded person and leave the cause unaddressed.
+
+A better response — Ensure immediate access and safety, record the report privately and follow the college's fair grievance procedure. This takes the complaint seriously without prejudging the facts.","விலக்கப்பட்டவரின் மீதே சுமையைச் சுமத்தி காரணத்தைத் தீர்க்காமல் விடலாம்.
+
+சிறந்த அணுகுமுறை — உடனடிப் பயன்பாட்டு வாய்ப்பையும் பாதுகாப்பையும் உறுதிசெய்து, புகாரைத் தனிப்பட்ட முறையில் பதிவுசெய்து கல்லூரியின் நியாயமான குறைதீர்ப்பு முறையைப் பின்பற்றுதல். உண்மைகளை முன்கூட்டியே தீர்மானிக்காமல் புகாரை உரிய கவனத்துடன் கையாள்கிறது.",,,,
+ve-ch05-q01,B,Sharing care and leadership opportunities fairly,பராமரிப்பையும் தலைமை வாய்ப்புகளையும் நியாயமாகப் பகிர்தல்,Fair participation challenges restrictive gender roles.,நியாயமான பங்கேற்பு கட்டுப்படுத்தும் பாலினப் பாத்திரங்களை மாற்றுகிறது.,,,,
+ve-ch05-q02,A,Time poverty,நேர வறுமை,Unpaid care obligations can restrict discretionary time even at the same income level.,ஒரே வருமான நிலையிலும் ஊதியமற்ற பராமரிப்புப் பணிகள் தனக்கான நேரத்தைக் குறைக்கலாம்.,,,,
+ve-ch05-q03,B,The actual influence of participants on decisions,முடிவுகளில் பங்கேற்போரின் உண்மையான செல்வாக்கு,"Representation measures presence, whereas agency includes the capacity to shape decisions.",பிரதிநிதித்துவம் இருப்பைக் குறிக்கிறது; தன்னாட்சி முடிவுகளை வடிவமைக்கும் ஆற்றலையும் உள்ளடக்குகிறது.,,,,
+ve-ch05-q04,A,"Participation before and after a schedule change, alongside other relevant factors.","பிற பொருத்தமான காரணிகளுடன் நேர மாற்றத்திற்கு முன், பின் பங்கேற்புத் தரவு.","Comparative evidence can test the scheduling explanation, though other changes may affect the outcome.",ஒப்பீட்டுத் தரவு நேர அட்டவணை விளக்கத்தைச் சோதிக்க உதவும்; பிற மாற்றங்களும் விளைவைப் பாதிக்கலாம்.,,,,
+ve-ch05-q-phase7-01,A,Decision-making agency,முடிவெடுக்கும் தன்னாட்சி ஆற்றல்,Presence and effective influence are distinct dimensions of participation.,கலந்துகொள்வதும் உண்மையான தாக்கம் செலுத்துவதும் பங்கேற்பின் வெவ்வேறு பரிமாணங்கள்.,,,,
+ve-ch05-xi-1,A,Unpaid care work,ஊதியமில்லாப் பராமரிப்புப் பணி,The two hours count as work even though no wages change hands.,ஊதியம் கிடைக்காவிட்டாலும் அந்த இரண்டு மணி நேரப் பராமரிப்பும் உழைப்பே.,,,,
+ve-ch05-xi-2,C,Time poverty,நேர வறுமை,"Time poverty — Insufficient discretionary time after necessary work and care.
+
+Agency — Capacity to act and influence decisions affecting one's life.","நேர வறுமை — அவசியமான வேலை, பராமரிப்புக்குப் பிறகு தனக்கான நேரமின்மை.
+
+தன்னாட்சி ஆற்றல் — தன் வாழ்க்கையைப் பாதிக்கும் முடிவுகளில் செயல்படவும் செல்வாக்குச் செலுத்தவும் உள்ள ஆற்றல்.",,,,
+ve-ch05-xi-3,C,Agency → Patriarchy,தன்னாட்சி ஆற்றல் → ஆணாதிக்கம்,Agency Capacity to act and influence decisions affecting one's life. Patriarchy Social arrangements that disproportionately concentrate authority among men.,தன்னாட்சி ஆற்றல் தன் வாழ்க்கையைப் பாதிக்கும் முடிவுகளில் செயல்படவும் செல்வாக்குச் செலுத்தவும் உள்ள ஆற்றல். ஆணாதிக்கம் ஆண்களிடம் அளவுக்கு அதிகமான அதிகாரத்தைக் குவிக்கும் சமூக ஏற்பாடுகள்.,,,,
+ve-ch05-xi-4,A,Who gets to practise leadership,தலைமைப் பயிற்சி யாருக்குக் கிடைக்கிறது,"Efficiency alone does not establish equal learning opportunity.
+
+A better response — Rotate roles, provide practice and allow individuals to express preferences. All members can develop both leadership and supporting skills.","செயல்திறன் மட்டும் சமமான கற்றல் வாய்ப்பை உறுதிசெய்யாது.
+
+சிறந்த அணுகுமுறை — பொறுப்புகளைச் சுழற்சி முறையில் பகிர்ந்து பயிற்சியளித்து தனிநபர் விருப்பங்களைத் தெரிவிக்க வாய்ப்பளித்தல். அனைவரும் தலைமை மற்றும் துணைப் பணித் திறன்களை வளர்த்துக்கொள்ள முடியும்.",,,,
+ve-ch06-q01,D,"Compare aims, methods and historical evidence","நோக்கம், முறை, வரலாற்று ஆதாரங்களை ஒப்பிடுதல்",Historical reasoning requires contextual comparison and evidence.,வரலாற்று ஆய்வுக்கு காலச்சூழல் சார்ந்த ஒப்பீடும் ஆதாரமும் தேவை.,,,,
+ve-ch06-q02,C,Muthulakshmi Reddy — health and women’s reform,"முத்துலட்சுமி ரெட்டி — நலம், மகளிர் சீர்திருத்தம்","Reddy combined medical work, legislative reform and institution building.","ரெட்டி மருத்துவப் பணி, சட்டச் சீர்திருத்தம், நிறுவன உருவாக்கம் ஆகியவற்றை இணைத்தார்.",,,,
+ve-ch06-q03,D,"Injustice addressed, methods, participation and institutional outcomes","எதிர்த்த அநீதி, வழிமுறை, பங்கேற்பு, நிறுவன மாற்றங்கள்",Historical comparison examines mechanisms and outcomes in context rather than popularity alone.,வரலாற்று ஒப்பீடு புகழை மட்டும் அல்லாமல் சூழல் சார்ந்த செயல்முறைகளையும் விளைவுகளையும் ஆராய்கிறது.,,,,
+ve-ch06-q04,C,Compare the barriers each reform movement confronted and the methods it used.,ஒவ்வோர் இயக்கமும் எதிர்கொண்ட தடைகளையும் பயன்படுத்திய முறைகளையும் ஒப்பிடுதல்.,"Historical analysis compares context, objectives, methods and evidence rather than popularity.","வரலாற்று ஆய்வு புகழை விடச் சூழல், நோக்கம், முறை, ஆதாரத்தை ஒப்பிடுகிறது.",,,,
+ve-ch06-q05,B,Comparable enrolment and completion data together with implementation evidence.,"ஒப்பிடத்தக்க சேர்க்கை, நிறைவு மற்றும் செயலாக்க ஆதாரங்கள்.","Outcome data and implementation evidence together address actual change, though causal attribution still requires care.",விளைவுத் தரவுகளும் செயலாக்க ஆதாரங்களும் உண்மையான மாற்றத்தை விளக்க உதவும்; காரணத் தொடர்பை நிறுவ மேலும் கவனம் தேவை.,,,,
+ve-ch06-q-phase7-01,B,An authenticated contemporary speech or writing,அக்காலத்தின் உறுதிப்படுத்தப்பட்ட உரை அல்லது எழுத்து,Primary documents provide direct evidence of expressed views; context and authenticity still matter.,முதன்மை ஆவணங்கள் வெளிப்படுத்தப்பட்ட கருத்துக்கு நேரடிச் சான்று; சூழலும் உண்மைத்தன்மையும் முக்கியம்.,,,,
+ve-ch06-xi-1,C,Source criticism,சான்று விமர்சனம்,A memoir gives a participant’s perspective. Check its purpose and compare it with independent records.,நினைவுக் குறிப்புகள் ஒரு பங்கேற்பாளரின் பார்வையைப் பதிவுசெய்கின்றன. எழுதிய நோக்கத்தை அறிந்து பிற தனித்த சான்றுகளுடன் ஒப்பிட வேண்டும்.,,,,
+ve-ch06-xi-2,C,Primary source,முதன்மை ஆதாரம்,"Primary source — Original evidence directly related to a historical event, statement or observation.
+
+Secondary source — A work interpreting or synthesising primary or other sources.","முதன்மை ஆதாரம் — வரலாற்று நிகழ்வு, கூற்று அல்லது அளவீட்டுடன் நேரடியாகத் தொடர்புடைய மூலச் சான்று.
+
+இரண்டாம் நிலை ஆதாரம் — முதன்மை அல்லது பிற ஆதாரங்களை விளக்கும் அல்லது தொகுக்கும் படைப்பு.",,,,
+ve-ch06-xi-3,A,Secondary source → Historical context,இரண்டாம் நிலை ஆதாரம் → வரலாற்றுச் சூழல்,"Secondary source A work interpreting or synthesising primary or other sources. Historical context Social, political and economic circumstances relevant to interpreting past events and ideas.","இரண்டாம் நிலை ஆதாரம் முதன்மை அல்லது பிற ஆதாரங்களை விளக்கும் அல்லது தொகுக்கும் படைப்பு. வரலாற்றுச் சூழல் கடந்தகால நிகழ்வுகளையும் கருத்துகளையும் விளக்க உதவும் சமூக, அரசியல், பொருளாதாரச் சூழ்நிலைகள்.",,,,
+ve-ch06-xi-4,A,Evidence linking action to change,செயலையும் மாற்றத்தையும் இணைக்கும் சான்று,"Praise does not establish historical causation.
+
+A better response — Use a timeline with multiple actors, primary sources and limitations. Reform is a historical process involving intersecting movements and institutions.","பாராட்டு வரலாற்றுக் காரணத்தை நிரூபிக்காது.
+
+சிறந்த அணுகுமுறை — பல தரப்பினரையும் முதன்மை ஆதாரங்களையும் வரம்புகளையும் கொண்ட காலவரிசையைப் பயன்படுத்துதல். சீர்திருத்தம் பல இயக்கங்களும் நிறுவனங்களும் இணையும் வரலாற்றுச் செயல்முறை.",,,,
+ve-u1-q01,B,Examine travel barriers and offer accessible verification while retaining eligibility checks,பயணத் தடைகளை ஆராய்ந்து தகுதிச் சரிபார்ப்புடன் அணுகத்தக்க மாற்று வழி அளித்தல்,This targets a plausible institutional barrier while retaining fair eligibility and testing the explanation.,இது தகுதிச் சரிபார்ப்பைப் பேணியபடி நிறுவனத் தடையை ஆராய்ந்து தீர்க்கிறது.,,,,
+ve-u1-q02,B,Meaningful participation and procedural fairness,பொருளுள்ள பங்கேற்பும் நடைமுறை நியாயமும்,Presence alone does not establish voice or fair decision-making.,இருப்பது மட்டும் கருத்துச் சொல்லும் உரிமையையோ நியாய முடிவையோ உறுதிப்படுத்தாது.,,,,
+ve-u1-q03,A,"Compare aims, arguments, evidence and historical context","நோக்கம், வாதம், ஆதாரம், வரலாற்றுச் சூழலை ஒப்பிடுதல்",Shared objectives do not erase differences in diagnosis or strategy.,பொதுவான நோக்கம் காரண விளக்கத்திலும் செயல்முறையிலும் உள்ள வேறுபாட்டை நீக்குவதில்லை.,,,,
+ve-ch07-q01,A,A declaration of international standards,பன்னாட்டு நெறிகளை அறிவிக்கும் பிரகடனம்,The UDHR sets foundational standards; treaties and domestic law establish further obligations and remedies.,பிரகடனம் அடிப்படை நெறிகளை வகுக்கிறது; உடன்படிக்கைகளும் உள்நாட்டுச் சட்டங்களும் கூடுதல் கடமைகளையும் தீர்வுகளையும் வகுக்கின்றன.,,,,
+ve-ch07-q02,D,It was adopted in 1948 and is a declaration,அது 1948இல் ஏற்கப்பட்ட பிரகடனம்,A declaration and an international treaty are legally distinct instruments.,பிரகடனமும் சர்வதேச உடன்படிக்கையும் சட்டரீதியாக வேறுபட்டவை.,,,,
+ve-ch07-q03,A,"Identify institutional obligations, barriers and remedies","நிறுவனக் கடமைகள், தடைகள், தீர்வுகளைக் கண்டறிதல்","A rights-based approach identifies a duty-bearer and possible remedy, not simply goodwill.",உரிமை அணுகுமுறை நல்லெண்ணத்துடன் நிற்காமல் கடமை கொண்டவரையும் தீர்வையும் கண்டறிகிறது.,,,,
+ve-ch07-q04,C,Its enforceability depends on the legal basis and eligibility rules.,அதன் சட்ட அடிப்படையையும் தகுதி விதிகளையும் பொறுத்தே சட்டப்படி செயல்படுத்த முடியும்.,Some schemes implement statutory entitlements; others have a policy basis.,சில திட்டங்கள் சட்டப்படி பெறத்தக்க உரிமைகளைச் செயல்படுத்துகின்றன; பிற திட்டங்கள் கொள்கை அடிப்படையிலானவை.,,,,
+ve-ch07-q-phase7-01,C,Accountability may coexist with continuing human dignity.,தொடர்ந்து நிலவும் மனிதக் கண்ணியத்துடன் பொறுப்புக்கூறலும் இணைந்திருக்கலாம்.,"Human dignity is inherent, while lawful restrictions or penalties may be justified within applicable safeguards.",மனிதக் கண்ணியம் இயல்பானது; பொருந்தும் பாதுகாப்பு நிபந்தனைகளின்கீழ் சட்டப்படியான கட்டுப்பாடுகள் அல்லது தண்டனைகள் நியாயப்படுத்தப்படலாம்.,,,,
+ve-ch07-xi-1,A,Rights awareness,உரிமை விழிப்புணர்வு,Naming a protection shows awareness. Obtaining a remedy would require further evidence.,பாதுகாப்பு வழியைக் குறிப்பிட முடிவது விழிப்புணர்வைக் காட்டுகிறது. தீர்வு கிடைத்ததா என்பதை அறியக் கூடுதல் சான்று தேவை.,,,,
+ve-ch07-xi-2,B,Rights-holder,உரிமை கொண்டவர்,"Rights-holder — A person or group entitled to a right.
+
+Duty-bearer — An actor or institution with an obligation regarding a right.","உரிமை கொண்டவர் — ஓர் உரிமையைப் பெறத் தகுதியுடைய நபர் அல்லது குழு.
+
+கடமை கொண்டவர் — ஓர் உரிமை தொடர்பாகக் கடமை கொண்ட நபர் அல்லது நிறுவனம்.",,,,
+ve-ch07-xi-3,D,Duty-bearer → Accountability,கடமை கொண்டவர் → பொறுப்புக்கூறல்,Duty-bearer An actor or institution with an obligation regarding a right. Accountability Obligation to explain conduct and accept appropriate review.,கடமை கொண்டவர் ஓர் உரிமை தொடர்பாகக் கடமை கொண்ட நபர் அல்லது நிறுவனம். பொறுப்புக்கூறல் செயல்களுக்குக் காரணம் விளக்கி உரிய மறுஆய்வை ஏற்கும் கடப்பாடு.,,,,
+ve-ch07-xi-4,C,Dignity during discipline,ஒழுங்கு நடவடிக்கையில் கண்ணியம்,"Deterrence does not automatically justify degrading treatment.
+
+A better response — Use a fair disciplinary process and proportionate corrective measures without humiliation. Accountability and human dignity can coexist.","பிறரைத் தடுக்கும் நோக்கம் இழிவான நடத்தையைத் தானாக நியாயப்படுத்தாது.
+
+சிறந்த அணுகுமுறை — அவமானப்படுத்தாமல் நியாயமான ஒழுங்கு நடவடிக்கையையும் அளவுக்கேற்ற திருத்த நடவடிக்கையையும் பின்பற்றுதல். பொறுப்புக்கூறலும் மனிதக் கண்ணியமும் இணைந்து நிலவ முடியும்.",,,,
+ve-ch08-q01,A,Interdependence,ஒன்றையொன்று சார்ந்த தன்மை,Rights reinforce each other in actual social conditions.,நடைமுறைச் சமூகச் சூழலில் உரிமைகள் ஒன்றையொன்று வலுப்படுத்துகின்றன.,,,,
+ve-ch08-q02,A,Meaningful participation,பொருளுள்ள பங்கேற்பு,Participation should offer a real opportunity to influence the decision.,பங்கேற்பு முடிவைத் தாக்கும் உண்மையான வாய்ப்பை வழங்க வேண்டும்.,,,,
+ve-ch08-q03,C,"Is it lawful, necessary and proportionate to its purpose?","அது சட்டபூர்வமானதா, அவசியமானதா, நோக்கத்திற்கேற்ற அளவுடையதா?","A legitimate aim alone is insufficient; examine legal basis, necessity and less restrictive alternatives.","நியாயமான நோக்கம் மட்டும் போதாது; சட்ட அடிப்படை, அவசியம், குறைவான கட்டுப்பாடுடைய மாற்று வழிகளை ஆராய வேண்டும்.",,,,
+ve-ch08-q04,A,Accessible education improves the ability to participate in public life.,அணுகத்தக்க கல்வி பொதுவாழ்வில் பங்கேற்கும் ஆற்றலை மேம்படுத்துகிறது.,Fulfilment of one right can facilitate enjoyment of others.,ஓர் உரிமை நிறைவேறுதல் பிற உரிமைகளை அனுபவிக்க உதவலாம்.,,,,
+ve-ch08-q-phase7-01,D,"Assess legitimate purpose, necessity and less restrictive effective alternatives.","நியாயமான நோக்கம், அவசியம், குறைவாகக் கட்டுப்படுத்தும் பயனுள்ள மாற்றுகளை மதிப்பிடுதல்.",Proportionality asks whether a measure is justified relative to its purpose and rights impact.,நடவடிக்கை அதன் நோக்கத்திற்கும் உரிமைகள் மீதான தாக்கத்திற்கும் பொருந்துமா என அளவுடைமை ஆராய்கிறது.,,,,
+ve-ch08-xi-1,A,Interdependence,ஒன்றையொன்று சார்ந்திருத்தல்,Literacy helps people read proposals and comment on decisions that affect them.,எழுத்தறிவு இருந்தால் மக்கள் முன்மொழிவுகளைப் படித்துத் தங்களைப் பாதிக்கும் முடிவுகள் குறித்துக் கருத்துத் தெரிவிக்க முடியும்.,,,,
+ve-ch08-xi-2,B,Proportionality,அளவுடைமை,"Proportionality — Assessment of whether a restriction is justified in relation to its purpose and harm.
+
+Universality — The principle that human rights belong to everyone.","அளவுடைமை — ஒரு கட்டுப்பாடு அதன் நோக்கத்திற்கும் பாதிப்பிற்கும் ஏற்ப நியாயமான அளவில் உள்ளதா என மதிப்பிடுதல்.
+
+உலகளாவிய தன்மை — மனித உரிமைகள் அனைவருக்கும் உரியவை என்ற கொள்கை.",,,,
+ve-ch08-xi-3,A,Universality → Inalienability,உலகளாவிய தன்மை → பறிக்க முடியாத தன்மை,Universality The principle that human rights belong to everyone. Inalienability The principle that human rights cannot ordinarily be arbitrarily taken away.,உலகளாவிய தன்மை மனித உரிமைகள் அனைவருக்கும் உரியவை என்ற கொள்கை. பறிக்க முடியாத தன்மை மனித உரிமைகளைத் தன்னிச்சையாகப் பறிக்க முடியாது என்ற கொள்கை.,,,,
+ve-ch08-xi-4,D,Attendance versus influence,வருகைக்கும் செல்வாக்குக்கும் வேறுபாடு,"Attendance is not agreement or influence.
+
+A better response — Consult affected students before finalising future revisions and publish reasons for decisions. Meaningful participation requires a realistic chance to influence decisions.","கலந்துகொள்வது ஒப்புதலையோ தாக்கத்தையோ குறிக்காது.
+
+சிறந்த அணுகுமுறை — எதிர்காலத் திருத்தங்களை இறுதிசெய்வதற்கு முன் பாதிக்கப்படும் மாணவர்களுடன் ஆலோசித்து முடிவுகளுக்கான காரணங்களை வெளியிடுதல். பொருளுள்ள பங்கேற்புக்கு முடிவுகளில் தாக்கம் செலுத்தும் உண்மையான வாய்ப்பு தேவை.",,,,
+ve-ch09-q01,C,Article 51A,உறுப்பு 51A,Article 51A appears in Part IVA and lists citizens' Fundamental Duties.,பகுதி IVA-வில் உள்ள 51A உறுப்பு குடிமக்களின் அடிப்படைக் கடமைகளைப் பட்டியலிடுகிறது.,,,,
+ve-ch09-q02,B,Article 226,226ஆம் உறுப்பு,Article 226 provides the High Courts' writ jurisdiction; Article 32 concerns the Supreme Court and Fundamental Rights.,226ஆம் உறுப்பு உயர் நீதிமன்றப் பேராணை அதிகாரத்தையும் 32ஆம் உறுப்பு உச்ச நீதிமன்றம் வழியாக அடிப்படை உரிமைகளை நிலைநாட்டுவதையும் குறிக்கின்றன.,,,,
+ve-ch09-q03,B,Article 16,உறுப்பு 16,"Article 16 concerns public employment; Article 17 abolishes untouchability, 21A concerns education and 30 minority educational institutions.","உறுப்பு 16 அரசுப் பணியைப் பற்றியது; 17 தீண்டாமை ஒழிப்பு, 21A கல்வி, 30 சிறுபான்மைக் கல்வி நிறுவனங்களைப் பற்றியவை.",,,,
+ve-ch09-q04,A,High Courts may issue writs for Fundamental Rights and other purposes within their jurisdiction.,உயர்நீதிமன்றங்கள் தமது அதிகார வரம்பில் அடிப்படை உரிமைகளுக்கும் பிற நோக்கங்களுக்கும் நீதிப்பேராணை பிறப்பிக்கலாம்.,Article 226 has a broader stated purpose than enforcement of Fundamental Rights alone.,அடிப்படை உரிமைகளைச் செயல்படுத்துவது மட்டுமன்றி 226ஆம் உறுப்பிற்கு விரிவான நோக்கமும் உள்ளது.,,,,
+ve-ch09-q05,C,Article 37 distinguishes Directive Principles from directly enforceable rights.,37ஆம் உறுப்பு வழிகாட்டு நெறிமுறைகளை நேரடியாகச் செயல்படுத்தத்தக்க உரிமைகளிலிருந்து வேறுபடுத்துகிறது.,Article 37 gives Directive Principles a fundamental role in governance but denies direct court enforceability.,37ஆம் உறுப்பு வழிகாட்டு நெறிமுறைகளை ஆட்சிக்கு அடிப்படையாகக் கருதுகிறது; நேரடி நீதிமன்றச் செயலாக்கத்தை வழங்கவில்லை.,,,,
+ve-ch09-q-phase7-01,A,Article 37,37ஆம் உறுப்பு,Article 37 specifies both their non-enforceability and their importance in governance.,37ஆம் உறுப்பு அவற்றை நீதிமன்றத்தால் செயல்படுத்த இயலாமையையும் ஆட்சியில் அவற்றின் முக்கியத்துவத்தையும் குறிப்பிடுகிறது.,,,,
+ve-ch09-xi-1,D,Remedy selection,தீர்வு வழித் தேர்வு,Match the relief sought to what each body has authority to do.,கோரப்படும் நிவாரணத்தை வழங்க எந்த அமைப்புக்கு அதிகாரம் உள்ளது என்பதை ஒப்பிட்டு அறிய வேண்டும்.,,,,
+ve-ch09-xi-2,A,Writ,நீதிப்பேராணை,"Writ — A formal judicial order under applicable legal authority.
+
+Fundamental Rights — Constitutionally protected rights enforceable through legal remedies.","நீதிப்பேராணை — பொருந்தும் சட்ட அதிகாரத்தின்படி வழங்கப்படும் முறையான நீதிமன்ற ஆணை.
+
+அடிப்படை உரிமைகள் — சட்டத் தீர்வுகள் மூலம் நிலைநாட்டக்கூடிய அரசமைப்பால் பாதுகாக்கப்பட்ட உரிமைகள்.",,,,
+ve-ch09-xi-3,C,Fundamental Rights → Directive Principles,அடிப்படை உரிமைகள் → அரசின் வழிகாட்டும் நெறிமுறைகள்,"Fundamental Rights Constitutionally protected rights enforceable through legal remedies. Directive Principles Constitutional principles guiding governance, not directly enforceable by courts.","அடிப்படை உரிமைகள் சட்டத் தீர்வுகள் மூலம் நிலைநாட்டக்கூடிய அரசமைப்பால் பாதுகாக்கப்பட்ட உரிமைகள். அரசின் வழிகாட்டும் நெறிமுறைகள் அரசின் ஆட்சிக்கு வழிகாட்டும், நீதிமன்றத்தால் நேரடியாக நிலைநாட்ட முடியாத அரசமைப்புக் கொள்கைகள்.",,,,
+ve-ch09-xi-4,B,Other available remedies,பிற தீர்வு வழிகள்,"This overlooks High Court writ jurisdiction and other remedies.
+
+A better response — Seek qualified legal advice about available remedies, including relevant High Court and Supreme Court jurisdiction. Articles 32 and 226 have distinct scopes; facts and procedure matter.","உயர்நீதிமன்றப் பேராணை அதிகாரத்தையும் பிற தீர்வுகளையும் இது புறக்கணிக்கிறது.
+
+சிறந்த அணுகுமுறை — உயர்நீதிமன்றம், உச்சநீதிமன்றம் உள்ளிட்ட பொருந்தும் தீர்வு வழிகள் குறித்து தகுதியான சட்ட ஆலோசனையைப் பெறுதல். 32, 226ஆம் உறுப்புகளின் அதிகார வரம்புகள் வேறுபடுகின்றன; உண்மைகளும் நடைமுறையும் முக்கியம்.",,,,
+ve-ch10-q01,D,Offer safe support and informed reporting options,பாதுகாப்பான ஆதரவும் தகவலறிந்த புகார் வாய்ப்புகளும்,"Safety, agency and confidentiality are central to supportive response.","பாதுகாப்பு, முடிவெடுக்கும் உரிமை, ரகசியம் ஆகியவை ஆதரவின் மையம்.",,,,
+ve-ch10-q02,C,Use applicable complaint procedures while protecting privacy and fairness,தனியுரிமையும் நியாயமும் காத்து பொருந்தும் புகார் நடைமுறையைப் பயன்படுத்துதல்,A safe and fair statutory process is preferable to disclosure or forced settlement.,தகவலைப் பரப்புதல் அல்லது சமரசத்தைத் திணிப்பதைவிட பாதுகாப்பான நியாயமான சட்ட நடைமுறை பொருத்தமானது.,,,,
+ve-ch10-q03,D,"Address safety and follow the applicable confidential, fair procedure",பாதுகாப்பை உறுதிசெய்து பொருந்தும் ரகசியமான நியாய நடைமுறையைப் பின்பற்றுதல்,Support and procedural fairness are compatible; neither public exposure nor premature findings replace investigation.,ஆதரவும் நடைமுறை நீதியும் இணைந்து செயல்படலாம்; பொதுவெளிப்படுத்தலும் முன்கூட்டிய முடிவும் விசாரணைக்கு மாற்றல்ல.,,,,
+ve-ch10-q04,A,Explain protections and refer the matter through a competent confidential process.,பாதுகாப்புகளை விளக்கி உரிய ரகசிய நடைமுறைக்கு அனுப்புதல்.,Safety and confidentiality can coexist with impartial procedures and applicable reporting duties.,பாதுகாப்பும் ரகசியத்தன்மையும் சார்பற்ற நடைமுறையுடனும் பொருந்தும் புகாரளிப்புக் கடமையுடனும் இணைந்து அமையலாம்.,,,,
+ve-ch10-q-phase7-01,B,Need-to-know handling and appropriate interim safeguards,அறிய வேண்டியவர்களுக்கு மட்டும் தகவல் பகிர்வும் உரிய இடைக்காலப் பாதுகாப்பும்,"Privacy, safety and fair procedure should be protected together; the exact steps depend on applicable rules.","தனியுரிமை, பாதுகாப்பு, நியாயமான நடைமுறை ஆகியவை இணைந்து பாதுகாக்கப்பட வேண்டும்; படிநிலைகள் பொருந்தும் விதிகளைச் சார்ந்தவை.",,,,
+ve-ch10-xi-1,D,Need-to-know access,தேவைக்கேற்ற தகவல் அணுகல்,Assignment of responsibility explains why the reviewer needs identifying details. Other staff may need only an anonymised account.,விசாரணைப் பொறுப்பு இருப்பதால் அந்த அலுவலருக்கு அடையாள விவரங்கள் தேவைப்படுகின்றன. மற்றவர்களுக்கு அடையாளம் நீக்கப்பட்ட விவரம் போதுமானதாக இருக்கலாம்.,,,,
+ve-ch10-xi-2,B,Survivor-centred response,பாதிக்கப்பட்டவரை மையமாகக் கொண்ட நடவடிக்கை,"The person’s needs and choices guide the response within applicable legal duties. Confidentiality limits disclosure, while a referral connects the person to a service. Neither alone covers all three steps.","சட்டக் கடமைகளுக்கு உட்பட்டு, பாதிக்கப்பட்டவரின் தேவைகளும் விருப்பங்களும் நடவடிக்கைக்கு வழிகாட்டுகின்றன. இரகசியம் காப்பது தகவல் பகிர்வைக் கட்டுப்படுத்துகிறது. பரிந்துரை உரிய சேவையைப் பெற உதவுகிறது. இவற்றில் எதுவும் தனித்து மூன்று படிகளையும் உள்ளடக்காது.",,,,
+ve-ch10-xi-3,D,Retaliation → Consent,பழிவாங்கல் → ஒப்புதல்,Retaliation Adverse treatment for reporting or participating in a complaint. Consent Voluntary and informed agreement.,பழிவாங்கல் புகாரளித்ததற்காக அல்லது புகாரில் பங்கேற்றதற்காக ஏற்படுத்தும் பாதகமான நடத்தை. ஒப்புதல் விருப்பத்துடன் தகவலறிந்து வழங்கப்படும் உடன்பாடு.,,,,
+ve-ch10-xi-4,B,Risk of exposing private details,தனிப்பட்ட விவரங்கள் வெளியாகும் ஆபத்து,"Public disclosure may expose the student and undermine privacy and a fair process.
+
+A better response — Listen without blame, check immediate safety, explain confidential support and applicable institutional complaint routes. This respects agency and safety while allowing appropriate action. Explain any limits to confidentiality.","பொதுவில் வெளியிடுதல் மாணவரின் தனியுரிமையையும் நியாயமான நடைமுறையையும் பாதிக்கலாம்.
+
+சிறந்த அணுகுமுறை — குற்றம் சாட்டாமல் கேட்டறிந்து உடனடிப் பாதுகாப்பை உறுதிசெய்து தனியுரிமையுடன் கிடைக்கும் ஆதரவையும் பொருந்தும் நிறுவனப் புகார் வழிகளையும் விளக்குதல். இது தன்னாட்சியையும் பாதுகாப்பையும் மதித்து உரிய நடவடிக்கைக்கு வழிவகுக்கும். தகவல் ரகசியத்திற்கான வரம்புகளையும் விளக்குக.",,,,
+ve-ch11-q01,D,6–14,6–14,Article 21A specifies children from six to fourteen years of age.,21A உறுப்பு ஆறு முதல் பதினான்கு வயதுவரையிலான குழந்தைகளைக் குறிப்பிடுகிறது.,,,,
+ve-ch11-q02,B,Listen supportively and follow reporting obligations,ஆதரவுடன் கேட்டுச் சட்டப்படியான தகவல் அளிப்பைக் கடைப்பிடித்தல்,"Support, identity protection and statutory reporting are compatible and necessary.","ஆதரவு, அடையாளப் பாதுகாப்பு, சட்டப்படியான தகவல் அளித்தல் ஆகியவை இணைந்து அவசியம்.",,,,
+ve-ch11-q03,A,Consider age-appropriate views while adults retain safety responsibility,வயதுக்கேற்ற கருத்துகளைக் கருதி பாதுகாப்புப் பொறுப்பைப் பெரியவர்கள் பேணுதல்,Child participation respects evolving capacities without transferring adult duties.,குழந்தைப் பங்கேற்பு வளர்ந்து வரும் திறனை மதிக்கிறது; பெரியவர்களின் கடமைகளை மாற்றிவிடுவதில்லை.,,,,
+ve-ch11-q04,B,Special Juvenile Police Unit or local police.,சிறப்பு சிறார் காவல் பிரிவு அல்லது உள்ளூர் காவல்துறை.,Section 19 identifies the police reporting routes; internal notification is not a substitute.,19ஆம் பிரிவு காவல்துறை புகாரளிப்பு வழிகளைக் குறிப்பிடுகிறது; நிறுவனத்திற்குள் தெரிவிப்பது அதற்கு மாற்றல்ல.,,,,
+ve-ch11-q05,D,Use simple language the child understands,குழந்தைக்குப் புரியும் எளிய மொழியைப் பயன்படுத்துதல்,Section 19(3) focuses on whether the child understands what is recorded. Familiarity to staff does not establish that.,பிரிவு 19(3) பதிவின் பொருள் குழந்தைக்குப் புரிவதை முன்னிறுத்துகிறது. பணியாளருக்குப் பழக்கமான சொற்கள் அதற்கு உறுதியல்ல.,,,,
+ve-ch11-q-phase7-01,C,Age-appropriate consultation with responsible adult protection,வயதுக்கேற்ற ஆலோசனையும் பெரியவர்களின் பொறுப்பான பாதுகாப்பும்,Children should be heard in an age-appropriate and safe manner without shifting adult protection duties onto them.,பெரியவர்களின் பாதுகாப்புக் கடமையைக் குழந்தைகளிடம் மாற்றாமல் வயதுக்கேற்ற பாதுகாப்பான முறையில் அவர்களின் கருத்தைக் கேட்க வேண்டும்.,,,,
+ve-ch11-xi-1,C,Child participation,குழந்தைப் பங்கேற்பு,The revised design shows how children’s views influenced the decision. Adults remain responsible for safety.,வடிவமைப்பில் செய்த மாற்றம் குழந்தைகளின் கருத்து முடிவில் ஏற்படுத்திய தாக்கத்தைக் காட்டுகிறது. பாதுகாப்புக்கான பொறுப்பு பெரியவர்களிடமே உள்ளது.,,,,
+ve-ch11-xi-2,B,Safeguarding,பாதுகாப்பு உறுதிப்படுத்தல்,"Safeguarding — Measures to prevent harm and respond appropriately to risks or abuse.
+
+Autonomy — Capacity and freedom to make one's own decisions.","பாதுகாப்பு உறுதிப்படுத்தல் — தீங்கைத் தடுத்து ஆபத்து அல்லது துன்புறுத்தலுக்கு உரிய நடவடிக்கை எடுக்கும் ஏற்பாடுகள்.
+
+தன்னாட்சி — தனக்கான முடிவுகளை எடுக்கும் திறனும் சுதந்திரமும்.",,,,
+ve-ch11-xi-3,C,Autonomy → Informed consent,தன்னாட்சி → தகவலறிந்த ஒப்புதல்,Autonomy Capacity and freedom to make one's own decisions. Informed consent Voluntary agreement after understanding relevant information.,தன்னாட்சி தனக்கான முடிவுகளை எடுக்கும் திறனும் சுதந்திரமும். தகவலறிந்த ஒப்புதல் தேவையான தகவலைப் புரிந்துகொண்ட பிறகு தன்னிச்சையாக வழங்கும் ஒப்புதல்.,,,,
+ve-ch11-xi-4,D,Adult responsibility for safety,பாதுகாப்பில் பெரியவர் பொறுப்பு,"Participation does not transfer adult responsibility to children.
+
+A better response — Invite age-appropriate suggestions, assess safety and explain the final plan. Children's views matter alongside adult safeguarding responsibilities.","பங்கேற்பு என்பது பெரியவர்களின் பொறுப்பைக் குழந்தைகளிடம் மாற்றுவதல்ல.
+
+சிறந்த அணுகுமுறை — வயதுக்கேற்ற முறையில் கருத்துகளைப் பெற்று பாதுகாப்பை மதிப்பிட்டு இறுதித் திட்டத்தை விளக்குதல். பெரியவர்களின் பாதுகாப்புப் பொறுப்புடன் குழந்தைகளின் கருத்துகளும் முக்கியம்.",,,,
+ve-ch12-q01,B,Any qualifying section of citizens,தகுந்த தனித்துவம் கொண்ட குடிமக்கள் பிரிவுக்கு,Its wording covers any section of citizens with the specified distinct characteristics.,குறிப்பிட்ட தனித்துவம் கொண்ட எந்தக் குடிமக்கள் பிரிவுக்கும் இவ்வுறுப்பு பொருந்தும்.,,,,
+ve-ch12-q02,B,"Distinct language, script or culture of a section of citizens","குடிமக்களின் ஒரு பிரிவினரின் தனித்த மொழி, எழுத்து அல்லது பண்பாடு",Its scope is not restricted to religious minorities.,இதன் வரம்பு மதச் சிறுபான்மையினருக்கு மட்டுமே கட்டுப்பட்டதல்ல.,,,,
+ve-ch12-q03,C,Include diverse members and accessible participation channels,பல்வேறு உறுப்பினர்களையும் அணுகத்தக்க பங்கேற்பு வழிகளையும் இணைத்தல்,"Within-group diversity matters, and consultation should include less-heard voices.",குழுவிற்குள்ளான வேறுபாடு முக்கியம்; அதிகம் கேட்கப்படாத குரல்களையும் கலந்தாலோசனை இணைக்க வேண்டும்.,,,,
+ve-ch12-q04,A,"It protects the right of any section of citizens with a distinct language, script or culture to conserve it.","தனித்த மொழி, எழுத்து அல்லது பண்பாடு கொண்ட குடிமக்களின் எந்தப் பிரிவுக்கும் அதைப் பேணும் உரிமையைப் பாதுகாக்கிறது.","Article 29(1) refers to any qualifying section of citizens, not only religious minorities.",29(1) தகுதியுடைய குடிமக்களின் எந்தப் பிரிவையும் குறிக்கிறது; மதச் சிறுபான்மையினரை மட்டும் அல்ல.,,,,
+ve-ch12-q-phase7-01,D,"29(1) protects qualifying sections of citizens' distinct language, script or culture; 30(1) concerns religious or linguistic minorities' educational institutions.","29(1) தனித்த மொழி, எழுத்து அல்லது பண்பாடுடைய குடிமக்கள் பிரிவுகளைப் பாதுகாக்கிறது; 30(1) மத அல்லது மொழிச் சிறுபான்மையினரின் கல்வி நிறுவனங்களைச் சார்ந்தது.",Article 29(1) is not confined to minorities; Article 30(1) gives specified establishment and administration rights to religious or linguistic minorities.,29(1) சிறுபான்மையினருக்கு மட்டும் உரியதல்ல; 30(1) மத அல்லது மொழிச் சிறுபான்மையினருக்குக் கல்வி நிறுவனங்களை நிறுவி நிர்வகிக்கும் குறிப்பிட்ட உரிமைகளை வழங்குகிறது.,,,,
+ve-ch12-xi-1,D,Linguistic inclusion,மொழிவழி உள்ளடக்கம்,An invitation gives permission to attend. Interpretation helps residents understand and respond.,அழைப்பு கூட்டத்தில் கலந்துகொள்ள வாய்ப்பளிக்கிறது. வாய்மொழிபெயர்ப்பு கருத்துகளைப் புரிந்துகொண்டு பதிலளிக்க உதவுகிறது.,,,,
+ve-ch12-xi-2,B,Marginalisation,விளிம்புநிலைக்குத் தள்ளப்படுதல்,"Marginalisation — Processes reducing access to power, resources and participation.
+
+Pluralism — Recognition and accommodation of diverse identities and convictions.","விளிம்புநிலைக்குத் தள்ளப்படுதல் — அதிகாரம், வளங்கள், பங்கேற்புக்கான அணுகலைக் குறைக்கும் செயல்முறைகள்.
+
+பன்மைத்துவம் — பல்வேறு அடையாளங்களையும் நம்பிக்கைகளையும் அங்கீகரித்து இடமளித்தல்.",,,,
+ve-ch12-xi-3,C,Pluralism → Social exclusion,பன்மைத்துவம் → சமூக விலக்கல்,Pluralism Recognition and accommodation of diverse identities and convictions. Social exclusion Processes preventing meaningful participation in society.,பன்மைத்துவம் பல்வேறு அடையாளங்களையும் நம்பிக்கைகளையும் அங்கீகரித்து இடமளித்தல். சமூக விலக்கல் சமூகத்தில் பொருளுள்ள பங்கேற்பைத் தடுக்கும் செயல்முறைகள்.,,,,
+ve-ch12-xi-4,D,Current language barriers,தற்போதைய மொழித் தடைகள்,"This overlooks actual communication barriers.
+
+A better response — Provide understandable translated instructions or trained assistance where feasible. Access improves without requiring people to abandon their linguistic identity.","நடைமுறைத் தகவல்தொடர்புத் தடைகளை இது புறக்கணிக்கிறது.
+
+சிறந்த அணுகுமுறை — சாத்தியமான இடங்களில் புரியக்கூடிய மொழிபெயர்ப்பு அறிவுறுத்தல்களை அல்லது பயிற்சி பெற்ற உதவியை வழங்குதல். மொழி அடையாளத்தைக் கைவிட வேண்டிய கட்டாயமின்றி அணுகல் மேம்படுகிறது.",,,,
+ve-ch13-q01,A,Accessible digital materials from the outset,தொடக்கத்திலேயே அணுகத்தக்க மின்னணுப் பாடப்பொருள்,Universal design anticipates diverse users rather than waiting for exclusion.,விலக்கல் ஏற்பட்ட பிறகு அல்லாமல் பல்வேறு பயனாளர்களை முன்கூட்டியே கருத்தில் கொள்கிறது.,,,,
+ve-ch13-q02,B,Universal design,அனைவருக்குமான வடிவமைப்பு,Captions improve access for many users without waiting for individual requests.,தனிப்பட்ட கோரிக்கைக்காகக் காத்திருக்காமல் பலரின் அணுகலை உரைவரிகள் மேம்படுத்துகின்றன.,,,,
+ve-ch13-q03,B,Universal design and accommodation can complement each other,அனைவருக்குமான வடிவமைப்பும் தனி ஏற்பாடும் ஒன்றை ஒன்று நிறைவு செய்யலாம்,General accessibility and specific adjustments address different barriers; essential outcomes can be retained.,பொது அணுகலும் தனிப்பட்ட மாற்றங்களும் வெவ்வேறு தடைகளைத் தீர்க்கின்றன; அடிப்படைக் கற்றல் விளைவுகளைப் பேணலாம்.,,,,
+ve-ch13-q04,A,Whether captions meet this learner’s needs,வசனங்கள் இம்மாணவரின் தேவையை நிறைவேற்றுகின்றனவா,General accessibility features can leave individual barriers. Ask what task remains difficult before choosing an adjustment.,பொதுவான வசதிகளுக்குப் பின்னும் தனிப்பட்ட தடைகள் இருக்கலாம். மாற்றத்தைத் தேர்வுசெய்யும் முன் எந்தப் பணி கடினமாக உள்ளது எனக் கேட்க வேண்டும்.,,,,
+ve-ch13-q-phase7-01,A,Universal design,அனைவருக்குமான வடிவமைப்பு,Universal design anticipates diverse users from the outset; additional accommodation may still be needed.,அனைவருக்குமான வடிவமைப்பு தொடக்கத்திலிருந்தே பல்வேறு பயனர்களைக் கருத்தில் கொள்கிறது; கூடுதல் தனிப்பட்ட ஏற்பாடுகள் இன்னும் தேவைப்படலாம்.,,,,
+ve-ch13-xi-1,B,Alternative text,மாற்று உரை,A useful description conveys the direction of change. A label saying only “chart” loses that information.,பயனுள்ள மாற்று உரை மாற்றத்தின் போக்கை விளக்கும். ‘வரைபடம்’ என்ற பெயர் மட்டும் அந்தத் தகவலை அளிக்காது.,,,,
+ve-ch13-xi-2,A,Universal design,அனைவருக்குமான வடிவமைப்பு,"Universal design — Design usable by the widest possible range of people.
+
+Reasonable accommodation — Necessary individual adjustment within the applicable legal standard.","அனைவருக்குமான வடிவமைப்பு — இயன்ற அளவு பலரும் பயன்படுத்தக்கூடிய வடிவமைப்பு.
+
+தேவைக்கேற்ற நியாயமான ஏற்பாடு — பொருந்தும் சட்டத் தரநிலைக்கு உட்பட்ட தேவையான தனிநபர் ஏற்பாடு.",,,,
+ve-ch13-xi-3,A,Reasonable accommodation → Accessibility,தேவைக்கேற்ற நியாயமான ஏற்பாடு → அணுகத்தக்க தன்மை,"Reasonable accommodation Necessary individual adjustment within the applicable legal standard. Accessibility Usability of environments, services and information by diverse people.","தேவைக்கேற்ற நியாயமான ஏற்பாடு பொருந்தும் சட்டத் தரநிலைக்கு உட்பட்ட தேவையான தனிநபர் ஏற்பாடு. அணுகத்தக்க தன்மை பல்வேறு மக்கள் சூழல், சேவை, தகவலைப் பயன்படுத்தக்கூடிய தன்மை.",,,,
+ve-ch13-xi-4,C,Comparable learning outcomes,ஒப்பிடத்தக்க கற்றல் விளைவுகள்,"It may change the intended learning outcomes.
+
+A better response — Supply properly structured selectable text and test accessibility with the learner. It provides access to the same learning content.","மதிப்பிட வேண்டிய கற்றல் விளைவுகளை மாற்றிவிடலாம்.
+
+சிறந்த அணுகுமுறை — சரியான கட்டமைப்புடன் தேர்ந்தெடுக்கக்கூடிய உரையை வழங்கி மாணவருடன் அணுகல் வசதியைச் சோதித்தல். அதே கற்றல் உள்ளடக்கத்தைப் பயன்படுத்த வாய்ப்பளிக்கிறது.",,,,
+ve-ch13-xi-5,C,85%,85%,The 18 fixed files join the original 50. The denominator stays at 80 documents. 68 ÷ 80 × 100 = 85%.,முதலில் இருந்த 50 உடன் திருத்தப்பட்ட 18 சேர்கின்றன. மொத்தம் 80 ஆவணங்கள் மாறவில்லை. 68 ÷ 80 × 100 = 85%.,,,,
+ve-u2-q01,B,"Article 30 protects minority educational institutions, and its scope and lawful regulation must be examined","30ஆம் உறுப்பு சிறுபான்மை கல்வி நிறுவனங்களைப் பாதுகாக்கிறது, அதன் பரப்பையும் சட்டப்பூர்வ ஒழுங்குமுறையையும் ஆராய வேண்டும்",The right has a specific constitutional subject and is not a blanket immunity.,இவ்வுரிமைக்கு குறிப்பிட்ட அரசமைப்புப் பரப்பு உண்டு; முழுமையான சட்ட விலக்கு அல்ல.,,,,
+ve-u2-q02,B,Assess the individual need and provide appropriate accommodation without changing essential learning outcomes,தனிப்பட்ட தேவையை மதிப்பிட்டு அடிப்படைக் கற்றல் விளைவுகளை மாற்றாமல் உரிய ஏற்பாடு செய்தல்,Accommodation enables fair assessment while protecting standards and privacy.,நியாயமான ஏற்பாடு தரத்தையும் தனியுரிமையையும் பேணி நியாய மதிப்பீட்டுக்கு வழி செய்கிறது.,,,,
+ve-u2-q03,C,"Request reasons, an accessible review and the applicable eligibility criteria","காரணம், அணுகத்தக்க மறுஆய்வு, பொருந்தும் தகுதி விதிகளைக் கோருதல்",Reviewable reasons and transparent criteria enable scrutiny and correction.,"மறுஆய்வு செய்யக்கூடிய காரணங்களும் வெளிப்படையான விதிகளும் ஆய்வு, திருத்தத்துக்கு உதவுகின்றன.",,,,
+ve-ch14-q01,B,Incidence,புதிய பாதிப்புகளின் நிகழ்வு அளவு,Incidence measures new occurrences in a defined period.,நிகழ்வு அளவு குறிப்பிட்ட காலத்தில் புதிதாக ஏற்படும் பாதிப்புகளைக் கணக்கிடுகிறது.,,,,
+ve-ch14-q02,D,The association merits investigation of causal alternatives,தொடர்பின் மாற்றுக் காரணங்களை ஆராய வேண்டும்,Either factor could precede the other. A third factor such as loss of income could also affect both debt and attendance.,இரண்டில் எதுவும் முதலில் நிகழலாம். வருமான இழப்பு போன்ற மூன்றாவது காரணியும் கடனையும் வருகையையும் பாதிக்கலாம்.,,,,
+ve-ch14-q03,D,It overlooks institutional and structural explanations,நிறுவன மற்றும் கட்டமைப்புக் காரணங்களைப் புறக்கணிக்கிறது,A micro-level explanation may be incomplete without meso- and macro-level evidence.,"இடைநிலை, பெருநிலைச் சான்றுகளின்றி நுண்நிலை விளக்கம் முழுமையற்றதாக இருக்கலாம்.",,,,
+ve-ch14-q04,B,Macro-level analysis.,பெருநிலை ஆய்வு.,Regional markets and economic structures belong to wider structural analysis.,வட்டாரச் சந்தையும் பொருளாதார அமைப்பும் பரந்த கட்டமைப்பு ஆய்வில் அடங்கும்.,,,,
+ve-ch14-q-phase7-01,B,Population-based rates with comparable definitions and periods,ஒத்த வரையறைகள் மற்றும் காலங்களுடன் மக்கள்தொகை அடிப்படையிலான விகிதங்கள்,Rates account for denominators; consistent definitions and periods support comparison.,விகிதங்கள் வகுத்தலின் கீழெண்ணைக் கருத்தில் கொள்கின்றன; ஒத்த வரையறைகளும் காலங்களும் ஒப்பீட்டுக்கு உதவும்.,,,,
+ve-ch14-xi-1,D,Reporting rate,பதிவாகும் விகிதம்,The reporting rate is 30%. The other 70 incidents are absent from office records.,பதிவான விகிதம் 30%. மீதமுள்ள 70 நிகழ்வுகள் அலுவலகப் பதிவில் இடம்பெறவில்லை.,,,,
+ve-ch14-xi-2,B,Incidence,புதிதாக ஏற்படும் நிகழ்வுகள்,"Incidence — New cases occurring within a defined population and period.
+
+Prevalence — Proportion of a population with a condition at a defined time or period.","புதிதாக ஏற்படும் நிகழ்வுகள் — வரையறுக்கப்பட்ட மக்கள்தொகையிலும் காலத்திலும் புதிதாக நிகழும் பாதிப்புகள்.
+
+குறிப்பிட்ட காலத்தில் நிலவும் பாதிப்பின் விகிதம் — குறிப்பிட்ட நேரத்தில் அல்லது காலத்தில் ஒரு நிலை கொண்ட மக்கள்தொகையின் விகிதம்.",,,,
+ve-ch14-xi-3,A,Prevalence → Micro-level analysis,குறிப்பிட்ட காலத்தில் நிலவும் பாதிப்பின் விகிதம் → நுண்நிலை ஆய்வு,Prevalence Proportion of a population with a condition at a defined time or period. Micro-level analysis Study of individual experiences and interpersonal interactions.,குறிப்பிட்ட காலத்தில் நிலவும் பாதிப்பின் விகிதம் குறிப்பிட்ட நேரத்தில் அல்லது காலத்தில் ஒரு நிலை கொண்ட மக்கள்தொகையின் விகிதம். நுண்நிலை ஆய்வு தனிநபர் அனுபவங்களையும் மனிதர்களுக்கிடையிலான தொடர்புகளையும் ஆராய்தல்.,,,,
+ve-ch14-xi-4,C,Reporting versus occurrence,பதிவுக்கும் நிகழ்வுக்கும் வேறுபாடு,"Reports and actual incidence are not identical.
+
+A better response — Investigate reporting access, anonymous surveys and incident severity before inferring a trend. More reports may reflect better detection rather than more incidents.","புகார்களும் உண்மையான நிகழ்வுகளும் ஒன்றல்ல.
+
+சிறந்த அணுகுமுறை — போக்கைத் தீர்மானிக்கும் முன் புகார் அளிக்கும் வசதி, அடையாளமற்ற ஆய்வு, நிகழ்வுகளின் தீவிரம் ஆகியவற்றை ஆராய்தல். அதிகப் புகார்கள் நிகழ்வுகள் அதிகரித்ததைவிட சிறப்பாகக் கண்டறியப்படுவதைக் குறிக்கலாம்.",,,,
+ve-ch15-q01,A,Professional assessment and supportive care,தகுதியான மதிப்பீடும் ஆதரவான சிகிச்சையும்,Dependence requires evidence-based care and dignity.,சார்புநிலைக்கு ஆதாரபூர்வ சிகிச்சையும் கண்ணியமான அணுகுமுறையும் தேவை.,,,,
+ve-ch15-q02,A,Encourage qualified medical assessment and supportive care,தகுதியான மருத்துவ மதிப்பீட்டையும் ஆதரவான சிகிச்சையையும் ஊக்குவித்தல்,Withdrawal may be medically dangerous and professional assessment is important.,நிறுத்தும்போது மருத்துவ ஆபத்து இருக்கலாம்; தொழில்முறை மதிப்பீடு முக்கியம்.,,,,
+ve-ch15-q03,A,Encourage confidential qualified medical support without humiliation,அவமானப்படுத்தாமல் ரகசியமான தகுதியுள்ள மருத்துவ உதவியை ஊக்குவித்தல்,Dependence may require clinical assessment; withdrawal can be medically risky.,சார்புநிலைக்கு மருத்துவ மதிப்பீடு தேவைப்படலாம்; விலகல் மருத்துவ ஆபத்தை ஏற்படுத்தலாம்.,,,,
+ve-ch15-q04,B,"Trends in help-seeking, safety incidents and relevant wellbeing indicators.","உதவி நாடுதல், பாதுகாப்பு நிகழ்வுகள், பொருத்தமான நலக் குறிகாட்டிகளின் போக்குகள்.","Programme evaluation needs meaningful outcomes, not publicity or unsupported labels.",திட்ட மதிப்பீட்டிற்கு பொருளுள்ள விளைவுகள் தேவை; விளம்பரமோ ஆதாரமற்ற அடையாளப்படுத்தலோ அல்ல.,,,,
+ve-ch15-q-phase7-01,C,"Prevention, accessible treatment and stigma reduction","தடுப்பு, அணுகத்தக்க சிகிச்சை, இழிவுமுத்திரையைக் குறைத்தல்","A public-health approach addresses risk, treatment access and social consequences; outcomes must be monitored.","பொதுச் சுகாதார அணுகுமுறை அபாயம், சிகிச்சை அணுகல், சமூக விளைவுகளைக் கையாள்கிறது; விளைவுகளை கண்காணிக்க வேண்டும்.",,,,
+ve-ch15-xi-1,C,Help-seeking,உதவி நாடுதல்,Requesting an appointment is a step towards support. It gives no basis for a diagnosis.,ஆலோசனைக்கு நேரம் கேட்பது உதவி பெறுவதற்கான ஒரு படி. இதை மட்டும் கொண்டு நோயைத் தீர்மானிக்க முடியாது.,,,,
+ve-ch15-xi-2,A,Stigma,சமூக இழிவுமுத்திரை,"Stigma — Social devaluation associated with a characteristic or condition.
+
+Substance dependence — A condition involving impaired control over substance use and associated features.","சமூக இழிவுமுத்திரை — ஒரு பண்பு அல்லது நிலையின் காரணமாகச் சமூகத்தில் மதிப்பிழக்கச் செய்தல்.
+
+போதைப்பொருள் சார்புநிலை — பொருள் பயன்பாட்டைக் கட்டுப்படுத்துவதில் குறைபாடு உள்ளிட்ட பண்புகள் கொண்ட நிலை.",,,,
+ve-ch15-xi-3,A,Substance dependence → Risk communication,போதைப்பொருள் சார்புநிலை → ஆபத்து பற்றிய தகவல்தொடர்பு,"Substance dependence A condition involving impaired control over substance use and associated features. Risk communication Communication of risks, uncertainty and protective actions in usable form.","போதைப்பொருள் சார்புநிலை பொருள் பயன்பாட்டைக் கட்டுப்படுத்துவதில் குறைபாடு உள்ளிட்ட பண்புகள் கொண்ட நிலை. ஆபத்து பற்றிய தகவல்தொடர்பு ஆபத்துகள், நிச்சயமின்மை, பாதுகாப்பு நடவடிக்கைகளைப் பயன்படுத்தத்தக்க முறையில் தெரிவிப்பது.",,,,
+ve-ch15-xi-4,C,Need for qualified assessment,தகுதியானவரின் மதிப்பீட்டுத் தேவை,"A promise is not treatment; abrupt cessation can be dangerous in some cases of dependence.
+
+A better response — Listen respectfully and encourage assessment by qualified health professionals; respond urgently to immediate danger. Support and professional care address harm without treating dependence as a moral failure.","உறுதிமொழி சிகிச்சையல்ல; சில சார்புநிலைகளில் திடீரென நிறுத்துவது ஆபத்தாகலாம்.
+
+சிறந்த அணுகுமுறை — மதிப்புடன் கேட்டறிந்து தகுதியான மருத்துவ நிபுணரின் மதிப்பீட்டைப் பெற ஊக்குவிக்கவும்; உடனடி ஆபத்து இருந்தால் அவசர உதவி பெறவும். சார்புநிலையை அறநெறித் தோல்வியாகக் கருதாமல் ஆதரவும் மருத்துவ உதவியும் தீங்கைக் கையாள்கின்றன.",,,,
+ve-ch16-q01,B,"Health, education and living conditions","உடல்நலம், கல்வி, வாழ்நிலை","Income alone can conceal deprivation. Two households with the same income may have different access to schooling, health services and housing.","வருமானம் மட்டுமே வாய்ப்பின்மையை வெளிப்படுத்தாது. ஒரே வருமானமுள்ள குடும்பங்களுக்கும் கல்வி, சுகாதாரம், வீட்டு வசதி ஆகியவை வேறுபடலாம்.",,,,
+ve-ch16-q02,A,Capability approach,திறன்வாய்ப்பு அணுகுமுறை,Capability concerns real opportunities rather than income alone.,திறன்வாய்ப்பு என்பது வருமானம் மட்டுமல்ல; உண்மையான வாய்ப்புகளைக் குறிக்கிறது.,,,,
+ve-ch16-q03,C,Income alone may miss important deprivations,வருமானம் மட்டும் முக்கியப் பற்றாக்குறைகளை வெளிப்படுத்தாமல் போகலாம்,Multidimensional analysis adds information on actual living conditions and opportunities.,பலபரிமாண ஆய்வு வாழ்வுச் சூழலையும் வாய்ப்புகளையும் பற்றிய கூடுதல் தகவலை அளிக்கிறது.,,,,
+ve-ch16-q04,D,Lack of safe drinking water despite adequate income.,போதிய வருமானம் இருந்தும் பாதுகாப்பான குடிநீர் இல்லாமை.,Multidimensional analysis includes actual living conditions and service access.,பலபரிமாண ஆய்வு உண்மையான வாழ்நிலையையும் சேவை அணுகலையும் உள்ளடக்குகிறது.,,,,
+ve-ch16-q-phase7-01,D,Multidimensional poverty analysis,பலபரிமாண வறுமைப் பகுப்பாய்வு,Multidimensional analysis evaluates multiple deprivations; classification depends on the specified index and thresholds.,பலபரிமாணப் பகுப்பாய்வு பல பற்றாக்குறைகளை மதிப்பிடுகிறது; வகைப்பாடு குறிப்பிட்ட குறியீட்டையும் வரம்புகளையும் சார்ந்தது.,,,,
+ve-ch16-xi-1,A,Benefit exclusion,நலத்திட்ட விடுபாடு,"The family qualifies. A recording error prevents delivery, so check the record and the correction process.",குடும்பத்திற்குத் தகுதி இருந்தும் பதிவுப் பிழையால் உதவி கிடைக்கவில்லை. பதிவையும் பிழை திருத்தும் முறையையும் ஆராய வேண்டும்.,,,,
+ve-ch16-xi-2,B,Multidimensional poverty,பலபரிமாண வறுமை,"Multidimensional poverty — Poverty assessed through multiple specified deprivations rather than income alone.
+
+Capability — A person's real opportunity to do or be something valued.","பலபரிமாண வறுமை — வருமானத்துடன் நின்றுவிடாமல் பல குறிப்பிட்ட பற்றாக்குறைகளின் வழியாக மதிப்பிடப்படும் வறுமை.
+
+திறன்வாய்ப்பு — மதிப்புடைய ஒரு செயலைச் செய்யவோ நிலையை அடையவோ ஒருவருக்குள்ள உண்மையான வாய்ப்பு.",,,,
+ve-ch16-xi-3,B,Capability → Poverty trap,திறன்வாய்ப்பு → வறுமைச் சுழல்,Capability A person's real opportunity to do or be something valued. Poverty trap A process in which deprivation reinforces future deprivation.,திறன்வாய்ப்பு மதிப்புடைய ஒரு செயலைச் செய்யவோ நிலையை அடையவோ ஒருவருக்குள்ள உண்மையான வாய்ப்பு. வறுமைச் சுழல் பற்றாக்குறை எதிர்காலப் பற்றாக்குறையை வலுப்படுத்தும் செயல்முறை.,,,,
+ve-ch16-xi-4,C,Barriers to applying,விண்ணப்பிப்பதில் தடைகள்,"Non-participation may reflect barriers rather than ineligibility.
+
+A better response — Simplify necessary steps, offer local assistance and monitor successful completion. It addresses transaction costs that block effective access.","பங்கேற்காமை தகுதியின்மையைவிட தடைகளைக் குறிக்கலாம்.
+
+சிறந்த அணுகுமுறை — அவசியமான படிநிலைகளை எளிமைப்படுத்தி உள்ளூரில் உதவி வழங்கி விண்ணப்ப நிறைவை கண்காணித்தல். உரிய பயனைப் பெறத் தடையாகும் நடைமுறைச் செலவுகளைக் குறைக்கிறது.",,,,
+ve-ch16-xi-5,A,60%,60%,144 ÷ 240 = 60%. Using 180 instead measures success among applicants.,144 ÷ 240 = 60%. 180 ஆல் வகுத்தால் விண்ணப்பித்தோரின் வெற்றி விகிதம் கிடைக்கும்.,,,,
+ve-ch17-q01,A,Structural unemployment,கட்டமைப்புசார் வேலைவாய்ப்பின்மை,Structural unemployment reflects persistent mismatches.,கட்டமைப்புசார் வேலைவாய்ப்பின்மை நீடிக்கும் பொருத்தமின்மையைக் குறிக்கிறது.,,,,
+ve-ch17-q02,C,10%,10%,"600 − 540 = 60 unemployed. Divide by the labour force, not all 1,000 working-age people. 60 ÷ 600 × 100 = 10%.","600 − 540 = 60 பேர் வேலையற்றவர்கள். வேலைவயதினர் 1,000 பேருக்குப் பதிலாகத் தொழிலாளர் படையான 600 பேரால் வகுக்க வேண்டும். 60 ÷ 600 × 100 = 10%.",,,,
+ve-ch17-q03,B,It falls from about 9.1% to 3.8% without job growth,வேலை அதிகரிக்காமலேயே சுமார் 9.1% இலிருந்து 3.8% ஆகக் குறையும்,The unemployed count falls from 50 to 20; the denominators also change. This is why participation and employment must be examined together.,வேலையற்றோர் 50 இலிருந்து 20 ஆகக் குறைகின்றனர்; வகுத்தெண்ணும் மாறுகிறது. எனவே பங்கேற்பையும் வேலைவாய்ப்பையும் இணைத்து ஆராய வேண்டும்.,,,,
+ve-ch17-q04,D,11.1%,11.1%,The labour force is 450; 50 divided by 450 multiplied by 100 is approximately 11.1%.,தொழிலாளர் தொகுப்பு 450; 50ஐ 450ஆல் வகுத்து 100ஆல் பெருக்கினால் சுமார் 11.1%.,,,,
+ve-ch17-q05,A,It rises from 10% to about 18.2%.,10% இலிருந்து சுமார் 18.2% ஆக உயர்கிறது.,"Unemployed persons increase from 100 to 200; 200/1,100 × 100 is about 18.2%.","வேலையற்றோர் 100 இலிருந்து 200 ஆகின்றனர்; 200/1,100 × 100 என்பது சுமார் 18.2%.",,,,
+ve-ch17-q-phase7-01,A,50%,50%,400/800×100=50%; the other values use different numerators or denominators.,400/800×100=50%; மற்ற மதிப்புகள் வேறுபட்ட மேலெண் அல்லது கீழெண்ணைப் பயன்படுத்துகின்றன.,,,,
+ve-ch17-xi-1,B,Job quality,வேலையின் தரம்,A headcount treats both workers as employed. Hours and safety reveal differences in their working conditions.,இருவரும் வேலை செய்பவர்களாகக் கணக்கிடப்படுகின்றனர். வேலை நேரமும் பாதுகாப்பும் அவர்களின் பணிச்சூழலில் உள்ள வேறுபாட்டைக் காட்டுகின்றன.,,,,
+ve-ch17-xi-2,C,Unemployment rate,வேலையின்மை விகிதம்,"Unemployment rate — Unemployed persons as a percentage of the labour force.
+
+Labour force — Employed and unemployed persons meeting the survey definition.","வேலையின்மை விகிதம் — தொழிலாளர் தொகுப்பில் வேலையற்றோரின் சதவீதம்.
+
+தொழிலாளர் தொகுப்பு — ஆய்வு வரையறையின்படி வேலை செய்வோர் மற்றும் வேலையற்றோர் சேர்ந்த தொகுப்பு.",,,,
+ve-ch17-xi-3,D,Labour force → Labour force participation rate,தொழிலாளர் தொகுப்பு → தொழிலாளர் பங்கேற்பு விகிதம்,Labour force Employed and unemployed persons meeting the survey definition. Labour force participation rate Percentage of the relevant population in the labour force.,தொழிலாளர் தொகுப்பு ஆய்வு வரையறையின்படி வேலை செய்வோர் மற்றும் வேலையற்றோர் சேர்ந்த தொகுப்பு. தொழிலாளர் பங்கேற்பு விகிதம் குறிப்பிட்ட மக்கள் தொகையில் தொழிலாளர் தொகுப்பில் உள்ளோரின் சதவீதம்.,,,,
+ve-ch17-xi-4,A,Hours versus employment status,வேலை நேரமும் வேலை நிலையும்,"Part-time work is not identical to unemployment.
+
+A better response — Examine hours, desire and availability for extra work alongside employment status. Employment status alone may conceal time-related underemployment.","பகுதிநேர வேலை வேலையின்மைக்குச் சமமல்ல.
+
+சிறந்த அணுகுமுறை — வேலை நிலைக்கு இணையாக வேலை நேரம், கூடுதல் வேலை விருப்பம், அதற்கான நேரவசதி ஆகியவற்றை ஆராய்தல். வேலை நிலை மட்டும் நேரம் சார்ந்த போதாமையான வேலைவாய்ப்பை மறைக்கலாம்.",,,,
+ve-ch18-q01,C,Communalism mobilises group identity as opposing interests,மதவாதம் குழு அடையாளங்களை எதிர்நலன்களாக அணிதிரட்டுகிறது,Religious belief does not itself imply communal hostility.,மத நம்பிக்கையே மதக் குழுக்களிடையேயான பகைமையைக் குறிக்காது.,,,,
+ve-ch18-q02,A,Verify the claim and avoid collective blame or inflammatory sharing,கூற்றைச் சரிபார்த்துக் கூட்டுப் பழிசுமத்தலையும் தூண்டுதலான பகிர்வையும் தவிர்த்தல்,Individual accountability and evidence must not be replaced by group stereotyping.,தனிநபர் பொறுப்பையும் ஆதாரத்தையும் குழுப் பொதுமைப்படுத்தல் மாற்றக்கூடாது.,,,,
+ve-ch18-q03,D,Survey a sample of original readers,முதல் பதிவின் வாசகர் மாதிரியிடம் கேட்பது,The target population is people exposed to the rumour. Overall reach may include different people.,வதந்தியைப் பார்த்தவர்களே இலக்குக் குழு. மொத்தப் பார்வையாளர்களில் வேறு நபர்களும் இருக்கலாம்.,,,,
+ve-ch18-q04,C,Unaddressed injustice can undermine durable harmony.,தீர்க்கப்படாத அநீதி நீடித்த நல்லிணக்கத்தைப் பாதிக்கலாம்.,Lasting peace requires fair treatment and safe ways to address legitimate grievances.,நீடித்த அமைதிக்கு நியாயமான நடத்தையும் உண்மையான குறைகளைத் தீர்க்கும் பாதுகாப்பான வழிகளும் தேவை.,,,,
+ve-ch18-q-phase7-01,B,Exclusion from meaningful participation,பொருளுள்ள பங்கேற்பிலிருந்து விலக்கல்,Equal speaking time among attendees does not remedy exclusion of affected parties.,கலந்துகொள்வோருக்கான சமப் பேச்சுநேரம் பாதிக்கப்பட்ட தரப்பினரின் விலக்கலைச் சரிசெய்யாது.,,,,
+ve-ch18-xi-1,D,Interfaith dialogue,சமயங்களிடையேயான உரையாடல்,Listening across faiths builds understanding even when participants retain different beliefs.,நம்பிக்கைகள் மாறுபட்டாலும் வெவ்வேறு சமயத்தினர் ஒருவரையொருவர் செவிமடுத்தால் புரிதல் வளர்கிறது.,,,,
+ve-ch18-xi-2,D,Collective blame,கூட்டாகக் குற்றம் சாட்டுதல்,"Collective blame — Assigning responsibility to an entire group without individual evidence.
+
+Communal harmony — Peaceful, equitable coexistence across religious communities.","கூட்டாகக் குற்றம் சாட்டுதல் — தனிநபர் சார்ந்த ஆதாரமின்றி ஒரு குழு முழுவதையும் பொறுப்புடையதாகக் கருதுதல்.
+
+மத நல்லிணக்கம் — மதச் சமூகங்களிடையே அமைதியான, நியாயமான இணைவாழ்வு.",,,,
+ve-ch18-xi-3,D,Communal harmony → Pluralism,மத நல்லிணக்கம் → பன்மைத்துவம்,"Communal harmony Peaceful, equitable coexistence across religious communities. Pluralism Recognition and accommodation of diverse identities and convictions.","மத நல்லிணக்கம் மதச் சமூகங்களிடையே அமைதியான, நியாயமான இணைவாழ்வு. பன்மைத்துவம் பல்வேறு அடையாளங்களையும் நம்பிக்கைகளையும் அங்கீகரித்து இடமளித்தல்.",,,,
+ve-ch18-xi-4,A,Further spread of the rumour,வதந்தி மேலும் பரவுதல்,"Even a warning can amplify an unverified allegation.
+
+A better response — Do not forward; seek verified information and report credible immediate safety threats to responsible authorities. This reduces amplification and prioritises lawful safety measures.","எச்சரிக்கைகூட உறுதிப்படுத்தப்படாத குற்றச்சாட்டைப் பரப்பலாம்.
+
+சிறந்த அணுகுமுறை — மீளப் பகிராமல் உறுதிப்படுத்தப்பட்ட தகவலைத் தேடி, நம்பத்தக்க உடனடி அச்சுறுத்தலை உரிய அதிகாரிகளிடம் தெரிவிப்பது. இது வதந்திப் பரவலைக் குறைத்து சட்டப்படியான பாதுகாப்புக்கு முன்னுரிமை அளிக்கிறது.",,,,
+ve-ch19-q01,C,Equal citizenship and freedom of conscience within constitutional limits,அரசமைப்பு வரம்புகளுடன் சமக் குடியுரிமையும் மனச்சாட்சிச் சுதந்திரமும்,Constitutional secularism protects freedom while enabling lawful equality and reform measures.,"அரசமைப்பு மதச்சார்பின்மை சுதந்திரத்தையும் சட்டப்பூர்வ சமத்துவம், சீர்திருத்த நடவடிக்கைகளையும் பாதுகாக்கிறது.",,,,
+ve-ch19-q02,D,Give equal legal protection subject to constitutional provisions,அரசமைப்பு விதிகளுக்கு உட்பட்ட சம சட்டப் பாதுகாப்பு,Secularism protects freedom of conscience while public authority remains subject to constitutional norms.,மதச்சார்பின்மை மனச்சான்றுச் சுதந்திரத்தைப் பாதுகாக்கிறது; பொது அதிகாரம் அரசமைப்பு நெறிகளுக்கு உட்படுகிறது.,,,,
+ve-ch19-q03,A,Reasons based on equal rights and demonstrable public needs,சம உரிமைகளையும் சான்றுள்ள பொதுத் தேவைகளையும் சார்ந்த காரணங்கள்,Public justification should respect diverse convictions and constitutional protections.,பொது நியாயப்படுத்தல் பல்வேறு நம்பிக்கைகளையும் அரசமைப்புப் பாதுகாப்புகளையும் மதிக்க வேண்டும்.,,,,
+ve-ch19-q04,B,Article 28(3).,28(3)ஆம் உறுப்பு.,Article 28(3) addresses compulsory religious instruction or worship in recognised or state-aided educational institutions subject to the specified consent rule.,அங்கீகரிக்கப்பட்ட அல்லது அரசு உதவி பெறும் கல்வி நிறுவனங்களில் குறிப்பிடப்பட்ட ஒப்புதல் விதிக்கு உட்பட்ட மதப் போதனை அல்லது வழிபாட்டுக் கட்டாயத்தை 28(3) கையாள்கிறது.,,,,
+ve-ch19-q05,B,The institution’s funding and recognition status and the nature of participation.,"நிறுவனத்தின் நிதி, அங்கீகார நிலை மற்றும் பங்கேற்பின் தன்மை.",Article 28 distinguishes institutional categories and protects against specified compulsory participation.,28ஆம் உறுப்பு நிறுவன வகைகளை வேறுபடுத்திக் குறிப்பிட்ட கட்டாயப் பங்கேற்பிலிருந்து பாதுகாக்கிறது.,,,,
+ve-ch19-q-phase7-01,C,"Apply lawful, publicly justified criteria regardless of religious identity.",மத அடையாளத்தைப் பொருட்படுத்தாமல் சட்டப்படியான பொதுவில் நியாயப்படுத்தக்கூடிய அளவுகோல்களைப் பயன்படுத்துதல்.,Secular administration protects equal civic standing and operates within constitutional limits; it need not deny personal belief.,மதச்சார்பற்ற நிர்வாகம் சம குடிமை நிலையைக் காத்து அரசமைப்பு வரம்புகளுக்குள் செயல்படுகிறது; தனிப்பட்ட நம்பிக்கையை மறுக்க வேண்டியதில்லை.,,,,
+ve-ch19-xi-1,C,Impartiality,பாரபட்சமின்மை,Removing names limits one source of bias. Check whether reviewers also apply the same criteria.,பெயர்களை மறைப்பது சார்புக்கான ஒரு காரணத்தைக் குறைக்கிறது. ஒரே அளவுகோல்களைப் பயன்படுத்துகிறார்களா என்பதையும் சரிபார்க்க வேண்டும்.,,,,
+ve-ch19-xi-2,B,Public reason,பொதுவில் நியாயப்படுத்தக்கூடிய காரணவிளக்கம்,"Public reason — Justifying public decisions with reasons accessible to citizens of different convictions.
+
+Civil society — Voluntary collective activity outside direct state administration.","பொதுவில் நியாயப்படுத்தக்கூடிய காரணவிளக்கம் — வேறுபட்ட நம்பிக்கையுடைய குடிமக்களும் புரிந்துகொள்ளும் காரணங்களால் பொதுமுடிவுகளை நியாயப்படுத்துதல்.
+
+குடிமைச் சமூகம் — நேரடி அரசு நிர்வாகத்துக்கு வெளியே நிகழும் தன்னார்வக் கூட்டுச் செயல்பாடு.",,,,
+ve-ch19-xi-3,B,Civil society → Secularism,குடிமைச் சமூகம் → மதச்சார்பின்மை,Civil society Voluntary collective activity outside direct state administration. Secularism Constitutional or political principles governing relations between religion and public authority.,குடிமைச் சமூகம் நேரடி அரசு நிர்வாகத்துக்கு வெளியே நிகழும் தன்னார்வக் கூட்டுச் செயல்பாடு. மதச்சார்பின்மை மதத்துக்கும் பொது அதிகாரத்துக்கும் இடையிலான உறவை வழிநடத்தும் அரசமைப்பு அல்லது அரசியல் கொள்கைகள்.,,,,
+ve-ch19-xi-4,D,Belief versus fair civic conduct,நம்பிக்கையும் நியாயமான பொதுச் செயல்பாடும்,"Personal belief is not by itself a reason to exclude civic participation.
+
+A better response — Evaluate the plan using shared public criteria of need, safety and fair distribution. Different personal motivations can coexist with equal civic treatment.","தனிப்பட்ட நம்பிக்கை மட்டும் குடிமைப் பங்கேற்பிலிருந்து விலக்கக் காரணமல்ல.
+
+சிறந்த அணுகுமுறை — தேவை, பாதுகாப்பு, நியாயமான பகிர்வு ஆகிய பொதுவான அளவுகோல்களால் திட்டத்தை மதிப்பிடுதல். வெவ்வேறு தனிப்பட்ட உந்துதல்கள் சமமான குடிமை அணுகுமுறையுடன் இணைந்து நிலவலாம்.",,,,
+ve-u3-q01,D,"10%, 62.5%","10%, 62.5%","50 ÷ 500 gives 10% unemployment among labour force participants. For participation, use all 800 working-age people, so 500 ÷ 800 = 62.5%.",தொழிலாளர் படையில் வேலையற்றோர் விகிதம் 50 ÷ 500 = 10%. பங்கேற்பு விகிதத்துக்கு வேலைவயதினர் அனைவரையும் கொண்டு 500 ÷ 800 = 62.5% எனக் கணக்கிடுகிறோம்.,,,,
+ve-u3-q02,A,"Income averages alone are insufficient, so examine distribution and educational deprivation","வருமானச் சராசரி மட்டும் போதாது, பகிர்வையும் கல்வி வாய்ப்பின்மையையும் ஆராய வேண்டும்",Aggregate income growth can coexist with unequal distribution and deprivation.,மொத்த வருமான வளர்ச்சியுடன் சமமற்ற பகிர்வும் வாய்ப்பின்மையும் இருக்கலாம்.,,,,
+ve-u3-q03,D,"Verify facts, invite diverse representatives and organise joint civic action under equal rules",உண்மையைச் சரிபார்த்து பலதரப்புப் பிரதிநிதிகளுடன் சம விதியில் கூட்டுக் குடிமைச் செயல்,"Evidence, equal participation and shared activity reduce collective blame.","ஆதாரம், சமப் பங்கேற்பு, கூட்டுச் செயல் கூட்டுக் குற்றச்சாட்டைக் குறைக்கின்றன.",,,,
+ve-ch20-q01,B,Selecting which issues receive prominence,எந்தப் பிரச்சினைக்கு முக்கியத்துவம் அளிப்பது எனத் தேர்வு செய்தல்,"Prominence affects which issues audiences consider important, not necessarily what opinion they hold.",முக்கியத்துவம் வழங்கப்படுவது மக்கள் எதை முக்கியமாகக் கருதுகின்றனர் என்பதைப் பாதிக்கலாம்; அவர்களின் கருத்தை நேரடியாக நிர்ணயிப்பதில்லை.,,,,
+ve-ch20-q02,C,High visibility through distribution mechanisms,பரவல் வழிமுறைகளால் அதிகத் தெரிவுநிலை,"Visibility reflects selection and distribution, not necessarily truth.",தெரிவுநிலை தேர்வு மற்றும் பரவலைக் காட்டுகிறது; உண்மையை அவசியம் நிரூபிப்பதில்லை.,,,,
+ve-ch20-q03,C,"Commenters are a self-selected, potentially unrepresentative group","கருத்திடுவோர் தாமாகத் தேர்வான, பிரதிநிதித்துவமற்றிருக்கக்கூடிய குழு",Visible comments are feedback but do not constitute a representative sample.,தெரியும் கருத்துகள் பின்னூட்டமே; பிரதிநிதித்துவ மாதிரி அல்ல.,,,,
+ve-ch20-q04,C,Accountability to audiences.,மக்களிடம் பொறுப்பேற்பு.,A visible correction helps readers evaluate the reliability of information and the outlet's accountability.,தெளிவாகக் காட்டப்படும் திருத்தம் தகவலின் நம்பகத்தன்மையையும் ஊடகத்தின் பொறுப்பையும் மதிப்பிட உதவுகிறது.,,,,
+ve-ch20-q-phase7-01,D,Feedback,பின்னூட்டம்,Audience responses influencing subsequent communication constitute feedback.,அடுத்தடுத்த தகவல்தொடர்பை மாற்றும் நேயர் பதில்கள் பின்னூட்டமாகும்.,,,,
+ve-ch20-xi-1,A,Editorial judgement,ஆசிரியர் குழுத் தீர்மானம்,The editor considers both the public value of publication and the risk of sharing an uncertain claim.,வெளியீட்டால் மக்களுக்குக் கிடைக்கும் பயனையும் உறுதியற்ற தகவலைப் பகிர்வதால் ஏற்படும் ஆபத்தையும் ஆசிரியர் சீர்தூக்கிப் பார்க்கிறார்.,,,,
+ve-ch20-xi-2,A,Gatekeeping,செய்தித் தேர்வு,"Gatekeeping — Selection of information for publication or distribution.
+
+Mass media — Communication channels reaching large audiences.","செய்தித் தேர்வு — வெளியீடு அல்லது பரவலுக்கான தகவலைத் தேர்ந்தெடுத்தல்.
+
+வெகுமக்கள் ஊடகம் — பெருமளவு மக்களைச் சென்றடையும் தகவல்தொடர்பு வழிகள்.",,,,
+ve-ch20-xi-3,B,Mass media → Agenda-setting,வெகுமக்கள் ஊடகம் → கவனப் பொருள் தேர்வு,Mass media Communication channels reaching large audiences. Agenda-setting Influence on which issues receive public attention.,வெகுமக்கள் ஊடகம் பெருமளவு மக்களைச் சென்றடையும் தகவல்தொடர்பு வழிகள். கவனப் பொருள் தேர்வு எந்தப் பிரச்சினைகள் பொதுக் கவனம் பெறுகின்றன என்பதன் மீதான செல்வாக்கு.,,,,
+ve-ch20-xi-4,B,Reach among earlier readers,முந்தைய வாசகரைச் சென்றடைதல்,"Readers of the original may remain misinformed.
+
+A better response — Issue a visible correction through the same channels and update the original where possible. A correction must reach the audience exposed to the error.","மூலப் பதிவைப் படித்தவர்கள் தவறான தகவலுடன் இருக்கலாம்.
+
+சிறந்த அணுகுமுறை — அதே தகவல் வழிகளில் தெளிவான திருத்தத்தை வெளியிட்டு சாத்தியமுள்ள இடங்களில் மூலப் பதிவைப் புதுப்பித்தல். பிழையான தகவலைப் பெற்றவர்களிடம் திருத்தமும் சென்றடைய வேண்டும்.",,,,
+ve-ch21-q01,B,Checking independent credible sources outside the page,அந்தப் பக்கத்துக்கு வெளியே சுயாதீன நம்பத்தகுந்த ஆதாரங்களைச் சரிபார்த்தல்,Independent corroboration is stronger than relying on a source's self-description.,மூலத்தின் தன்னைப் பற்றிய கூற்றைவிட சுயாதீன உறுதிப்படுத்தல் வலுவானது.,,,,
+ve-ch21-q02,C,Find the notice on the institution's official channel,நிறுவனத்தின் அதிகாரப்பூர்வத் தளத்தில் அறிவிப்பைத் தேடுதல்,The original institutional notice is stronger evidence than popularity or visual appearance.,பிரபலத்தையோ தோற்றத்தையோ விட நிறுவனத்தின் மூல அறிவிப்பு வலுவான ஆதாரம்.,,,,
+ve-ch21-q03,B,Independent original evidence with verifiable provenance,மூலத்தைச் சரிபார்க்கக்கூடிய சுயாதீன அசல் சான்று,Copies share a source and are not independent; detectors alone cannot establish truth.,நகல்கள் ஒரே மூலத்தைச் சார்ந்தவை; தனித்த சான்றுகள் அல்ல. கண்டறியும் கருவி மட்டும் உண்மையை நிறுவாது.,,,,
+ve-ch21-q04,A,"None, on the information given.",கொடுக்கப்பட்ட தகவலின்படி எதுவும் இல்லை.,Repeating a common source does not independently establish its truth.,ஒரே மூலத்தை மீண்டும் கூறுவது அதன் உண்மையைச் சுயாதீனமாக நிறுவுவதில்லை.,,,,
+ve-ch21-q-phase7-01,A,1,1,The register is one independent check. Repeating the post adds no new evidence.,பதிவேடு ஒரு தனித்த சரிபார்ப்பு. அதே பதிவை மீண்டும் வெளியிடுவது புதிய சான்றல்ல.,,,,
+ve-ch21-xi-1,A,Independent corroboration,தனித்த சான்றுறுதி,A separately created timetable can support a detail about timing. Copies of the same account add no independent check.,தனியாகத் தயாரிக்கப்பட்ட நேர அட்டவணை நேரம் குறித்த தகவலை உறுதிப்படுத்த உதவும். ஒரே பதிவின் நகல்கள் தனித்த சான்றுகளாகாது.,,,,
+ve-ch21-xi-2,A,Lateral reading,ஒப்பிட்டு வாசித்தல்,"Lateral reading — Investigating a source through independent external evidence.
+
+Provenance — Information about the origin and history of an item or record.","ஒப்பிட்டு வாசித்தல் — சுயாதீனப் பிற ஆதாரங்கள் மூலம் ஒரு தகவல் மூலத்தை ஆராய்தல்.
+
+மூலப் பதிவுத் தொடர் — ஒரு பொருள் அல்லது பதிவின் தோற்றம் மற்றும் வரலாறு பற்றிய தகவல்.",,,,
+ve-ch21-xi-3,A,Provenance → Misinformation,மூலப் பதிவுத் தொடர் → தவறான தகவல்,Provenance Information about the origin and history of an item or record. Misinformation False or misleading information regardless of whether deception was intended.,மூலப் பதிவுத் தொடர் ஒரு பொருள் அல்லது பதிவின் தோற்றம் மற்றும் வரலாறு பற்றிய தகவல். தவறான தகவல் ஏமாற்றும் நோக்கம் இருந்ததா இல்லையா என்பதைப் பொருட்படுத்தாமல் தவறான அல்லது தவறாக வழிநடத்தும் தகவல்.,,,,
+ve-ch21-xi-4,D,Verification of the issuer,வெளியிட்டவரை உறுதிப்படுத்துதல்,"A logo can be copied. It is not proof of provenance.
+
+A better response — Check the official issuing authority, notice number and date; withhold the claim until verified. Original documents and independent corroboration offer stronger evidence.","இலச்சினையை நகலெடுக்கலாம்; அது மூலத்தின் சான்றல்ல.
+
+சிறந்த அணுகுமுறை — அதிகாரப்பூர்வ வெளியீட்டு அமைப்பு, அறிவிப்பு எண், தேதியைச் சரிபார்த்து அதுவரை கூற்றைப் பகிராமல் இருத்தல். மூல ஆவணங்களும் தனித்த உறுதிச் சான்றுகளும் வலுவான ஆதாரங்கள்.",,,,
+ve-ch22-q01,A,"Media effects depend on content, context and individual factors","ஊடகத் தாக்கம் உள்ளடக்கம், சூழல், தனிநபர் காரணிகளைச் சார்ந்தது",Media effects vary and need careful causal evaluation.,ஊடகத் தாக்கம் மாறுபடும்; காரணத்தை கவனமாக ஆய்வு செய்ய வேண்டும்.,,,,
+ve-ch22-q02,C,An association at the measured time,அளவிடப்பட்ட காலத்தில் காணப்படும் தொடர்பு,Cross-sectional evidence alone generally cannot resolve causal direction.,ஒருகால ஆய்வின் ஆதாரம் மட்டும் பொதுவாகக் காரணத்தின் திசையைத் தீர்மானிக்காது.,,,,
+ve-ch22-q03,D,An association exists; direction and confounding need investigation,தொடர்பு உள்ளது; காரணத் திசையும் குறுக்கீட்டுக் காரணிகளும் ஆராயப்பட வேண்டும்,A survey association cannot on its own distinguish causal direction or alternative explanations.,கணக்கெடுப்புத் தொடர்பு மட்டும் காரணத் திசையையோ மாற்று விளக்கங்களையோ வேறுபடுத்த முடியாது.,,,,
+ve-ch22-q04,D,Confounding.,குழப்புக் காரணி தாக்கம்.,Stress may influence both variables and distort the apparent relationship.,மன அழுத்தம் இரு மாறிகளையும் பாதித்து தோன்றும் தொடர்பை மாற்றக்கூடும்.,,,,
+ve-ch22-q-phase7-01,B,Reverse causation,தலைகீழ்க் காரணத் தொடர்பு,"Isolation may increase media use, rather than media use being the sole cause of isolation.",தனிமை ஊடகப் பயன்பாட்டை அதிகரிக்கலாம்; ஊடகப் பயன்பாடு மட்டுமே தனிமைக்குக் காரணமாக இருக்க வேண்டியதில்லை.,,,,
+ve-ch22-xi-1,D,Longitudinal study,காலத் தொடராய்வு,Repeated observations of the same learners reveal change over time. A single survey cannot trace individual change.,அதே மாணவர்களைத் தொடர்ந்து கவனித்தால் காலப்போக்கில் ஏற்படும் மாற்றம் தெரியும். ஒருமுறை நடத்தும் கணக்கெடுப்பால் தனிநபரின் மாற்றத்தைக் கண்காணிக்க முடியாது.,,,,
+ve-ch22-xi-2,C,Confounding,குழப்புக் காரணியின் தாக்கம்,"Confounding — Distortion of an observed association by a factor linked to both exposure and outcome.
+
+Reverse causation — The possibility that the presumed outcome influences the presumed cause.","குழப்புக் காரணியின் தாக்கம் — ஆய்வுக்குரிய காரணி மற்றும் விளைவு இரண்டுடனும் தொடர்புடைய மற்றொரு காரணியால் காணப்படும் தொடர்பு திரிபடைதல்.
+
+தலைகீழ்க் காரணத் தொடர்பு — விளைவாகக் கருதப்படுவது காரணமாகக் கருதப்படுவதைப் பாதிக்கும் சாத்தியம்.",,,,
+ve-ch22-xi-3,C,Reverse causation → Correlation,தலைகீழ்க் காரணத் தொடர்பு → புள்ளியியல் தொடர்பு,Reverse causation The possibility that the presumed outcome influences the presumed cause. Correlation Statistical association between variables.,தலைகீழ்க் காரணத் தொடர்பு விளைவாகக் கருதப்படுவது காரணமாகக் கருதப்படுவதைப் பாதிக்கும் சாத்தியம். புள்ளியியல் தொடர்பு மாறிகளுக்கிடையிலான புள்ளியியல் தொடர்பு.,,,,
+ve-ch22-xi-4,D,Other explanations and causal direction,பிற விளக்கங்களும் காரணத் திசையும்,"The design does not identify sole causation.
+
+A better response — Report the association and investigate alternative explanations using stronger research design. The survey cannot establish direction or eliminate confounding.","இந்த ஆய்வுமுறை ஒரே காரணத்தை அடையாளம் காணவில்லை.
+
+சிறந்த அணுகுமுறை — புள்ளியியல் தொடர்பைத் தெரிவித்து சிறந்த ஆய்வுமுறையால் மாற்று விளக்கங்களை ஆராய்தல். தொடர்பின் திசையையோ குழப்புக் காரணிகளின் தாக்கமின்மையையோ ஆய்வு நிரூபிக்காது.",,,,
+ve-ch23-q01,D,Reinforcement of beliefs in like-minded networks,ஒரே கருத்துடைய வலைப்பின்னலில் நம்பிக்கைகள் வலுப்பெறுதல்,Social reinforcement can narrow exposure independently of algorithmic filtering.,வழிமுறை வடிகட்டலுக்கு அப்பாலும் சமூகக் கருத்து வலுப்படுத்தல் தகவல் வெளிப்பாட்டைக் குறுக்கலாம்.,,,,
+ve-ch23-q02,C,Framing,செய்திச் சட்டகம்,Framing concerns the way issues are presented and interpreted.,செய்திச் சட்டகம் பிரச்சினை எவ்வாறு சித்திரிக்கப்பட்டு விளக்கப்படுகிறது என்பதைக் குறிக்கிறது.,,,,
+ve-ch23-q03,A,Engagement is not equivalent to accuracy or agreement,பயனர் ஈடுபாடு துல்லியத்திற்கோ உடன்பாட்டிற்கோ சமமல்ல,Engagement metrics can include disagreement and may influence visibility independently of accuracy.,ஈடுபாட்டுக் குறியீட்டில் கருத்து வேறுபாடும் அடங்கலாம்; துல்லியத்திலிருந்து தனியாகத் தெரிவுநிலையைப் பாதிக்கலாம்.,,,,
+ve-ch23-q04,B,"Visibility differs, but persuasion has not been demonstrated.",காட்சிப்புலம் மாறுகிறது; கருத்து மாற்றம் நிரூபிக்கப்படவில்லை.,Exposure or ranking data cannot by themselves establish changes in beliefs.,வெளிப்பாடு அல்லது தரவரிசைத் தரவு மட்டும் நம்பிக்கைகளின் மாற்றத்தை நிறுவாது.,,,,
+ve-ch23-q05,C,"Publication occurred, but visibility in that feed differs; the reason needs investigation.",செய்தி வெளியானது; அந்தச் செய்தி ஊட்டத்தில் அதன் தெரிவுநிலை வேறுபடுகிறது; காரணத்தை ஆராய வேண்டும்.,Publication and recommendation are distinct; absence from one feed cannot establish censorship or intent.,வெளியீடும் பரிந்துரையும் வேறுபட்டவை; ஒரே ஊட்டத்தில் இல்லாதது தணிக்கையையோ நோக்கத்தையோ நிறுவாது.,,,,
+ve-ch23-q-phase7-01,C,Framing,செய்திச் சட்டகம்,"Framing shapes interpretation through selection and emphasis, even when the underlying statistic is the same.",அடிப்படைப் புள்ளிவிவரம் ஒன்றாக இருந்தாலும் தேர்வும் முன்னிலைப்படுத்தலும் அதன் விளக்கத்தை வடிவமைக்கின்றன.,,,,
+ve-ch23-xi-1,D,Amplification,பரவல் பெருக்கம்,Recommendations expand the audience. A larger audience alone tells us little about agreement.,பரிந்துரைகள் பதிவை அதிகமானோரிடம் கொண்டு சேர்க்கின்றன. அதைப் பார்த்தவர்கள் அனைவரும் ஏற்றுக்கொண்டதாகக் கருத முடியாது.,,,,
+ve-ch23-xi-2,D,Framing,செய்திச் சட்டகம்,"Framing — The manner in which an issue is presented and interpreted.
+
+Engagement metric — Measure of interaction such as views, reactions or comments.","செய்திச் சட்டகம் — ஒரு பிரச்சினை சித்திரிக்கப்பட்டு விளக்கப்படும் முறை.
+
+பயனர் ஈடுபாட்டுக் குறியீடு — பார்வைகள், எதிர்வினைகள், கருத்துகள் போன்ற தொடர்பாடலை அளவிடும் குறியீடு.",,,,
+ve-ch23-xi-3,C,Engagement metric → Algorithm,பயனர் ஈடுபாட்டுக் குறியீடு → கணிமுறை,"Engagement metric Measure of interaction such as views, reactions or comments. Algorithm A defined sequence of operations for processing information or solving a problem.","பயனர் ஈடுபாட்டுக் குறியீடு பார்வைகள், எதிர்வினைகள், கருத்துகள் போன்ற தொடர்பாடலை அளவிடும் குறியீடு. கணிமுறை தகவலைச் செயலாக்க அல்லது பிரச்சினையைத் தீர்க்க வரையறுக்கப்பட்ட செயல்பாட்டு வரிசை.",,,,
+ve-ch23-xi-4,D,Personalised selection of posts,தனிப்பயனாக்கப்பட்ட பதிவுத் தேர்வு,"Personalised selection biases exposure.
+
+A better response — Compare representative evidence, varied sources and the platform's selection process. A recommendation feed is not a representative survey.","தனிப்பயன் தேர்வு காணும் தகவலில் சார்பை ஏற்படுத்துகிறது.
+
+சிறந்த அணுகுமுறை — பிரதிநிதித்துவத் தரவு, பல்வேறு ஆதாரங்கள், தளத்தின் தேர்வு முறையை ஒப்பிடுதல். பரிந்துரைப் பதிவுகளின் தொகுப்பு பிரதிநிதித்துவ ஆய்வல்ல.",,,,
+ve-ch24-q01,A,Misleading claims of environmental benefit,சுற்றுச்சூழல் நன்மை குறித்த தவறான கூற்று,Environmental marketing must be supported by credible evidence.,சுற்றுச்சூழல் சார்ந்த விளம்பரக் கூற்றுக்கு நம்பத்தகுந்த ஆதாரம் தேவை.,,,,
+ve-ch24-q02,A,Informed consumer choice is undermined,தகவலறிந்த நுகர்வோர் தேர்வு பாதிக்கப்படுகிறது,Concealing costs interferes with a person's ability to make an informed choice.,செலவை மறைப்பது தகவலறிந்து தேர்வு செய்யும் திறனைத் தடுக்கிறது.,,,,
+ve-ch24-q03,C,B by ₹120,B ₹120 மலிவு,"A costs ₹3,000; B costs ₹2,880. Compare full costs rather than headline prices.","A செலவு ₹3,000; B செலவு ₹2,880. விளம்பர விலையைவிட மொத்தச் செலவை ஒப்பிட வேண்டும்.",,,,
+ve-ch24-q04,A,"₹1,600","₹1,600","The total is 100 + (5 × 300) = 1,600; the introductory price is not the recurring price.","மொத்தம் 100 + (5 × 300) = 1,600; அறிமுக விலை தொடர்ச்சியான விலை அல்ல.",,,,
+ve-ch24-q05,D,Plan B by ₹280.,B திட்டம் ₹280 குறைவு.,"A totals ₹1,600; B totals ₹1,320. Introductory price alone is misleading.","A மொத்தம் ₹1,600; B மொத்தம் ₹1,320. அறிமுக விலை மட்டும் தவறாக வழிநடத்தலாம்.",,,,
+ve-ch24-q-phase7-01,D,Manipulative choice design,தேர்வைத் தவறாக வழிநடத்தும் வடிவமைப்பு,Defaults and obstructive removal can undermine informed choice; legal classification depends on applicable rules.,இயல்புநிலைத் தேர்வும் நீக்குவதிலான தடையும் தகவலறிந்த தேர்வைப் பாதிக்கலாம்; சட்ட வகைப்பாடு பொருந்தும் விதிகளைச் சார்ந்தது.,,,,
+ve-ch24-xi-1,C,Greenwashing,பசுமைச் சாயம் பூசுதல்,Evidence about the label supports a narrow claim. Assess the rest of the product before judging its overall impact.,சிட்டை பற்றிய சான்று அதற்கு மட்டுமே பொருந்தும். ஒட்டுமொத்தச் சூழல் தாக்கத்தை மதிப்பிடப் பொருளின் பிற கூறுகளையும் ஆராய வேண்டும்.,,,,
+ve-ch24-xi-2,B,Subscription trap,சந்தா வலை,"Subscription trap — A design that makes recurring payments easy to start but difficult to stop.
+
+Recurring price — The price payable in each recurring billing period.","சந்தா வலை — தொடர்ச்சிக் கட்டணத்தைத் தொடங்க எளிதாகவும் நிறுத்தக் கடினமாகவும் செய்யும் வடிவமைப்பு.
+
+தொடர்ச்சிக் கட்டணம் — ஒவ்வொரு தொடர்ச்சிக் கட்டணக் காலத்திலும் செலுத்த வேண்டிய விலை.",,,,
+ve-ch24-xi-3,B,Recurring price → Introductory price,தொடர்ச்சிக் கட்டணம் → அறிமுக விலை,Recurring price The price payable in each recurring billing period. Introductory price A temporary initial price that may differ from subsequent charges.,தொடர்ச்சிக் கட்டணம் ஒவ்வொரு தொடர்ச்சிக் கட்டணக் காலத்திலும் செலுத்த வேண்டிய விலை. அறிமுக விலை பின்னர் செலுத்தும் கட்டணத்திலிருந்து மாறக்கூடிய தற்காலிகத் தொடக்க விலை.,,,,
+ve-ch24-xi-4,D,Later monthly charges,பிந்தைய மாதக் கட்டணங்கள்,"It ignores recurring charges.
+
+A better response — Compare six-month totals and check cancellation terms. A costs ₹1,594; B costs ₹1,320. Introductory prices can obscure later costs.","தொடர்ச்சிக் கட்டணங்களைப் புறக்கணிக்கிறது.
+
+சிறந்த அணுகுமுறை — ஆறு மாத மொத்தச் செலவையும் ரத்து நிபந்தனைகளையும் ஒப்பிடுதல். A செலவு ₹1,594; B செலவு ₹1,320. அறிமுக விலை பிற்காலச் செலவை மறைக்கலாம்.",,,,
+ve-ch25-q01,B,Language and accessibility barriers,மொழி மற்றும் அணுகல் தடைகள்,"Meaningful digital access includes skills, devices, affordability and accessibility.","பயனுள்ள மின்னணு அணுகலில் திறன், சாதனம், செலவு, அணுகத்தன்மை அடங்கும்.",,,,
+ve-ch25-q02,B,Digital inequality includes language and accessibility,மின்னணுச் சமமின்மையில் மொழியும் அணுகலும் அடங்கும்,Meaningful access depends on more than connectivity.,பயனுள்ள அணுகல் இணைய இணைப்பைத் தாண்டிய காரணிகளையும் சார்ந்துள்ளது.,,,,
+ve-ch25-q03,B,"Compare distribution of gains, costs and barriers to participation","நன்மை, செலவு, பங்கேற்புத் தடைகளின் பகிர்வை ஒப்பிடுதல்",Aggregate expansion can conceal uneven benefits and costs.,மொத்த வளர்ச்சி சமமற்ற நன்மைகளையும் செலவுகளையும் மறைக்கலாம்.,,,,
+ve-ch25-q04,D,Completion of accessible learning tasks across different access conditions.,வேறுபட்ட அணுகல் சூழல்களில் அணுகத்தக்க கற்றல் பணிகளின் நிறைவு.,Actual task completion measures usability more directly than device ownership or downloads alone.,சாதனம் வைத்திருத்தல் அல்லது பதிவிறக்க எண்ணிக்கையைவிட உண்மையான பணி நிறைவு பயன்பாட்டை நேரடியாக அளவிடுகிறது.,,,,
+ve-ch25-q-phase7-01,A,Device ownership alone does not eliminate the digital divide.,கருவி உடைமை மட்டும் எண்ணிம அணுகல் இடைவெளியை நீக்காது.,"Connectivity, affordability, accessibility and skills influence effective digital participation.","இணைப்பு, செலவுத்திறன், அணுகல், திறன்கள் ஆகியவை பயனுள்ள எண்ணிமப் பங்கேற்பைத் தீர்மானிக்கின்றன.",,,,
+ve-ch25-xi-1,C,Localisation,உள்ளூர்மயமாக்கல்,Local cases connect a general idea to familiar circumstances. Translating words alone would leave the examples unchanged.,உள்ளூர் நிகழ்வுகள் பொதுக் கருத்தைப் பழக்கமான சூழலுடன் இணைக்கின்றன. சொற்களை மட்டும் மொழிபெயர்த்தால் எடுத்துக்காட்டுகள் மாறாது.,,,,
+ve-ch25-xi-2,C,Digital divide,எண்ணிம அணுகல் இடைவெளி,"Digital divide — Inequality in access, skills and meaningful use of digital technologies.
+
+Globalisation — Intensification of connections across national borders.","எண்ணிம அணுகல் இடைவெளி — மின்னணுத் தொழில்நுட்ப அணுகல், திறன், பயனுள்ள பயன்பாட்டில் சமமின்மை.
+
+உலகமயமாக்கல் — தேசிய எல்லைகளைக் கடந்த தொடர்புகளின் தீவிரமடைதல்.",,,,
+ve-ch25-xi-3,C,Globalisation → Media literacy,உலகமயமாக்கல் → ஊடக அறிவுத்திறன்,"Globalisation Intensification of connections across national borders. Media literacy Ability to access, evaluate and create media messages responsibly.",உலகமயமாக்கல் தேசிய எல்லைகளைக் கடந்த தொடர்புகளின் தீவிரமடைதல். ஊடக அறிவுத்திறன் ஊடகச் செய்திகளை அணுகி மதிப்பிட்டு பொறுப்புடன் உருவாக்கும் திறன்.,,,,
+ve-ch25-xi-4,B,Local identity and origin,உள்ளூர் அடையாளமும் தோற்றமும்,"This may erase meaningful identity and provenance.
+
+A better response — Retain Tamil descriptions, add accurate translations and obtain permission for shared cultural materials. Global access and cultural agency can coexist.","முக்கியமான அடையாளமும் மூல வரலாறும் மறையலாம்.
+
+சிறந்த அணுகுமுறை — தமிழ் விளக்கங்களைப் பேணி துல்லியமான மொழிபெயர்ப்புகளைச் சேர்த்து பகிரப்படும் பண்பாட்டுப் பொருட்களுக்கு அனுமதி பெறுதல். உலகளாவிய அணுகலும் பண்பாட்டுத் தன்னாட்சியும் இணைந்து நிலவலாம்.",,,,
+ve-ch25-xi-5,D,60%,60%,"60 + 60 = 120 completions among 200. The groups differ in size, so weight their rates.",200 பேரில் 60 + 60 = 120 பேர் முடித்தனர். குழு அளவுகள் வேறுபடுவதால் எண்ணிக்கையைக் கொண்டு கணக்கிடுக.,,,,
+ve-u4-q01,C,Trace the original image date and location and corroborate the current claim,"மூலப் படத்தின் தேதி, இடத்தைத் தேடி தற்போதைய கூற்றை உறுதிப்படுத்தல்",A genuine image can mislead when presented in a false context.,உண்மைப் படமும் தவறான சூழலில் முன்வைக்கப்பட்டால் ஏமாற்றலாம்.,,,,
+ve-u4-q02,B,The association warrants further investigation of causal direction and confounding,தொடர்பு காரணத் திசையையும் குழப்புக் காரணிகளையும் மேலும் ஆய்வு செய்யத் தூண்டுகிறது,Correlation alone cannot distinguish causal directions or common causes.,தொடர்பு மட்டும் காரணத் திசையையோ பொதுக் காரணிகளையோ வேறுபடுத்தாது.,,,,
+ve-u4-q03,D,"Commercial interest is hidden, impairing evaluation of the recommendation",வணிக நலன் மறைக்கப்படுவதால் பரிந்துரையை மதிப்பிடுவது பாதிக்கப்படுகிறது,Disclosure helps audiences distinguish independent opinion from commercial persuasion.,வெளிப்படுத்தல் சுயாதீனக் கருத்தையும் வணிகத் தூண்டுதலையும் வேறுபடுத்த உதவுகிறது.,,,,
+ve-ch26-q01,A,Correcting an unnoticed error in one's favour,தனக்குச் சாதகமான கவனிக்கப்படாத தவற்றைத் திருத்துதல்,Integrity requires consistency between justified values and conduct even without scrutiny.,கண்காணிப்பு இல்லாவிட்டாலும் நியாயமான விழுமியங்களுக்கும் நடத்தைக்கும் ஒத்திசைவு தேவை.,,,,
+ve-ch26-q02,C,Use a proportionate confidential institutional process,அளவான ரகசிய நிறுவன நடைமுறையைப் பயன்படுத்துதல்,The response protects fairness without unnecessary humiliation.,தேவையற்ற அவமானமின்றி நியாயத்தைக் காக்கும் அணுகுமுறை இது.,,,,
+ve-ch26-q03,D,Do not use or circulate it and report through an appropriate channel,பயன்படுத்தவோ பரப்பவோ செய்யாமல் உரிய வழியில் தெரிவிப்பது,Reporting without further circulation protects exam fairness and limits harm.,மேலும் பரப்பாமல் தெரிவிப்பது தேர்வு நீதியைப் பாதுகாத்துத் தீங்கைக் குறைக்கிறது.,,,,
+ve-ch26-q04,C,"Compare competing duties and foreseeable harm, then justify a proportionate choice.",முரண்படும் கடமைகளையும் எதிர்பார்க்கக்கூடிய தீங்கையும் ஒப்பிட்டு அளவான தேர்வை நியாயப்படுத்துதல்.,Ethical reasoning examines competing reasons and consequences rather than treating one preference as decisive in every case.,ஒவ்வொரு சூழலிலும் ஒரு விருப்பமே தீர்மானம் எனக் கருதாமல் முரண்படும் காரணங்களையும் விளைவுகளையும் அறநெறிச் சிந்தனை ஆராய்கிறது.,,,,
+ve-ch26-q-phase7-01,B,Integrity,நேர்மை,Integrity involves consistency between ethical commitments and conduct even without external monitoring.,வெளிப்புறக் கண்காணிப்பு இல்லாதபோதும் அறநெறி உறுதிப்பாட்டுக்கும் நடத்தைக்கும் இடையிலான ஒத்திசைவுதான் நேர்மை.,,,,
+ve-ch26-xi-1,B,Moral courage,அறத் துணிவு,Speaking up risks criticism. That personal cost explains why challenging the score takes courage.,மதிப்பெண் வழங்கிய முறையை எதிர்த்தால் நண்பர்களின் விமர்சனத்தை எதிர்கொள்ள நேரிடலாம். அதனால்தான் இங்கு துணிவு தேவைப்படுகிறது.,,,,
+ve-ch26-xi-2,C,Integrity,நேர்மை,"Integrity — Consistency between ethical commitments and conduct.
+
+Ethics — Systematic reasoning about right conduct and responsibilities.","நேர்மை — அறக் கடப்பாடுகளுக்கும் நடத்தைக்கும் இடையிலான ஒத்திசைவு.
+
+அறநெறி — சரியான நடத்தை, பொறுப்புகள் குறித்த முறையான அறச் சிந்தனை.",,,,
+ve-ch26-xi-3,A,Ethics → Values,அறநெறி → விழுமியங்கள்,Ethics Systematic reasoning about right conduct and responsibilities. Values Relatively enduring commitments about what matters.,"அறநெறி சரியான நடத்தை, பொறுப்புகள் குறித்த முறையான அறச் சிந்தனை. விழுமியங்கள் முக்கியமானவை எவை என்பது குறித்த ஒப்பீட்டளவில் நிலையான பற்றுறுதிகள்.",,,,
+ve-ch26-xi-4,A,Accuracy of shared records,பொதுப் பதிவுகளின் துல்லியம்,"It compromises record integrity and fairness to others.
+
+A better response — Decline the false entry and help the friend pursue legitimate academic support. Loyalty does not require dishonesty; support can be offered without false records.","பதிவின் நேர்மையும் பிறருக்கான நியாயமும் பாதிக்கப்படுகிறது.
+
+சிறந்த அணுகுமுறை — பொய்ப் பதிவை மறுத்து முறையான கல்வி உதவியைப் பெற நண்பருக்கு உதவுதல். பற்றுறுதிக்கு நேர்மையின்மை தேவையில்லை; பொய்ப் பதிவின்றி ஆதரவு வழங்கலாம்.",,,,
+ve-ch27-q01,D,Shared care with respect for autonomy,தன்னாட்சியை மதித்துப் பராமரிப்பைப் பகிர்தல்,Care and autonomy should coexist through fair sharing and dialogue.,நியாயமான பகிர்வும் உரையாடலும் பராமரிப்பையும் தன்னாட்சியையும் இணைக்கின்றன.,,,,
+ve-ch27-q02,A,Support informed choices and discuss practical needs,தகவலறிந்த தேர்வை ஆதரித்துத் தேவைகளை விவாதித்தல்,Care should support rather than unnecessarily replace decision-making.,பராமரிப்பு முடிவெடுக்கும் திறனை ஆதரிக்க வேண்டுமே தவிர தேவையின்றி மாற்றீடு செய்யக்கூடாது.,,,,
+ve-ch27-q03,A,"Share tasks according to capacity, needs and consent","திறன், தேவை, ஒப்புதலுக்கேற்ப பணிகளைப் பகிர்தல்",Fair care accounts for differing needs and capacity while respecting autonomy.,நியாயமான பராமரிப்பு தன்னாட்சியை மதித்துத் தேவையையும் திறனையும் கருத்தில் கொள்கிறது.,,,,
+ve-ch27-q04,D,Equitable sharing of care.,பராமரிப்புப் பணியின் நியாயமான பகிர்வு.,"Fair distribution considers needs, capacity and circumstances rather than assigning fixed gender roles.","நிலையான பாலினப் பாத்திரங்களை ஒதுக்குவதற்கு மாறாகத் தேவை, ஆற்றல், சூழலை நியாயமான பகிர்வு கருதுகிறது.",,,,
+ve-ch27-q-phase7-01,C,Respect for autonomy,தன்னாட்சிக்கு மதிப்பு,Care should respect the person's informed choices alongside safety and practical support.,"பாதுகாப்பு, நடைமுறை ஆதரவுடன் நபரின் தகவலறிந்த தேர்வுகளையும் பராமரிப்பு மதிக்க வேண்டும்.",,,,
+ve-ch27-xi-1,B,Care burden,பராமரிப்புச் சுமை,Loss of rest shows how care affects the caregiver. Ask whether others can share night duties.,ஓய்வு குறைவது பராமரிப்பவருக்கு ஏற்படும் பாதிப்பைக் காட்டுகிறது. இரவுப் பொறுப்பைப் பிறருடன் பகிர முடியுமா என்று ஆராய வேண்டும்.,,,,
+ve-ch27-xi-2,B,Reciprocity,பரஸ்பரப் பொறுப்பு,"Reciprocity — Mutual responsiveness and exchange, not necessarily identical contributions.
+
+Autonomy — Capacity and freedom to make one's own decisions.","பரஸ்பரப் பொறுப்பு — ஒரே அளவு பங்களிப்பு என்ற கட்டாயமின்றிப் பரஸ்பரம் பதிலளித்தலும் பங்களித்தலும்.
+
+தன்னாட்சி — தனக்கான முடிவுகளை எடுக்கும் திறனும் சுதந்திரமும்.",,,,
+ve-ch27-xi-3,C,Autonomy → Empathy,தன்னாட்சி → பிறர்நிலையை உணரும் திறன்,Autonomy Capacity and freedom to make one's own decisions. Empathy Understanding another person's perspective and feelings.,தன்னாட்சி தனக்கான முடிவுகளை எடுக்கும் திறனும் சுதந்திரமும். பிறர்நிலையை உணரும் திறன் பிறரின் பார்வையையும் உணர்வுகளையும் புரிந்துகொள்ளுதல்.,,,,
+ve-ch27-xi-4,B,Actual capacity and availability,உண்மையான திறனும் கிடைக்கும் நேரமும்,"Gender alone is not a fair measure of capacity or obligation.
+
+A better response — Discuss needs, preferences, time and resources and distribute care fairly. Care and the learner's autonomy both deserve consideration.","பாலினம் மட்டும் திறன் அல்லது கடமையை நிர்ணயிக்கும் நியாயமான அளவுகோலல்ல.
+
+சிறந்த அணுகுமுறை — தேவை, விருப்பம், நேரம், வளங்கள் குறித்து பேசி பராமரிப்புப் பணியை நியாயமாகப் பகிர்தல். பராமரிப்பும் கற்பவரின் தன்னாட்சியும் கவனிக்கப்பட வேண்டும்.",,,,
+ve-ch27-xi-5,B,8,8,Seven shares total 14 hours. Four shares take 4 × 2 = 8 hours.,ஏழு பங்குகள் 14 மணி நேரம். நான்கு பங்குகள் 4 × 2 = 8 மணி நேரம்.,,,,
+ve-ch28-q01,B,Develop scientific temper,அறிவியல் மனப்பான்மையை வளர்த்தல்,"Scientific temper, humanism and the spirit of inquiry and reform are constitutional duties.","அறிவியல் மனப்பான்மை, மனிதநேயம், ஆராய்ச்சி மற்றும் சீர்திருத்த உணர்வை வளர்த்தல் அரசமைப்புக் கடமைகளில் அடங்கும்.",,,,
+ve-ch28-q02,B,Lawful dissent can strengthen democratic accountability,சட்டத்திற்குட்பட்ட கருத்து வேறுபாடு ஜனநாயகப் பொறுப்புக்கூறலை வலுப்படுத்தலாம்,Evidence-based lawful participation is compatible with civic responsibility.,ஆதாரம் சார்ந்த சட்டப்படியான பங்கேற்பு குடிமைப் பொறுப்புடன் இணங்குகிறது.,,,,
+ve-ch28-q03,C,Continue responsible practice and seek a collection-system correction,பொறுப்பான நடைமுறையைத் தொடர்ந்தபடி சேகரிப்பு முறையைத் திருத்தக் கோருதல்,Collective goods require both individual responsibility and functioning institutions.,பொதுநல வளங்களுக்குத் தனிநபர் பொறுப்பும் செயல்படும் நிறுவனங்களும் தேவை.,,,,
+ve-ch28-q04,C,Article 51A(h).,51A(h)ஆம் உறுப்பு.,Article 51A(h) articulates this Fundamental Duty; 51A(g) concerns environmental protection and compassion for living creatures.,51A(h) இந்த அடிப்படைக் கடமையை வகுக்கிறது; 51A(g) சுற்றுச்சூழல் பாதுகாப்பையும் உயிரினங்களிடம் பரிவையும் குறிக்கிறது.,,,,
+ve-ch28-q05,A,Report the defect and request authorised safety assessment or alternative safe water.,குறையைத் தெரிவித்து அங்கீகரிக்கப்பட்ட பாதுகாப்பு ஆய்வு அல்லது மாற்றுப் பாதுகாப்பான நீரைக் கோருதல்.,"Visible damage warrants action, but contamination requires appropriate evidence; safety comes first.",காணப்படும் சேதத்திற்கு நடவடிக்கை தேவை; மாசுபாட்டிற்கு உரிய ஆதாரம் தேவை; பாதுகாப்பு முதன்மை.,,,,
+ve-ch28-q-phase7-01,D,Accountable civic participation,பொறுப்புணர்வுள்ள குடிமைப் பங்கேற்பு,Lawful evidence-based petitioning is a form of civic participation and accountability.,சட்டப்படியான ஆதார அடிப்படையிலான மனு அளித்தல் குடிமைப் பங்கேற்பு மற்றும் பொறுப்புக்கூறலின் ஒரு வடிவம்.,,,,
+ve-ch28-xi-1,C,Civic monitoring,குடிமைக் கண்காணிப்பு,Monthly records let residents compare promised collections with actual service.,மாதாந்திரப் பதிவுகள் உறுதியளித்தபடி கழிவுகள் சேகரிக்கப்பட்டனவா என்பதை ஒப்பிட்டறிய மக்களுக்கு உதவுகின்றன.,,,,
+ve-ch28-xi-2,C,Civic action,குடிமைச் செயல்பாடு,"Civic action — Lawful individual or collective participation in addressing public concerns.
+
+Collective action — Coordinated efforts by people towards a shared objective.","குடிமைச் செயல்பாடு — பொதுப் பிரச்சினைகளைத் தீர்க்கும் சட்டப்படியான தனிநபர் அல்லது கூட்டுப் பங்கேற்பு.
+
+கூட்டுச் செயல்பாடு — பொதுவான நோக்கத்தை அடைய மக்கள் ஒருங்கிணைந்து செயல்படுதல்.",,,,
+ve-ch28-xi-3,C,Collective action → Public good,கூட்டுச் செயல்பாடு → பொதுப் பயன் தரும் பொருள் அல்லது சேவை,"Collective action Coordinated efforts by people towards a shared objective. Public good In economics, a good that is non-rival and non-excludable to the relevant extent; not every publicly provided service meets both criteria.",கூட்டுச் செயல்பாடு பொதுவான நோக்கத்தை அடைய மக்கள் ஒருங்கிணைந்து செயல்படுதல். பொதுப் பயன் தரும் பொருள் அல்லது சேவை பொருளியலில் ஒருவரின் பயன்பாடு பிறரின் பயன்பாட்டைக் குறைக்காததும் பயனர்களை விலக்க இயலாததுமான பொருள் அல்லது சேவை; அரசு வழங்கும் அனைத்துச் சேவைகளும் இவ்விரு பண்புகளையும் கொண்டிருப்பதில்லை.,,,,
+ve-ch28-xi-4,B,Infrastructure losses,கட்டமைப்புக் கோளாறால் இழப்பு,"Infrastructure may contribute to waste.
+
+A better response — Repair leaks, install clear reminders and monitor shared consumption. Individual responsibility and institutional design reinforce each other.","கட்டமைப்பு வசதிகளும் வீணாக்கத்திற்குக் காரணமாகலாம்.
+
+சிறந்த அணுகுமுறை — கசிவுகளைச் சரிசெய்து தெளிவான நினைவூட்டல்களை வைத்து மொத்தப் பயன்பாட்டைக் கண்காணித்தல். தனிநபர் பொறுப்பும் நிறுவன ஏற்பாடும் ஒன்றையொன்று வலுப்படுத்துகின்றன.",,,,
+ve-ch29-q01,A,Understand context and assess practices against dignity and rights,"சூழலைப் புரிந்து கண்ணியம், உரிமைகளின் அடிப்படையில் மதிப்பிடுதல்",Contextual understanding and ethical evaluation are compatible.,சூழலைப் புரிந்துகொள்வதும் அற அடிப்படையில் மதிப்பிடுவதும் ஒன்றுடன் ஒன்று பொருந்துகின்றன.,,,,
+ve-ch29-q02,B,"Assess consent, dignity, evidence and rights while respecting people","மக்களை மதித்து ஒப்புதல், கண்ணியம், ஆதாரம், உரிமைகளை ஆராய்தல்",Critical respect separates evaluation of practices from denigration of communities.,விமர்சன மரியாதை நடைமுறை மதிப்பீட்டையும் சமூக இழிவுபடுத்தலையும் பிரிக்கிறது.,,,,
+ve-ch29-q03,B,"Hear affected voices and evaluate dignity, consent and possible reform","பாதிக்கப்பட்டோரின் குரல்களைக் கேட்டு கண்ணியம், ஒப்புதல், சீர்திருத்தத்தை ஆராய்தல்",Culture can be respected while particular exclusionary practices are critically evaluated.,குறிப்பிட்ட விலக்கும் நடைமுறைகளை ஆராய்ந்தபடியே பண்பாட்டை மதிக்க முடியும்.,,,,
+ve-ch29-q04,B,Cultural continuity through adaptation.,தழுவல் வழிப் பண்பாட்டுத் தொடர்ச்சி.,Adaptation can sustain cultural significance while addressing barriers to participation.,பங்கேற்புத் தடைகளைச் சரிசெய்தபடி பண்பாட்டு முக்கியத்துவத்தைத் தழுவல் பேணலாம்.,,,,
+ve-ch29-q05,B,"Keep artistic elements and use transparent, inclusive participation criteria.","கலைக்கூறுகளைப் பேணி வெளிப்படையான, அனைவரையும் உள்ளடக்கும் பங்கேற்பு விதிகளைப் பயன்படுத்துதல்.",Cultural continuity and inclusive participation can coexist when exclusionary institutional rules are revised.,ஒதுக்கும் நிறுவன விதிகளை மாற்றும்போது பண்பாட்டுத் தொடர்ச்சியும் உள்ளடக்கமான பங்கேற்பும் இணைந்து அமையலாம்.,,,,
+ve-ch29-q-phase7-01,A,Newcomers’ accounts of access and choice,புதியவர்களின் அணுகல் மற்றும் தேர்வு அனுபவங்கள்,A listed role is a formal opportunity. Newcomers can describe whether they could actually join or decline freely.,பட்டியலிலுள்ள பொறுப்பு ஒரு வாய்ப்பு மட்டுமே. சேரவோ மறுக்கவோ சுதந்திரம் இருந்ததா எனப் புதியவர்களே கூற முடியும்.,,,,
+ve-ch29-xi-1,C,Cultural adaptation,பண்பாட்டுத் தழுவல்,Changing who participates preserves the festival’s purpose while widening access.,விழாவின் நோக்கத்தைத் தக்கவைத்துக்கொண்டே பங்கேற்பு முறையை மாற்றிப் பலருக்கும் வாய்ப்பளிக்க முடிகிறது.,,,,
+ve-ch29-xi-2,B,Cultural agency,பண்பாட்டுத் தன்னாட்சி ஆற்றல்,"Cultural agency — The ability of people to interpret, maintain or change cultural expressions.
+
+Pluralism — Recognition and accommodation of diverse identities and convictions.","பண்பாட்டுத் தன்னாட்சி ஆற்றல் — பண்பாட்டு வெளிப்பாடுகளை விளக்க, பேண அல்லது மாற்ற மக்களுக்குள்ள ஆற்றல்.
+
+பன்மைத்துவம் — பல்வேறு அடையாளங்களையும் நம்பிக்கைகளையும் அங்கீகரித்து இடமளித்தல்.",,,,
+ve-ch29-xi-3,C,Pluralism → Agency,பன்மைத்துவம் → தன்னாட்சி ஆற்றல்,Pluralism Recognition and accommodation of diverse identities and convictions. Agency Capacity to act and influence decisions affecting one's life.,பன்மைத்துவம் பல்வேறு அடையாளங்களையும் நம்பிக்கைகளையும் அங்கீகரித்து இடமளித்தல். தன்னாட்சி ஆற்றல் தன் வாழ்க்கையைப் பாதிக்கும் முடிவுகளில் செயல்படவும் செல்வாக்குச் செலுத்தவும் உள்ள ஆற்றல்.,,,,
+ve-ch29-xi-4,C,Choice versus forced conformity,விருப்பமும் கட்டாயக் கீழ்ப்படிதலும்,"Compulsion may confuse conformity with respect.
+
+A better response — Offer voluntary participation and meaningful alternative roles without stigma. Cultural continuity can coexist with freedom of choice.","கட்டாயம் இணங்குதலையும் மதிப்பையும் ஒன்றாகக் கருதச் செய்யலாம்.
+
+சிறந்த அணுகுமுறை — விருப்பப் பங்கேற்பையும் இழிவுபடுத்தாத பொருத்தமான மாற்றுப் பொறுப்புகளையும் வழங்குதல். பண்பாட்டுத் தொடர்ச்சியும் தேர்வுச் சுதந்திரமும் இணைந்து நிலவலாம்.",,,,
+ve-ch30-q01,B,Fabrication,தரவுப் புனைதல்,"Fabrication means making up data, distinct from manipulating actual data.",இல்லாத தரவை உருவாக்குவது தரவுப் புனைதல்; உண்மையான தரவைத் திரிப்பதிலிருந்து இது வேறுபடும்.,,,,
+ve-ch30-q02,B,Declare the conflict and follow recusal rules,நலன் முரண்பாட்டை வெளிப்படுத்தி விலகல் விதிகளைப் பின்பற்றுதல்,Disclosure and management protect the impartiality of professional judgement.,வெளிப்படுத்தலும் உரிய மேலாண்மையும் தொழில்முறைத் தீர்மானத்தின் நடுநிலையைக் காக்கின்றன.,,,,
+ve-ch30-q03,D,Falsification of the research record,ஆய்வுப் பதிவைத் திரித்தல்,Misleading selective removal of valid data is falsification; exclusions need transparent methodological justification.,செல்லுபடியாகும் தரவுகளைத் தவறாக வழிநடத்தும் நோக்கில் தேர்ந்தெடுத்து நீக்குவது தரவுத் திரிப்பு; விலக்கலுக்கு வெளிப்படையான ஆய்வுமுறை நியாயம் தேவை.,,,,
+ve-ch30-q04,D,Documented correction of honest error.,நேர்மையான பிழையின் ஆவணப்படுத்தப்பட்ட திருத்தம்.,A justified and traceable correction is different from misleading manipulation of the research record.,"காரணமுள்ள, மூலப்பதிவுடன் ஒப்பிட்டறியக்கூடிய திருத்தம் ஆய்வுப் பதிவைத் தவறாகச் சித்தரிக்கும் மாற்றத்திலிருந்து வேறுபட்டது.",,,,
+ve-ch30-q-phase7-01,B,Potential plagiarism,பிறர் படைப்பைத் தமது படைப்பாகக் காட்டும் சாத்தியம்,Paraphrasing does not remove the need to credit a source when attribution is required.,சொற்களை மாற்றி எழுதுவது மூலத்தைக் குறிப்பிட வேண்டிய தேவையை நீக்காது.,,,,
+ve-ch30-xi-1,A,Data integrity,தரவின் நம்பகத்தன்மை,Keeping the original record and reasons for each edit lets another researcher reconstruct what changed.,மூலப் பதிவையும் ஒவ்வொரு திருத்தத்திற்கான காரணத்தையும் பாதுகாத்தால் மற்றொரு ஆய்வாளரால் என்ன மாற்றப்பட்டது என்பதை அறிய முடியும்.,,,,
+ve-ch30-xi-2,C,Falsification,தரவுத் திரிப்பு,"Falsification — Misleading manipulation or omission of research materials, data or results.
+
+Fabrication — Inventing data or results and recording or reporting them as genuine.","தரவுத் திரிப்பு — ஆய்வுப் பொருட்கள், தரவுகள் அல்லது முடிவுகளைத் தவறாக வழிநடத்தும் வகையில் மாற்றுதல் அல்லது நீக்குதல்.
+
+போலித் தரவு உருவாக்குதல் — இல்லாத தரவு அல்லது முடிவுகளை உருவாக்கி உண்மையானவைபோல் பதிவுசெய்தல் அல்லது அறிவித்தல்.",,,,
+ve-ch30-xi-3,C,Fabrication → Plagiarism,போலித் தரவு உருவாக்குதல் → பிறர் படைப்பைத் தமது படைப்பாகக் காட்டுதல்,Fabrication Inventing data or results and recording or reporting them as genuine. Plagiarism Presenting another's work or ideas without appropriate acknowledgment.,போலித் தரவு உருவாக்குதல் இல்லாத தரவு அல்லது முடிவுகளை உருவாக்கி உண்மையானவைபோல் பதிவுசெய்தல் அல்லது அறிவித்தல். பிறர் படைப்பைத் தமது படைப்பாகக் காட்டுதல் உரிய அங்கீகாரமின்றிப் பிறரின் படைப்பையோ கருத்தையோ தன்னுடையதாக வழங்குதல்.,,,,
+ve-ch30-xi-4,D,Evidence justifying exclusions,நீக்கத்துக்கான ஆதாரம்,"Selective removal without justification can falsify the research record.
+
+A better response — Retain raw data, check methods and report uncertainty or a documented justified exclusion. This preserves integrity and permits reproducibility.","நியாயமான காரணமின்றித் தேர்ந்தெடுத்து நீக்குதல் தரவுத் திரிப்பாக அமையலாம்.
+
+சிறந்த அணுகுமுறை — மூலத் தரவுகளைப் பேணி முறையைச் சரிபார்த்து நிச்சயமின்மையை அல்லது காரணத்துடன் ஆவணப்படுத்திய நீக்கத்தைத் தெரிவிப்பது. இது ஆய்வு நேர்மையையும் மீளச் செய்து உறுதிப்படுத்தும் வாய்ப்பையும் பேணுகிறது.",,,,
+ve-u5-q01,D,Disclose the conflict and seek independent assessment under institutional rules,நலன் முரண்பாட்டை வெளிப்படுத்தி நிறுவன விதிப்படி சுயாதீன மதிப்பீட்டைக் கோருதல்,Conflict management protects impartiality and confidence in the process.,நலன் முரண்பாட்டைக் கையாளுதல் பாரபட்சமின்மையையும் நடைமுறை நம்பிக்கையையும் காக்கிறது.,,,,
+ve-u5-q02,B,"Understand its meaning, consult affected members and seek a rights-respecting alternative",பொருளைப் புரிந்து பாதிக்கப்பட்டோரிடம் கலந்துரையாடி உரிமையை மதிக்கும் மாற்றைத் தேடுதல்,Cultural continuity can coexist with reform and equal dignity.,பண்பாட்டுத் தொடர்ச்சி சீர்திருத்தத்துடனும் சம கண்ணியத்துடனும் அமையலாம்.,,,,
+ve-u5-q03,B,"Verify each source, remove fabricated citations and disclose permitted AI use as required",ஒவ்வொரு மூலத்தையும் சரிபார்த்து போலி மேற்கோளை நீக்கி விதிப்படி அனுமதிக்கப்பட்ட AI பயன்பாட்டை வெளிப்படுத்துதல்,"The author remains accountable for accuracy, attribution and compliance with assessment rules.","துல்லியம், மூல அங்கீகாரம், மதிப்பீட்டு விதிகளுக்குப் படைப்பாளரே பொறுப்பு.",,,,
