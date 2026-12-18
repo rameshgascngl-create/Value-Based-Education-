@@ -29,7 +29,7 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.semantics.isTraversalGroup
 import androidx.compose.ui.semantics.traversalIndex
-import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.platform.testTag
 
@@ -226,10 +226,26 @@ class MainActivity:ComponentActivity(){
         }
     }
     BackHandler(stack.size>1){back()}
-    Scaffold(topBar={TopAppBar(modifier=Modifier.semantics { isTraversalGroup=true; traversalIndex=-2f },title={Text(if(page=="home")"VALUE EDUCATION" else tr(lang,"Study centre","கற்றல் மையம்"),maxLines=1,overflow=TextOverflow.Ellipsis,modifier=Modifier.semantics{heading()})},navigationIcon={if(stack.size>1)TextButton(onClick={back()}){Text(tr(lang,"Back","பின்"))}})}){p->
+    Scaffold(topBar = {
+        Row(
+            Modifier.fillMaxWidth().windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal))
+                .heightIn(min = 56.dp).padding(horizontal = 8.dp)
+                .semantics { isTraversalGroup = true; traversalIndex = -2f },
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            if (stack.size > 1) TextButton(
+                onClick = { back() }, modifier = Modifier.sizeIn(minWidth = 48.dp, minHeight = 48.dp)
+            ) { Text(tr(lang, "Back", "பின்")) }
+            Text(
+                if (page == "home") "VALUE EDUCATION" else tr(lang, "Study centre", "கற்றல் மையம்"),
+                style = MaterialTheme.typography.titleMedium,
+                modifier = Modifier.weight(1f).padding(vertical = 4.dp).semantics { heading() }
+            )
+        }
+    }) { p ->
         Column(Modifier.fillMaxSize().padding(p)){
             Row(Modifier.fillMaxWidth().semantics { isTraversalGroup=true; traversalIndex=-1f }.horizontalScroll(rememberScrollState()).padding(horizontal=12.dp),horizontalArrangement=Arrangement.spacedBy(8.dp)){
-                listOf("en" to "English","ta" to "தமிழ்","both" to "Both").forEach{(code,label)->FilterChip(modifier=Modifier.heightIn(min=48.dp),selected=lang==code,onClick={lang=code;prefs.edit().putString("language",code).apply()},label={Text(label)})}
+                listOf("en" to "English","ta" to "தமிழ்","both" to "Both").forEach{(code,label)->FilterChip(modifier=Modifier.sizeIn(minWidth=48.dp,minHeight=48.dp),selected=lang==code,onClick={lang=code;prefs.edit().putString("language",code).apply()},label={Text(label)})}
             }
             if(failed) Para(tr(lang,"Unable to load this section. Go back and retry.","இப்பகுதியைத் திறக்க இயலவில்லை. பின்சென்று மீண்டும் முயல்க."))
             else if(!ready) CircularProgressIndicator(Modifier.testTag("loading"))

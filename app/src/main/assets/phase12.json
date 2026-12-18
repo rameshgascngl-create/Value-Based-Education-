@@ -3,8 +3,8 @@
     "ve-ch01-xi-2": {
       "id": "ve-ch01-xi-2",
       "question": {
-        "en": "A lab lends devices first to students who lack one at home. Which allocation principle guides the priority?",
-        "ta": "வீட்டில் கருவி இல்லாத மாணவர்களுக்கு ஆய்வகம் முதலில் கருவிகளை இரவலாக வழங்குகிறது. முன்னுரிமையின் அடிப்படை என்ன?"
+        "en": "A lab lends devices first to students without one at home. Which principle describes allocating support according to need, before measuring its effect on participation?",
+        "ta": "வீட்டில் சாதனம் இல்லாத மாணவர்களுக்கு ஆய்வகம் முன்னுரிமை அளித்துச் சாதனங்களை இரவலாக வழங்குகிறது. மாணவர்களின் பங்கேற்பில் ஏற்படும் விளைவை அளவிடும் முன், தேவைக்கேற்ப உதவியை ஒதுக்கும் இந்த முறையை எந்தக் கொள்கை விளக்குகிறது?"
       },
       "options": [
         {
@@ -26,8 +26,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "Fair support responsive to different needs and barriers. Compare with Formal equality Application of equal rules without prohibited distinctions.",
-        "ta": "மாறுபட்ட தேவைகள் மற்றும் தடைகளுக்கேற்ற நியாயமான ஆதரவு. இதனுடன் ஒப்பிடுக விதிசார் சமத்துவம் தடைசெய்யப்பட்ட வேறுபாடுகளின்றிச் சமமான விதிகளைப் பயன்படுத்துதல்."
+        "en": "Equity guides the allocation of devices according to need. To assess substantive equality, check whether students can actually participate after receiving a device.",
+        "ta": "தேவைக்கேற்ப சாதனங்களை வழங்குவதற்கு அடிப்படையாக இருப்பது சமநீதி. நடைமுறைச் சமத்துவத்தை மதிப்பிட, சாதனத்தைப் பெற்ற பின்னர் மாணவர்களால் உண்மையில் பங்கேற்க முடிகிறதா என ஆராய வேண்டும்."
       }
     },
     "ve-ch02-xi-2": {
@@ -56,8 +56,8 @@
       ],
       "correctIndex": 3,
       "explanation": {
-        "en": "Separating data into relevant subgroups to examine differences. Compare with Percentage point Absolute difference between two percentages.",
-        "ta": "வேறுபாடுகளை ஆராயத் தரவுகளைப் பொருத்தமான துணைக் குழுக்களாகப் பிரித்தல். இதனுடன் ஒப்பிடுக சதவீதப் புள்ளி இரு சதவீத விகிதங்களுக்கு இடையிலான நேரடி வேறுபாடு."
+        "en": "Disaggregation — Separating data into relevant subgroups to examine differences.\n\nPercentage point — Absolute difference between two percentages.",
+        "ta": "பிரிவுவாரிப் பகுப்பாய்வு — வேறுபாடுகளை ஆராயத் தரவுகளைப் பொருத்தமான துணைக் குழுக்களாகப் பிரித்தல்.\n\nசதவீதப் புள்ளி — இரு சதவீத விகிதங்களுக்கு இடையிலான நேரடி வேறுபாடு."
       }
     },
     "ve-ch03-xi-2": {
@@ -86,8 +86,8 @@
       ],
       "correctIndex": 3,
       "explanation": {
-        "en": "A process in which earlier disadvantages contribute to later ones. Compare with Indirect discrimination An apparently neutral rule that unfairly disadvantages a group; legal tests vary.",
-        "ta": "முந்தைய பாதகங்கள் பிந்தைய பாதகங்களை உருவாக்கும் செயல்முறை. இதனுடன் ஒப்பிடுக மறைமுகப் பாகுபாடு நடுநிலையாகத் தோன்றியும் ஒரு குழுவை நியாயமின்றிப் பாதிக்கும் விதி; சட்ட அளவுகோல்கள் மாறுபடும்."
+        "en": "Cumulative disadvantage — A process in which earlier disadvantages contribute to later ones.\n\nIndirect discrimination — An apparently neutral rule that unfairly disadvantages a group; legal tests vary.",
+        "ta": "படிப்படியாகக் குவியும் பாதகங்கள் — முந்தைய பாதகங்கள் பிந்தைய பாதகங்களை உருவாக்கும் செயல்முறை.\n\nமறைமுகப் பாகுபாடு — நடுநிலையாகத் தோன்றியும் ஒரு குழுவை நியாயமின்றிப் பாதிக்கும் விதி; சட்ட அளவுகோல்கள் மாறுபடும்."
       }
     },
     "ve-ch04-xi-2": {
@@ -116,8 +116,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "Processes preventing meaningful participation in society. Compare with Stereotype An oversimplified belief about members of a group.",
-        "ta": "சமூகத்தில் பொருளுள்ள பங்கேற்பைத் தடுக்கும் செயல்முறைகள். இதனுடன் ஒப்பிடுக ஒருபடித்தான பொதுமதிப்பீடு ஒரு குழுவினரைப் பற்றிய மிகையான எளிமைப்படுத்தப்பட்ட பொதுக் கருத்து."
+        "en": "Social exclusion — Processes preventing meaningful participation in society.\n\nStereotype — An oversimplified belief about members of a group.",
+        "ta": "சமூக விலக்கல் — சமூகத்தில் பொருளுள்ள பங்கேற்பைத் தடுக்கும் செயல்முறைகள்.\n\nஒருபடித்தான பொதுமதிப்பீடு — ஒரு குழுவினரைப் பற்றிய மிகையான எளிமைப்படுத்தப்பட்ட பொதுக் கருத்து."
       }
     },
     "ve-ch05-xi-2": {
@@ -146,8 +146,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "Insufficient discretionary time after necessary work and care. Compare with Agency Capacity to act and influence decisions affecting one's life.",
-        "ta": "அவசியமான வேலை, பராமரிப்புக்குப் பிறகு தனக்கான நேரமின்மை. இதனுடன் ஒப்பிடுக தன்னாட்சி ஆற்றல் தன் வாழ்க்கையைப் பாதிக்கும் முடிவுகளில் செயல்படவும் செல்வாக்குச் செலுத்தவும் உள்ள ஆற்றல்."
+        "en": "Time poverty — Insufficient discretionary time after necessary work and care.\n\nAgency — Capacity to act and influence decisions affecting one's life.",
+        "ta": "நேர வறுமை — அவசியமான வேலை, பராமரிப்புக்குப் பிறகு தனக்கான நேரமின்மை.\n\nதன்னாட்சி ஆற்றல் — தன் வாழ்க்கையைப் பாதிக்கும் முடிவுகளில் செயல்படவும் செல்வாக்குச் செலுத்தவும் உள்ள ஆற்றல்."
       }
     },
     "ve-ch06-xi-2": {
@@ -176,8 +176,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "Original evidence directly related to a historical event, statement or observation. Compare with Secondary source A work interpreting or synthesising primary or other sources.",
-        "ta": "வரலாற்று நிகழ்வு, கூற்று அல்லது அளவீட்டுடன் நேரடியாகத் தொடர்புடைய மூலச் சான்று. இதனுடன் ஒப்பிடுக இரண்டாம் நிலை ஆதாரம் முதன்மை அல்லது பிற ஆதாரங்களை விளக்கும் அல்லது தொகுக்கும் படைப்பு."
+        "en": "Primary source — Original evidence directly related to a historical event, statement or observation.\n\nSecondary source — A work interpreting or synthesising primary or other sources.",
+        "ta": "முதன்மை ஆதாரம் — வரலாற்று நிகழ்வு, கூற்று அல்லது அளவீட்டுடன் நேரடியாகத் தொடர்புடைய மூலச் சான்று.\n\nஇரண்டாம் நிலை ஆதாரம் — முதன்மை அல்லது பிற ஆதாரங்களை விளக்கும் அல்லது தொகுக்கும் படைப்பு."
       }
     },
     "ve-ch07-xi-2": {
@@ -206,8 +206,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "A person or group entitled to a right. Compare with Duty-bearer An actor or institution with an obligation regarding a right.",
-        "ta": "ஓர் உரிமையைப் பெறத் தகுதியுடைய நபர் அல்லது குழு. இதனுடன் ஒப்பிடுக கடமை கொண்டவர் ஓர் உரிமை தொடர்பாகக் கடமை கொண்ட நபர் அல்லது நிறுவனம்."
+        "en": "Rights-holder — A person or group entitled to a right.\n\nDuty-bearer — An actor or institution with an obligation regarding a right.",
+        "ta": "உரிமை கொண்டவர் — ஓர் உரிமையைப் பெறத் தகுதியுடைய நபர் அல்லது குழு.\n\nகடமை கொண்டவர் — ஓர் உரிமை தொடர்பாகக் கடமை கொண்ட நபர் அல்லது நிறுவனம்."
       }
     },
     "ve-ch08-xi-2": {
@@ -236,8 +236,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "Assessment of whether a restriction is justified in relation to its purpose and harm. Compare with Universality The principle that human rights belong to everyone.",
-        "ta": "ஒரு கட்டுப்பாடு அதன் நோக்கத்திற்கும் பாதிப்பிற்கும் ஏற்ப நியாயமான அளவில் உள்ளதா என மதிப்பிடுதல். இதனுடன் ஒப்பிடுக உலகளாவிய தன்மை மனித உரிமைகள் அனைவருக்கும் உரியவை என்ற கொள்கை."
+        "en": "Proportionality — Assessment of whether a restriction is justified in relation to its purpose and harm.\n\nUniversality — The principle that human rights belong to everyone.",
+        "ta": "அளவுடைமை — ஒரு கட்டுப்பாடு அதன் நோக்கத்திற்கும் பாதிப்பிற்கும் ஏற்ப நியாயமான அளவில் உள்ளதா என மதிப்பிடுதல்.\n\nஉலகளாவிய தன்மை — மனித உரிமைகள் அனைவருக்கும் உரியவை என்ற கொள்கை."
       }
     },
     "ve-ch09-xi-2": {
@@ -266,8 +266,8 @@
       ],
       "correctIndex": 0,
       "explanation": {
-        "en": "A formal judicial order under applicable legal authority. Compare with Fundamental Rights Constitutionally protected rights enforceable through legal remedies.",
-        "ta": "பொருந்தும் சட்ட அதிகாரத்தின்படி வழங்கப்படும் முறையான நீதிமன்ற ஆணை. இதனுடன் ஒப்பிடுக அடிப்படை உரிமைகள் சட்டத் தீர்வுகள் மூலம் நிலைநாட்டக்கூடிய அரசமைப்பால் பாதுகாக்கப்பட்ட உரிமைகள்."
+        "en": "Writ — A formal judicial order under applicable legal authority.\n\nFundamental Rights — Constitutionally protected rights enforceable through legal remedies.",
+        "ta": "நீதிப்பேராணை — பொருந்தும் சட்ட அதிகாரத்தின்படி வழங்கப்படும் முறையான நீதிமன்ற ஆணை.\n\nஅடிப்படை உரிமைகள் — சட்டத் தீர்வுகள் மூலம் நிலைநாட்டக்கூடிய அரசமைப்பால் பாதுகாக்கப்பட்ட உரிமைகள்."
       }
     },
     "ve-ch10-xi-2": {
@@ -296,8 +296,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "A response prioritising safety, dignity and informed choice within legal duties. Compare with Retaliation Adverse treatment for reporting or participating in a complaint.",
-        "ta": "சட்டக் கடமைகளுக்குள் பாதுகாப்பு, கண்ணியம், தகவலறிந்த தேர்வுக்கு முன்னுரிமை அளிக்கும் நடவடிக்கை. இதனுடன் ஒப்பிடுக பழிவாங்கல் புகாரளித்ததற்காக அல்லது புகாரில் பங்கேற்றதற்காக ஏற்படுத்தும் பாதகமான நடத்தை."
+        "en": "Survivor-centred response — A response prioritising safety, dignity and informed choice within legal duties.\n\nRetaliation — Adverse treatment for reporting or participating in a complaint.",
+        "ta": "பாதிக்கப்பட்டவரை மையமாகக் கொண்ட நடவடிக்கை — சட்டக் கடமைகளுக்குள் பாதுகாப்பு, கண்ணியம், தகவலறிந்த தேர்வுக்கு முன்னுரிமை அளிக்கும் நடவடிக்கை.\n\nபழிவாங்கல் — புகாரளித்ததற்காக அல்லது புகாரில் பங்கேற்றதற்காக ஏற்படுத்தும் பாதகமான நடத்தை."
       }
     },
     "ve-ch11-xi-2": {
@@ -326,8 +326,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "Measures to prevent harm and respond appropriately to risks or abuse. Compare with Autonomy Capacity and freedom to make one's own decisions.",
-        "ta": "தீங்கைத் தடுத்து ஆபத்து அல்லது துன்புறுத்தலுக்கு உரிய நடவடிக்கை எடுக்கும் ஏற்பாடுகள். இதனுடன் ஒப்பிடுக தன்னாட்சி தனக்கான முடிவுகளை எடுக்கும் திறனும் சுதந்திரமும்."
+        "en": "Safeguarding — Measures to prevent harm and respond appropriately to risks or abuse.\n\nAutonomy — Capacity and freedom to make one's own decisions.",
+        "ta": "பாதுகாப்பு உறுதிப்படுத்தல் — தீங்கைத் தடுத்து ஆபத்து அல்லது துன்புறுத்தலுக்கு உரிய நடவடிக்கை எடுக்கும் ஏற்பாடுகள்.\n\nதன்னாட்சி — தனக்கான முடிவுகளை எடுக்கும் திறனும் சுதந்திரமும்."
       }
     },
     "ve-ch12-xi-2": {
@@ -356,8 +356,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "Processes reducing access to power, resources and participation. Compare with Pluralism Recognition and accommodation of diverse identities and convictions.",
-        "ta": "அதிகாரம், வளங்கள், பங்கேற்புக்கான அணுகலைக் குறைக்கும் செயல்முறைகள். இதனுடன் ஒப்பிடுக பன்மைத்துவம் பல்வேறு அடையாளங்களையும் நம்பிக்கைகளையும் அங்கீகரித்து இடமளித்தல்."
+        "en": "Marginalisation — Processes reducing access to power, resources and participation.\n\nPluralism — Recognition and accommodation of diverse identities and convictions.",
+        "ta": "விளிம்புநிலைக்குத் தள்ளப்படுதல் — அதிகாரம், வளங்கள், பங்கேற்புக்கான அணுகலைக் குறைக்கும் செயல்முறைகள்.\n\nபன்மைத்துவம் — பல்வேறு அடையாளங்களையும் நம்பிக்கைகளையும் அங்கீகரித்து இடமளித்தல்."
       }
     },
     "ve-ch13-xi-2": {
@@ -386,8 +386,8 @@
       ],
       "correctIndex": 0,
       "explanation": {
-        "en": "Design usable by the widest possible range of people. Compare with Reasonable accommodation Necessary individual adjustment within the applicable legal standard.",
-        "ta": "இயன்ற அளவு பலரும் பயன்படுத்தக்கூடிய வடிவமைப்பு. இதனுடன் ஒப்பிடுக தேவைக்கேற்ற நியாயமான ஏற்பாடு பொருந்தும் சட்டத் தரநிலைக்கு உட்பட்ட தேவையான தனிநபர் ஏற்பாடு."
+        "en": "Universal design — Design usable by the widest possible range of people.\n\nReasonable accommodation — Necessary individual adjustment within the applicable legal standard.",
+        "ta": "அனைவருக்குமான வடிவமைப்பு — இயன்ற அளவு பலரும் பயன்படுத்தக்கூடிய வடிவமைப்பு.\n\nதேவைக்கேற்ற நியாயமான ஏற்பாடு — பொருந்தும் சட்டத் தரநிலைக்கு உட்பட்ட தேவையான தனிநபர் ஏற்பாடு."
       }
     },
     "ve-ch14-xi-2": {
@@ -416,8 +416,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "New cases occurring within a defined population and period. Compare with Prevalence Proportion of a population with a condition at a defined time or period.",
-        "ta": "வரையறுக்கப்பட்ட மக்கள்தொகையிலும் காலத்திலும் புதிதாக நிகழும் பாதிப்புகள். இதனுடன் ஒப்பிடுக குறிப்பிட்ட காலத்தில் நிலவும் பாதிப்பின் விகிதம் குறிப்பிட்ட நேரத்தில் அல்லது காலத்தில் ஒரு நிலை கொண்ட மக்கள்தொகையின் விகிதம்."
+        "en": "Incidence — New cases occurring within a defined population and period.\n\nPrevalence — Proportion of a population with a condition at a defined time or period.",
+        "ta": "புதிதாக ஏற்படும் நிகழ்வுகள் — வரையறுக்கப்பட்ட மக்கள்தொகையிலும் காலத்திலும் புதிதாக நிகழும் பாதிப்புகள்.\n\nகுறிப்பிட்ட காலத்தில் நிலவும் பாதிப்பின் விகிதம் — குறிப்பிட்ட நேரத்தில் அல்லது காலத்தில் ஒரு நிலை கொண்ட மக்கள்தொகையின் விகிதம்."
       }
     },
     "ve-ch15-xi-2": {
@@ -446,8 +446,8 @@
       ],
       "correctIndex": 0,
       "explanation": {
-        "en": "Social devaluation associated with a characteristic or condition. Compare with Substance dependence A condition involving impaired control over substance use and associated features.",
-        "ta": "ஒரு பண்பு அல்லது நிலையின் காரணமாகச் சமூகத்தில் மதிப்பிழக்கச் செய்தல். இதனுடன் ஒப்பிடுக போதைப்பொருள் சார்புநிலை பொருள் பயன்பாட்டைக் கட்டுப்படுத்துவதில் குறைபாடு உள்ளிட்ட பண்புகள் கொண்ட நிலை."
+        "en": "Stigma — Social devaluation associated with a characteristic or condition.\n\nSubstance dependence — A condition involving impaired control over substance use and associated features.",
+        "ta": "சமூக இழிவுமுத்திரை — ஒரு பண்பு அல்லது நிலையின் காரணமாகச் சமூகத்தில் மதிப்பிழக்கச் செய்தல்.\n\nபோதைப்பொருள் சார்புநிலை — பொருள் பயன்பாட்டைக் கட்டுப்படுத்துவதில் குறைபாடு உள்ளிட்ட பண்புகள் கொண்ட நிலை."
       }
     },
     "ve-ch16-xi-2": {
@@ -476,8 +476,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "Poverty assessed through multiple specified deprivations rather than income alone. Compare with Capability A person's real opportunity to do or be something valued.",
-        "ta": "வருமானத்துடன் நின்றுவிடாமல் பல குறிப்பிட்ட பற்றாக்குறைகளின் வழியாக மதிப்பிடப்படும் வறுமை. இதனுடன் ஒப்பிடுக திறன்வாய்ப்பு மதிப்புடைய ஒரு செயலைச் செய்யவோ நிலையை அடையவோ ஒருவருக்குள்ள உண்மையான வாய்ப்பு."
+        "en": "Multidimensional poverty — Poverty assessed through multiple specified deprivations rather than income alone.\n\nCapability — A person's real opportunity to do or be something valued.",
+        "ta": "பலபரிமாண வறுமை — வருமானத்துடன் நின்றுவிடாமல் பல குறிப்பிட்ட பற்றாக்குறைகளின் வழியாக மதிப்பிடப்படும் வறுமை.\n\nதிறன்வாய்ப்பு — மதிப்புடைய ஒரு செயலைச் செய்யவோ நிலையை அடையவோ ஒருவருக்குள்ள உண்மையான வாய்ப்பு."
       }
     },
     "ve-ch17-xi-2": {
@@ -506,8 +506,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "Unemployed persons as a percentage of the labour force. Compare with Labour force Employed and unemployed persons meeting the survey definition.",
-        "ta": "தொழிலாளர் தொகுப்பில் வேலையற்றோரின் சதவீதம். இதனுடன் ஒப்பிடுக தொழிலாளர் தொகுப்பு ஆய்வு வரையறையின்படி வேலை செய்வோர் மற்றும் வேலையற்றோர் சேர்ந்த தொகுப்பு."
+        "en": "Unemployment rate — Unemployed persons as a percentage of the labour force.\n\nLabour force — Employed and unemployed persons meeting the survey definition.",
+        "ta": "வேலையின்மை விகிதம் — தொழிலாளர் தொகுப்பில் வேலையற்றோரின் சதவீதம்.\n\nதொழிலாளர் தொகுப்பு — ஆய்வு வரையறையின்படி வேலை செய்வோர் மற்றும் வேலையற்றோர் சேர்ந்த தொகுப்பு."
       }
     },
     "ve-ch18-xi-2": {
@@ -536,8 +536,8 @@
       ],
       "correctIndex": 3,
       "explanation": {
-        "en": "Assigning responsibility to an entire group without individual evidence. Compare with Communal harmony Peaceful, equitable coexistence across religious communities.",
-        "ta": "தனிநபர் சார்ந்த ஆதாரமின்றி ஒரு குழு முழுவதையும் பொறுப்புடையதாகக் கருதுதல். இதனுடன் ஒப்பிடுக மத நல்லிணக்கம் மதச் சமூகங்களிடையே அமைதியான, நியாயமான இணைவாழ்வு."
+        "en": "Collective blame — Assigning responsibility to an entire group without individual evidence.\n\nCommunal harmony — Peaceful, equitable coexistence across religious communities.",
+        "ta": "கூட்டாகக் குற்றம் சாட்டுதல் — தனிநபர் சார்ந்த ஆதாரமின்றி ஒரு குழு முழுவதையும் பொறுப்புடையதாகக் கருதுதல்.\n\nமத நல்லிணக்கம் — மதச் சமூகங்களிடையே அமைதியான, நியாயமான இணைவாழ்வு."
       }
     },
     "ve-ch19-xi-2": {
@@ -566,8 +566,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "Justifying public decisions with reasons accessible to citizens of different convictions. Compare with Civil society Voluntary collective activity outside direct state administration.",
-        "ta": "வேறுபட்ட நம்பிக்கையுடைய குடிமக்களும் புரிந்துகொள்ளும் காரணங்களால் பொதுமுடிவுகளை நியாயப்படுத்துதல். இதனுடன் ஒப்பிடுக குடிமைச் சமூகம் நேரடி அரசு நிர்வாகத்துக்கு வெளியே நிகழும் தன்னார்வக் கூட்டுச் செயல்பாடு."
+        "en": "Public reason — Justifying public decisions with reasons accessible to citizens of different convictions.\n\nCivil society — Voluntary collective activity outside direct state administration.",
+        "ta": "பொதுவில் நியாயப்படுத்தக்கூடிய காரணவிளக்கம் — வேறுபட்ட நம்பிக்கையுடைய குடிமக்களும் புரிந்துகொள்ளும் காரணங்களால் பொதுமுடிவுகளை நியாயப்படுத்துதல்.\n\nகுடிமைச் சமூகம் — நேரடி அரசு நிர்வாகத்துக்கு வெளியே நிகழும் தன்னார்வக் கூட்டுச் செயல்பாடு."
       }
     },
     "ve-ch20-xi-2": {
@@ -596,8 +596,8 @@
       ],
       "correctIndex": 0,
       "explanation": {
-        "en": "Selection of information for publication or distribution. Compare with Mass media Communication channels reaching large audiences.",
-        "ta": "வெளியீடு அல்லது பரவலுக்கான தகவலைத் தேர்ந்தெடுத்தல். இதனுடன் ஒப்பிடுக வெகுமக்கள் ஊடகம் பெருமளவு மக்களைச் சென்றடையும் தகவல்தொடர்பு வழிகள்."
+        "en": "Gatekeeping — Selection of information for publication or distribution.\n\nMass media — Communication channels reaching large audiences.",
+        "ta": "செய்தித் தேர்வு — வெளியீடு அல்லது பரவலுக்கான தகவலைத் தேர்ந்தெடுத்தல்.\n\nவெகுமக்கள் ஊடகம் — பெருமளவு மக்களைச் சென்றடையும் தகவல்தொடர்பு வழிகள்."
       }
     },
     "ve-ch21-xi-2": {
@@ -626,8 +626,8 @@
       ],
       "correctIndex": 0,
       "explanation": {
-        "en": "Investigating a source through independent external evidence. Compare with Provenance Information about the origin and history of an item or record.",
-        "ta": "சுயாதீனப் பிற ஆதாரங்கள் மூலம் ஒரு தகவல் மூலத்தை ஆராய்தல். இதனுடன் ஒப்பிடுக மூலப் பதிவுத் தொடர் ஒரு பொருள் அல்லது பதிவின் தோற்றம் மற்றும் வரலாறு பற்றிய தகவல்."
+        "en": "Lateral reading — Investigating a source through independent external evidence.\n\nProvenance — Information about the origin and history of an item or record.",
+        "ta": "ஒப்பிட்டு வாசித்தல் — சுயாதீனப் பிற ஆதாரங்கள் மூலம் ஒரு தகவல் மூலத்தை ஆராய்தல்.\n\nமூலப் பதிவுத் தொடர் — ஒரு பொருள் அல்லது பதிவின் தோற்றம் மற்றும் வரலாறு பற்றிய தகவல்."
       }
     },
     "ve-ch22-xi-2": {
@@ -656,8 +656,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "Distortion of an observed association by a factor linked to both exposure and outcome. Compare with Reverse causation The possibility that the presumed outcome influences the presumed cause.",
-        "ta": "ஆய்வுக்குரிய காரணி மற்றும் விளைவு இரண்டுடனும் தொடர்புடைய மற்றொரு காரணியால் காணப்படும் தொடர்பு திரிபடைதல். இதனுடன் ஒப்பிடுக தலைகீழ்க் காரணத் தொடர்பு விளைவாகக் கருதப்படுவது காரணமாகக் கருதப்படுவதைப் பாதிக்கும் சாத்தியம்."
+        "en": "Confounding — Distortion of an observed association by a factor linked to both exposure and outcome.\n\nReverse causation — The possibility that the presumed outcome influences the presumed cause.",
+        "ta": "குழப்புக் காரணியின் தாக்கம் — ஆய்வுக்குரிய காரணி மற்றும் விளைவு இரண்டுடனும் தொடர்புடைய மற்றொரு காரணியால் காணப்படும் தொடர்பு திரிபடைதல்.\n\nதலைகீழ்க் காரணத் தொடர்பு — விளைவாகக் கருதப்படுவது காரணமாகக் கருதப்படுவதைப் பாதிக்கும் சாத்தியம்."
       }
     },
     "ve-ch23-xi-2": {
@@ -686,8 +686,8 @@
       ],
       "correctIndex": 3,
       "explanation": {
-        "en": "The manner in which an issue is presented and interpreted. Compare with Engagement metric Measure of interaction such as views, reactions or comments.",
-        "ta": "ஒரு பிரச்சினை சித்திரிக்கப்பட்டு விளக்கப்படும் முறை. இதனுடன் ஒப்பிடுக பயனர் ஈடுபாட்டுக் குறியீடு பார்வைகள், எதிர்வினைகள், கருத்துகள் போன்ற தொடர்பாடலை அளவிடும் குறியீடு."
+        "en": "Framing — The manner in which an issue is presented and interpreted.\n\nEngagement metric — Measure of interaction such as views, reactions or comments.",
+        "ta": "செய்திச் சட்டகம் — ஒரு பிரச்சினை சித்திரிக்கப்பட்டு விளக்கப்படும் முறை.\n\nபயனர் ஈடுபாட்டுக் குறியீடு — பார்வைகள், எதிர்வினைகள், கருத்துகள் போன்ற தொடர்பாடலை அளவிடும் குறியீடு."
       }
     },
     "ve-ch24-xi-2": {
@@ -716,8 +716,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "A design that makes recurring payments easy to start but difficult to stop. Compare with Recurring price The price payable in each recurring billing period.",
-        "ta": "தொடர்ச்சிக் கட்டணத்தைத் தொடங்க எளிதாகவும் நிறுத்தக் கடினமாகவும் செய்யும் வடிவமைப்பு. இதனுடன் ஒப்பிடுக தொடர்ச்சிக் கட்டணம் ஒவ்வொரு தொடர்ச்சிக் கட்டணக் காலத்திலும் செலுத்த வேண்டிய விலை."
+        "en": "Subscription trap — A design that makes recurring payments easy to start but difficult to stop.\n\nRecurring price — The price payable in each recurring billing period.",
+        "ta": "சந்தா வலை — தொடர்ச்சிக் கட்டணத்தைத் தொடங்க எளிதாகவும் நிறுத்தக் கடினமாகவும் செய்யும் வடிவமைப்பு.\n\nதொடர்ச்சிக் கட்டணம் — ஒவ்வொரு தொடர்ச்சிக் கட்டணக் காலத்திலும் செலுத்த வேண்டிய விலை."
       }
     },
     "ve-ch25-xi-2": {
@@ -746,8 +746,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "Inequality in access, skills and meaningful use of digital technologies. Compare with Globalisation Intensification of connections across national borders.",
-        "ta": "மின்னணுத் தொழில்நுட்ப அணுகல், திறன், பயனுள்ள பயன்பாட்டில் சமமின்மை. இதனுடன் ஒப்பிடுக உலகமயமாக்கல் தேசிய எல்லைகளைக் கடந்த தொடர்புகளின் தீவிரமடைதல்."
+        "en": "Digital divide — Inequality in access, skills and meaningful use of digital technologies.\n\nGlobalisation — Intensification of connections across national borders.",
+        "ta": "எண்ணிம அணுகல் இடைவெளி — மின்னணுத் தொழில்நுட்ப அணுகல், திறன், பயனுள்ள பயன்பாட்டில் சமமின்மை.\n\nஉலகமயமாக்கல் — தேசிய எல்லைகளைக் கடந்த தொடர்புகளின் தீவிரமடைதல்."
       }
     },
     "ve-ch26-xi-2": {
@@ -776,8 +776,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "Consistency between ethical commitments and conduct. Compare with Ethics Systematic reasoning about right conduct and responsibilities.",
-        "ta": "அறக் கடப்பாடுகளுக்கும் நடத்தைக்கும் இடையிலான ஒத்திசைவு. இதனுடன் ஒப்பிடுக அறநெறி சரியான நடத்தை, பொறுப்புகள் குறித்த முறையான அறச் சிந்தனை."
+        "en": "Integrity — Consistency between ethical commitments and conduct.\n\nEthics — Systematic reasoning about right conduct and responsibilities.",
+        "ta": "நேர்மை — அறக் கடப்பாடுகளுக்கும் நடத்தைக்கும் இடையிலான ஒத்திசைவு.\n\nஅறநெறி — சரியான நடத்தை, பொறுப்புகள் குறித்த முறையான அறச் சிந்தனை."
       }
     },
     "ve-ch27-xi-2": {
@@ -806,8 +806,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "Mutual responsiveness and exchange, not necessarily identical contributions. Compare with Autonomy Capacity and freedom to make one's own decisions.",
-        "ta": "ஒரே அளவு பங்களிப்பு என்ற கட்டாயமின்றிப் பரஸ்பரம் பதிலளித்தலும் பங்களித்தலும். இதனுடன் ஒப்பிடுக தன்னாட்சி தனக்கான முடிவுகளை எடுக்கும் திறனும் சுதந்திரமும்."
+        "en": "Reciprocity — Mutual responsiveness and exchange, not necessarily identical contributions.\n\nAutonomy — Capacity and freedom to make one's own decisions.",
+        "ta": "பரஸ்பரப் பொறுப்பு — ஒரே அளவு பங்களிப்பு என்ற கட்டாயமின்றிப் பரஸ்பரம் பதிலளித்தலும் பங்களித்தலும்.\n\nதன்னாட்சி — தனக்கான முடிவுகளை எடுக்கும் திறனும் சுதந்திரமும்."
       }
     },
     "ve-ch28-xi-2": {
@@ -836,8 +836,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "Lawful individual or collective participation in addressing public concerns. Compare with Collective action Coordinated efforts by people towards a shared objective.",
-        "ta": "பொதுப் பிரச்சினைகளைத் தீர்க்கும் சட்டப்படியான தனிநபர் அல்லது கூட்டுப் பங்கேற்பு. இதனுடன் ஒப்பிடுக கூட்டுச் செயல்பாடு பொதுவான நோக்கத்தை அடைய மக்கள் ஒருங்கிணைந்து செயல்படுதல்."
+        "en": "Civic action — Lawful individual or collective participation in addressing public concerns.\n\nCollective action — Coordinated efforts by people towards a shared objective.",
+        "ta": "குடிமைச் செயல்பாடு — பொதுப் பிரச்சினைகளைத் தீர்க்கும் சட்டப்படியான தனிநபர் அல்லது கூட்டுப் பங்கேற்பு.\n\nகூட்டுச் செயல்பாடு — பொதுவான நோக்கத்தை அடைய மக்கள் ஒருங்கிணைந்து செயல்படுதல்."
       }
     },
     "ve-ch29-xi-2": {
@@ -866,8 +866,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "The ability of people to interpret, maintain or change cultural expressions. Compare with Pluralism Recognition and accommodation of diverse identities and convictions.",
-        "ta": "பண்பாட்டு வெளிப்பாடுகளை விளக்க, பேண அல்லது மாற்ற மக்களுக்குள்ள ஆற்றல். இதனுடன் ஒப்பிடுக பன்மைத்துவம் பல்வேறு அடையாளங்களையும் நம்பிக்கைகளையும் அங்கீகரித்து இடமளித்தல்."
+        "en": "Cultural agency — The ability of people to interpret, maintain or change cultural expressions.\n\nPluralism — Recognition and accommodation of diverse identities and convictions.",
+        "ta": "பண்பாட்டுத் தன்னாட்சி ஆற்றல் — பண்பாட்டு வெளிப்பாடுகளை விளக்க, பேண அல்லது மாற்ற மக்களுக்குள்ள ஆற்றல்.\n\nபன்மைத்துவம் — பல்வேறு அடையாளங்களையும் நம்பிக்கைகளையும் அங்கீகரித்து இடமளித்தல்."
       }
     },
     "ve-ch30-xi-2": {
@@ -896,8 +896,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "Misleading manipulation or omission of research materials, data or results. Compare with Fabrication Inventing data or results and recording or reporting them as genuine.",
-        "ta": "ஆய்வுப் பொருட்கள், தரவுகள் அல்லது முடிவுகளைத் தவறாக வழிநடத்தும் வகையில் மாற்றுதல் அல்லது நீக்குதல். இதனுடன் ஒப்பிடுக போலித் தரவு உருவாக்குதல் இல்லாத தரவு அல்லது முடிவுகளை உருவாக்கி உண்மையானவைபோல் பதிவுசெய்தல் அல்லது அறிவித்தல்."
+        "en": "Falsification — Misleading manipulation or omission of research materials, data or results.\n\nFabrication — Inventing data or results and recording or reporting them as genuine.",
+        "ta": "தரவுத் திரிப்பு — ஆய்வுப் பொருட்கள், தரவுகள் அல்லது முடிவுகளைத் தவறாக வழிநடத்தும் வகையில் மாற்றுதல் அல்லது நீக்குதல்.\n\nபோலித் தரவு உருவாக்குதல் — இல்லாத தரவு அல்லது முடிவுகளை உருவாக்கி உண்மையானவைபோல் பதிவுசெய்தல் அல்லது அறிவித்தல்."
       }
     },
     "ve-ch01-xi-4": {
@@ -926,8 +926,8 @@
       ],
       "correctIndex": 3,
       "explanation": {
-        "en": "A common schedule may affect students differently. It balances fair access with staffing constraints and measures actual benefit.",
-        "ta": "ஒரே நேர அட்டவணை மாணவர்களை வெவ்வேறு விதமாகப் பாதிக்கலாம். பணியாளர் பற்றாக்குறையைக் கருத்தில் கொண்டே நியாயமான பயன்பாட்டு வாய்ப்பை ஏற்படுத்தி, அதன் பயனை அளவிடுகிறது."
+        "en": "A common schedule may affect students differently.\n\nA better response — Survey actual use, trial a staggered opening schedule and review the results. It balances fair access with staffing constraints and measures actual benefit.",
+        "ta": "ஒரே நேர அட்டவணை மாணவர்களை வெவ்வேறு விதமாகப் பாதிக்கலாம்.\n\nசிறந்த அணுகுமுறை — மாணவர்களின் பயன்பாட்டை ஆய்வு செய்து, மாறுபட்ட நேர அட்டவணையைச் சோதித்து அதன் விளைவை மதிப்பிடுதல். பணியாளர் பற்றாக்குறையைக் கருத்தில் கொண்டே நியாயமான பயன்பாட்டு வாய்ப்பை ஏற்படுத்தி, அதன் பயனை அளவிடுகிறது."
       }
     },
     "ve-ch02-xi-4": {
@@ -956,8 +956,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "It overlooks different applicant totals. A awards more in number, but B has a higher award rate. Neither measure alone establishes fairness.",
-        "ta": "விண்ணப்பதாரர்களின் மாறுபட்ட மொத்த எண்ணிக்கையைப் புறக்கணிக்கிறது. A அதிக எண்ணிக்கையில் வழங்குகிறது; B இன் வழங்கல் விகிதம் அதிகம். எந்த அளவீடும் தனித்து நியாயத்தை நிரூபிக்காது."
+        "en": "It overlooks different applicant totals.\n\nA better response — Report counts and rates, then compare eligibility and funding. A awards more in number, but B has a higher award rate. Neither measure alone establishes fairness.",
+        "ta": "விண்ணப்பதாரர்களின் மாறுபட்ட மொத்த எண்ணிக்கையைப் புறக்கணிக்கிறது.\n\nசிறந்த அணுகுமுறை — எண்ணிக்கைகளையும் விகிதங்களையும் தெரிவித்து, தகுதி விதிகளையும் நிதியையும் ஒப்பிடுதல். A அதிக எண்ணிக்கையில் வழங்குகிறது; B இன் வழங்கல் விகிதம் அதிகம். எந்த அளவீடும் தனித்து நியாயத்தை நிரூபிக்காது."
       }
     },
     "ve-ch03-xi-4": {
@@ -986,8 +986,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "Identical rules can preserve unequal access. Check whether travel is essential. This addresses the barrier while preserving learning outcomes.",
-        "ta": "ஒரே விதி சமமற்ற அணுகலைத் தொடரச் செய்யலாம். பயணம் அவசியமா என ஆராய்க. கற்றல் இலக்குகளைப் பேணியபடியே தடையை நீக்குகிறது."
+        "en": "Identical rules can preserve unequal access. Check whether travel is essential.\n\nA better response — Review costs with students, arrange support or equivalent placements and use common assessment criteria. This addresses the barrier while preserving learning outcomes.",
+        "ta": "ஒரே விதி சமமற்ற அணுகலைத் தொடரச் செய்யலாம். பயணம் அவசியமா என ஆராய்க.\n\nசிறந்த அணுகுமுறை — மாணவர்களுடன் செலவை ஆராய்ந்து ஆதரவு அல்லது சமமான மாற்று இடங்களை ஏற்பாடு செய்து ஒரே மதிப்பீட்டு அளவுகோலைப் பயன்படுத்துதல். கற்றல் இலக்குகளைப் பேணியபடியே தடையை நீக்குகிறது."
       }
     },
     "ve-ch04-xi-4": {
@@ -1016,8 +1016,8 @@
       ],
       "correctIndex": 0,
       "explanation": {
-        "en": "It may shift the burden to the excluded person and leave the cause unaddressed. This takes the complaint seriously without prejudging the facts.",
-        "ta": "விலக்கப்பட்டவரின் மீதே சுமையைச் சுமத்தி காரணத்தைத் தீர்க்காமல் விடலாம். உண்மைகளை முன்கூட்டியே தீர்மானிக்காமல் புகாரை உரிய கவனத்துடன் கையாள்கிறது."
+        "en": "It may shift the burden to the excluded person and leave the cause unaddressed.\n\nA better response — Ensure immediate access and safety, record the report privately and follow the college's fair grievance procedure. This takes the complaint seriously without prejudging the facts.",
+        "ta": "விலக்கப்பட்டவரின் மீதே சுமையைச் சுமத்தி காரணத்தைத் தீர்க்காமல் விடலாம்.\n\nசிறந்த அணுகுமுறை — உடனடிப் பயன்பாட்டு வாய்ப்பையும் பாதுகாப்பையும் உறுதிசெய்து, புகாரைத் தனிப்பட்ட முறையில் பதிவுசெய்து கல்லூரியின் நியாயமான குறைதீர்ப்பு முறையைப் பின்பற்றுதல். உண்மைகளை முன்கூட்டியே தீர்மானிக்காமல் புகாரை உரிய கவனத்துடன் கையாள்கிறது."
       }
     },
     "ve-ch05-xi-4": {
@@ -1046,8 +1046,8 @@
       ],
       "correctIndex": 0,
       "explanation": {
-        "en": "Efficiency alone does not establish equal learning opportunity. All members can develop both leadership and supporting skills.",
-        "ta": "செயல்திறன் மட்டும் சமமான கற்றல் வாய்ப்பை உறுதிசெய்யாது. அனைவரும் தலைமை மற்றும் துணைப் பணித் திறன்களை வளர்த்துக்கொள்ள முடியும்."
+        "en": "Efficiency alone does not establish equal learning opportunity.\n\nA better response — Rotate roles, provide practice and allow individuals to express preferences. All members can develop both leadership and supporting skills.",
+        "ta": "செயல்திறன் மட்டும் சமமான கற்றல் வாய்ப்பை உறுதிசெய்யாது.\n\nசிறந்த அணுகுமுறை — பொறுப்புகளைச் சுழற்சி முறையில் பகிர்ந்து பயிற்சியளித்து தனிநபர் விருப்பங்களைத் தெரிவிக்க வாய்ப்பளித்தல். அனைவரும் தலைமை மற்றும் துணைப் பணித் திறன்களை வளர்த்துக்கொள்ள முடியும்."
       }
     },
     "ve-ch06-xi-4": {
@@ -1076,8 +1076,8 @@
       ],
       "correctIndex": 0,
       "explanation": {
-        "en": "Praise does not establish historical causation. Reform is a historical process involving intersecting movements and institutions.",
-        "ta": "பாராட்டு வரலாற்றுக் காரணத்தை நிரூபிக்காது. சீர்திருத்தம் பல இயக்கங்களும் நிறுவனங்களும் இணையும் வரலாற்றுச் செயல்முறை."
+        "en": "Praise does not establish historical causation.\n\nA better response — Use a timeline with multiple actors, primary sources and limitations. Reform is a historical process involving intersecting movements and institutions.",
+        "ta": "பாராட்டு வரலாற்றுக் காரணத்தை நிரூபிக்காது.\n\nசிறந்த அணுகுமுறை — பல தரப்பினரையும் முதன்மை ஆதாரங்களையும் வரம்புகளையும் கொண்ட காலவரிசையைப் பயன்படுத்துதல். சீர்திருத்தம் பல இயக்கங்களும் நிறுவனங்களும் இணையும் வரலாற்றுச் செயல்முறை."
       }
     },
     "ve-ch07-xi-4": {
@@ -1106,8 +1106,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "Deterrence does not automatically justify degrading treatment. Accountability and human dignity can coexist.",
-        "ta": "பிறரைத் தடுக்கும் நோக்கம் இழிவான நடத்தையைத் தானாக நியாயப்படுத்தாது. பொறுப்புக்கூறலும் மனிதக் கண்ணியமும் இணைந்து நிலவ முடியும்."
+        "en": "Deterrence does not automatically justify degrading treatment.\n\nA better response — Use a fair disciplinary process and proportionate corrective measures without humiliation. Accountability and human dignity can coexist.",
+        "ta": "பிறரைத் தடுக்கும் நோக்கம் இழிவான நடத்தையைத் தானாக நியாயப்படுத்தாது.\n\nசிறந்த அணுகுமுறை — அவமானப்படுத்தாமல் நியாயமான ஒழுங்கு நடவடிக்கையையும் அளவுக்கேற்ற திருத்த நடவடிக்கையையும் பின்பற்றுதல். பொறுப்புக்கூறலும் மனிதக் கண்ணியமும் இணைந்து நிலவ முடியும்."
       }
     },
     "ve-ch08-xi-4": {
@@ -1136,8 +1136,8 @@
       ],
       "correctIndex": 3,
       "explanation": {
-        "en": "Attendance is not agreement or influence. Meaningful participation requires a realistic chance to influence decisions.",
-        "ta": "கலந்துகொள்வது ஒப்புதலையோ தாக்கத்தையோ குறிக்காது. பொருளுள்ள பங்கேற்புக்கு முடிவுகளில் தாக்கம் செலுத்தும் உண்மையான வாய்ப்பு தேவை."
+        "en": "Attendance is not agreement or influence.\n\nA better response — Consult affected students before finalising future revisions and publish reasons for decisions. Meaningful participation requires a realistic chance to influence decisions.",
+        "ta": "கலந்துகொள்வது ஒப்புதலையோ தாக்கத்தையோ குறிக்காது.\n\nசிறந்த அணுகுமுறை — எதிர்காலத் திருத்தங்களை இறுதிசெய்வதற்கு முன் பாதிக்கப்படும் மாணவர்களுடன் ஆலோசித்து முடிவுகளுக்கான காரணங்களை வெளியிடுதல். பொருளுள்ள பங்கேற்புக்கு முடிவுகளில் தாக்கம் செலுத்தும் உண்மையான வாய்ப்பு தேவை."
       }
     },
     "ve-ch09-xi-4": {
@@ -1166,8 +1166,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "This overlooks High Court writ jurisdiction and other remedies. Articles 32 and 226 have distinct scopes; facts and procedure matter.",
-        "ta": "உயர்நீதிமன்றப் பேராணை அதிகாரத்தையும் பிற தீர்வுகளையும் இது புறக்கணிக்கிறது. 32, 226ஆம் உறுப்புகளின் அதிகார வரம்புகள் வேறுபடுகின்றன; உண்மைகளும் நடைமுறையும் முக்கியம்."
+        "en": "This overlooks High Court writ jurisdiction and other remedies.\n\nA better response — Seek qualified legal advice about available remedies, including relevant High Court and Supreme Court jurisdiction. Articles 32 and 226 have distinct scopes; facts and procedure matter.",
+        "ta": "உயர்நீதிமன்றப் பேராணை அதிகாரத்தையும் பிற தீர்வுகளையும் இது புறக்கணிக்கிறது.\n\nசிறந்த அணுகுமுறை — உயர்நீதிமன்றம், உச்சநீதிமன்றம் உள்ளிட்ட பொருந்தும் தீர்வு வழிகள் குறித்து தகுதியான சட்ட ஆலோசனையைப் பெறுதல். 32, 226ஆம் உறுப்புகளின் அதிகார வரம்புகள் வேறுபடுகின்றன; உண்மைகளும் நடைமுறையும் முக்கியம்."
       }
     },
     "ve-ch10-xi-4": {
@@ -1196,8 +1196,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "Public disclosure may expose the student and undermine privacy and a fair process. This respects agency and safety while allowing appropriate action. Explain any limits to confidentiality.",
-        "ta": "பொதுவில் வெளியிடுதல் மாணவரின் தனியுரிமையையும் நியாயமான நடைமுறையையும் பாதிக்கலாம். இது தன்னாட்சியையும் பாதுகாப்பையும் மதித்து உரிய நடவடிக்கைக்கு வழிவகுக்கும். தகவல் ரகசியத்திற்கான வரம்புகளையும் விளக்குக."
+        "en": "Public disclosure may expose the student and undermine privacy and a fair process.\n\nA better response — Listen without blame, check immediate safety, explain confidential support and applicable institutional complaint routes. This respects agency and safety while allowing appropriate action. Explain any limits to confidentiality.",
+        "ta": "பொதுவில் வெளியிடுதல் மாணவரின் தனியுரிமையையும் நியாயமான நடைமுறையையும் பாதிக்கலாம்.\n\nசிறந்த அணுகுமுறை — குற்றம் சாட்டாமல் கேட்டறிந்து உடனடிப் பாதுகாப்பை உறுதிசெய்து தனியுரிமையுடன் கிடைக்கும் ஆதரவையும் பொருந்தும் நிறுவனப் புகார் வழிகளையும் விளக்குதல். இது தன்னாட்சியையும் பாதுகாப்பையும் மதித்து உரிய நடவடிக்கைக்கு வழிவகுக்கும். தகவல் ரகசியத்திற்கான வரம்புகளையும் விளக்குக."
       }
     },
     "ve-ch11-xi-4": {
@@ -1226,8 +1226,8 @@
       ],
       "correctIndex": 3,
       "explanation": {
-        "en": "Participation does not transfer adult responsibility to children. Children's views matter alongside adult safeguarding responsibilities.",
-        "ta": "பங்கேற்பு என்பது பெரியவர்களின் பொறுப்பைக் குழந்தைகளிடம் மாற்றுவதல்ல. பெரியவர்களின் பாதுகாப்புப் பொறுப்புடன் குழந்தைகளின் கருத்துகளும் முக்கியம்."
+        "en": "Participation does not transfer adult responsibility to children.\n\nA better response — Invite age-appropriate suggestions, assess safety and explain the final plan. Children's views matter alongside adult safeguarding responsibilities.",
+        "ta": "பங்கேற்பு என்பது பெரியவர்களின் பொறுப்பைக் குழந்தைகளிடம் மாற்றுவதல்ல.\n\nசிறந்த அணுகுமுறை — வயதுக்கேற்ற முறையில் கருத்துகளைப் பெற்று பாதுகாப்பை மதிப்பிட்டு இறுதித் திட்டத்தை விளக்குதல். பெரியவர்களின் பாதுகாப்புப் பொறுப்புடன் குழந்தைகளின் கருத்துகளும் முக்கியம்."
       }
     },
     "ve-ch12-xi-4": {
@@ -1256,8 +1256,8 @@
       ],
       "correctIndex": 3,
       "explanation": {
-        "en": "This overlooks actual communication barriers. Access improves without requiring people to abandon their linguistic identity.",
-        "ta": "நடைமுறைத் தகவல்தொடர்புத் தடைகளை இது புறக்கணிக்கிறது. மொழி அடையாளத்தைக் கைவிட வேண்டிய கட்டாயமின்றி அணுகல் மேம்படுகிறது."
+        "en": "This overlooks actual communication barriers.\n\nA better response — Provide understandable translated instructions or trained assistance where feasible. Access improves without requiring people to abandon their linguistic identity.",
+        "ta": "நடைமுறைத் தகவல்தொடர்புத் தடைகளை இது புறக்கணிக்கிறது.\n\nசிறந்த அணுகுமுறை — சாத்தியமான இடங்களில் புரியக்கூடிய மொழிபெயர்ப்பு அறிவுறுத்தல்களை அல்லது பயிற்சி பெற்ற உதவியை வழங்குதல். மொழி அடையாளத்தைக் கைவிட வேண்டிய கட்டாயமின்றி அணுகல் மேம்படுகிறது."
       }
     },
     "ve-ch13-xi-4": {
@@ -1286,8 +1286,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "It may change the intended learning outcomes. It provides access to the same learning content.",
-        "ta": "மதிப்பிட வேண்டிய கற்றல் விளைவுகளை மாற்றிவிடலாம். அதே கற்றல் உள்ளடக்கத்தைப் பயன்படுத்த வாய்ப்பளிக்கிறது."
+        "en": "It may change the intended learning outcomes.\n\nA better response — Supply properly structured selectable text and test accessibility with the learner. It provides access to the same learning content.",
+        "ta": "மதிப்பிட வேண்டிய கற்றல் விளைவுகளை மாற்றிவிடலாம்.\n\nசிறந்த அணுகுமுறை — சரியான கட்டமைப்புடன் தேர்ந்தெடுக்கக்கூடிய உரையை வழங்கி மாணவருடன் அணுகல் வசதியைச் சோதித்தல். அதே கற்றல் உள்ளடக்கத்தைப் பயன்படுத்த வாய்ப்பளிக்கிறது."
       }
     },
     "ve-ch14-xi-4": {
@@ -1316,8 +1316,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "Reports and actual incidence are not identical. More reports may reflect better detection rather than more incidents.",
-        "ta": "புகார்களும் உண்மையான நிகழ்வுகளும் ஒன்றல்ல. அதிகப் புகார்கள் நிகழ்வுகள் அதிகரித்ததைவிட சிறப்பாகக் கண்டறியப்படுவதைக் குறிக்கலாம்."
+        "en": "Reports and actual incidence are not identical.\n\nA better response — Investigate reporting access, anonymous surveys and incident severity before inferring a trend. More reports may reflect better detection rather than more incidents.",
+        "ta": "புகார்களும் உண்மையான நிகழ்வுகளும் ஒன்றல்ல.\n\nசிறந்த அணுகுமுறை — போக்கைத் தீர்மானிக்கும் முன் புகார் அளிக்கும் வசதி, அடையாளமற்ற ஆய்வு, நிகழ்வுகளின் தீவிரம் ஆகியவற்றை ஆராய்தல். அதிகப் புகார்கள் நிகழ்வுகள் அதிகரித்ததைவிட சிறப்பாகக் கண்டறியப்படுவதைக் குறிக்கலாம்."
       }
     },
     "ve-ch15-xi-4": {
@@ -1346,8 +1346,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "A promise is not treatment; abrupt cessation can be dangerous in some cases of dependence. Support and professional care address harm without treating dependence as a moral failure.",
-        "ta": "உறுதிமொழி சிகிச்சையல்ல; சில சார்புநிலைகளில் திடீரென நிறுத்துவது ஆபத்தாகலாம். சார்புநிலையை அறநெறித் தோல்வியாகக் கருதாமல் ஆதரவும் மருத்துவ உதவியும் தீங்கைக் கையாள்கின்றன."
+        "en": "A promise is not treatment; abrupt cessation can be dangerous in some cases of dependence.\n\nA better response — Listen respectfully and encourage assessment by qualified health professionals; respond urgently to immediate danger. Support and professional care address harm without treating dependence as a moral failure.",
+        "ta": "உறுதிமொழி சிகிச்சையல்ல; சில சார்புநிலைகளில் திடீரென நிறுத்துவது ஆபத்தாகலாம்.\n\nசிறந்த அணுகுமுறை — மதிப்புடன் கேட்டறிந்து தகுதியான மருத்துவ நிபுணரின் மதிப்பீட்டைப் பெற ஊக்குவிக்கவும்; உடனடி ஆபத்து இருந்தால் அவசர உதவி பெறவும். சார்புநிலையை அறநெறித் தோல்வியாகக் கருதாமல் ஆதரவும் மருத்துவ உதவியும் தீங்கைக் கையாள்கின்றன."
       }
     },
     "ve-ch16-xi-4": {
@@ -1376,8 +1376,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "Non-participation may reflect barriers rather than ineligibility. It addresses transaction costs that block effective access.",
-        "ta": "பங்கேற்காமை தகுதியின்மையைவிட தடைகளைக் குறிக்கலாம். உரிய பயனைப் பெறத் தடையாகும் நடைமுறைச் செலவுகளைக் குறைக்கிறது."
+        "en": "Non-participation may reflect barriers rather than ineligibility.\n\nA better response — Simplify necessary steps, offer local assistance and monitor successful completion. It addresses transaction costs that block effective access.",
+        "ta": "பங்கேற்காமை தகுதியின்மையைவிட தடைகளைக் குறிக்கலாம்.\n\nசிறந்த அணுகுமுறை — அவசியமான படிநிலைகளை எளிமைப்படுத்தி உள்ளூரில் உதவி வழங்கி விண்ணப்ப நிறைவை கண்காணித்தல். உரிய பயனைப் பெறத் தடையாகும் நடைமுறைச் செலவுகளைக் குறைக்கிறது."
       }
     },
     "ve-ch17-xi-4": {
@@ -1406,8 +1406,8 @@
       ],
       "correctIndex": 0,
       "explanation": {
-        "en": "Part-time work is not identical to unemployment. Employment status alone may conceal time-related underemployment.",
-        "ta": "பகுதிநேர வேலை வேலையின்மைக்குச் சமமல்ல. வேலை நிலை மட்டும் நேரம் சார்ந்த போதாமையான வேலைவாய்ப்பை மறைக்கலாம்."
+        "en": "Part-time work is not identical to unemployment.\n\nA better response — Examine hours, desire and availability for extra work alongside employment status. Employment status alone may conceal time-related underemployment.",
+        "ta": "பகுதிநேர வேலை வேலையின்மைக்குச் சமமல்ல.\n\nசிறந்த அணுகுமுறை — வேலை நிலைக்கு இணையாக வேலை நேரம், கூடுதல் வேலை விருப்பம், அதற்கான நேரவசதி ஆகியவற்றை ஆராய்தல். வேலை நிலை மட்டும் நேரம் சார்ந்த போதாமையான வேலைவாய்ப்பை மறைக்கலாம்."
       }
     },
     "ve-ch18-xi-4": {
@@ -1436,8 +1436,8 @@
       ],
       "correctIndex": 0,
       "explanation": {
-        "en": "Even a warning can amplify an unverified allegation. This reduces amplification and prioritises lawful safety measures.",
-        "ta": "எச்சரிக்கைகூட உறுதிப்படுத்தப்படாத குற்றச்சாட்டைப் பரப்பலாம். இது வதந்திப் பரவலைக் குறைத்து சட்டப்படியான பாதுகாப்புக்கு முன்னுரிமை அளிக்கிறது."
+        "en": "Even a warning can amplify an unverified allegation.\n\nA better response — Do not forward; seek verified information and report credible immediate safety threats to responsible authorities. This reduces amplification and prioritises lawful safety measures.",
+        "ta": "எச்சரிக்கைகூட உறுதிப்படுத்தப்படாத குற்றச்சாட்டைப் பரப்பலாம்.\n\nசிறந்த அணுகுமுறை — மீளப் பகிராமல் உறுதிப்படுத்தப்பட்ட தகவலைத் தேடி, நம்பத்தக்க உடனடி அச்சுறுத்தலை உரிய அதிகாரிகளிடம் தெரிவிப்பது. இது வதந்திப் பரவலைக் குறைத்து சட்டப்படியான பாதுகாப்புக்கு முன்னுரிமை அளிக்கிறது."
       }
     },
     "ve-ch19-xi-4": {
@@ -1466,8 +1466,8 @@
       ],
       "correctIndex": 3,
       "explanation": {
-        "en": "Personal belief is not by itself a reason to exclude civic participation. Different personal motivations can coexist with equal civic treatment.",
-        "ta": "தனிப்பட்ட நம்பிக்கை மட்டும் குடிமைப் பங்கேற்பிலிருந்து விலக்கக் காரணமல்ல. வெவ்வேறு தனிப்பட்ட உந்துதல்கள் சமமான குடிமை அணுகுமுறையுடன் இணைந்து நிலவலாம்."
+        "en": "Personal belief is not by itself a reason to exclude civic participation.\n\nA better response — Evaluate the plan using shared public criteria of need, safety and fair distribution. Different personal motivations can coexist with equal civic treatment.",
+        "ta": "தனிப்பட்ட நம்பிக்கை மட்டும் குடிமைப் பங்கேற்பிலிருந்து விலக்கக் காரணமல்ல.\n\nசிறந்த அணுகுமுறை — தேவை, பாதுகாப்பு, நியாயமான பகிர்வு ஆகிய பொதுவான அளவுகோல்களால் திட்டத்தை மதிப்பிடுதல். வெவ்வேறு தனிப்பட்ட உந்துதல்கள் சமமான குடிமை அணுகுமுறையுடன் இணைந்து நிலவலாம்."
       }
     },
     "ve-ch20-xi-4": {
@@ -1496,8 +1496,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "Readers of the original may remain misinformed. A correction must reach the audience exposed to the error.",
-        "ta": "மூலப் பதிவைப் படித்தவர்கள் தவறான தகவலுடன் இருக்கலாம். பிழையான தகவலைப் பெற்றவர்களிடம் திருத்தமும் சென்றடைய வேண்டும்."
+        "en": "Readers of the original may remain misinformed.\n\nA better response — Issue a visible correction through the same channels and update the original where possible. A correction must reach the audience exposed to the error.",
+        "ta": "மூலப் பதிவைப் படித்தவர்கள் தவறான தகவலுடன் இருக்கலாம்.\n\nசிறந்த அணுகுமுறை — அதே தகவல் வழிகளில் தெளிவான திருத்தத்தை வெளியிட்டு சாத்தியமுள்ள இடங்களில் மூலப் பதிவைப் புதுப்பித்தல். பிழையான தகவலைப் பெற்றவர்களிடம் திருத்தமும் சென்றடைய வேண்டும்."
       }
     },
     "ve-ch21-xi-4": {
@@ -1526,8 +1526,8 @@
       ],
       "correctIndex": 3,
       "explanation": {
-        "en": "A logo can be copied. It is not proof of provenance. Original documents and independent corroboration offer stronger evidence.",
-        "ta": "இலச்சினையை நகலெடுக்கலாம்; அது மூலத்தின் சான்றல்ல. மூல ஆவணங்களும் தனித்த உறுதிச் சான்றுகளும் வலுவான ஆதாரங்கள்."
+        "en": "A logo can be copied. It is not proof of provenance.\n\nA better response — Check the official issuing authority, notice number and date; withhold the claim until verified. Original documents and independent corroboration offer stronger evidence.",
+        "ta": "இலச்சினையை நகலெடுக்கலாம்; அது மூலத்தின் சான்றல்ல.\n\nசிறந்த அணுகுமுறை — அதிகாரப்பூர்வ வெளியீட்டு அமைப்பு, அறிவிப்பு எண், தேதியைச் சரிபார்த்து அதுவரை கூற்றைப் பகிராமல் இருத்தல். மூல ஆவணங்களும் தனித்த உறுதிச் சான்றுகளும் வலுவான ஆதாரங்கள்."
       }
     },
     "ve-ch22-xi-4": {
@@ -1556,8 +1556,8 @@
       ],
       "correctIndex": 3,
       "explanation": {
-        "en": "The design does not identify sole causation. The survey cannot establish direction or eliminate confounding.",
-        "ta": "இந்த ஆய்வுமுறை ஒரே காரணத்தை அடையாளம் காணவில்லை. தொடர்பின் திசையையோ குழப்புக் காரணிகளின் தாக்கமின்மையையோ ஆய்வு நிரூபிக்காது."
+        "en": "The design does not identify sole causation.\n\nA better response — Report the association and investigate alternative explanations using stronger research design. The survey cannot establish direction or eliminate confounding.",
+        "ta": "இந்த ஆய்வுமுறை ஒரே காரணத்தை அடையாளம் காணவில்லை.\n\nசிறந்த அணுகுமுறை — புள்ளியியல் தொடர்பைத் தெரிவித்து சிறந்த ஆய்வுமுறையால் மாற்று விளக்கங்களை ஆராய்தல். தொடர்பின் திசையையோ குழப்புக் காரணிகளின் தாக்கமின்மையையோ ஆய்வு நிரூபிக்காது."
       }
     },
     "ve-ch23-xi-4": {
@@ -1586,8 +1586,8 @@
       ],
       "correctIndex": 3,
       "explanation": {
-        "en": "Personalised selection biases exposure. A recommendation feed is not a representative survey.",
-        "ta": "தனிப்பயன் தேர்வு காணும் தகவலில் சார்பை ஏற்படுத்துகிறது. பரிந்துரைப் பதிவுகளின் தொகுப்பு பிரதிநிதித்துவ ஆய்வல்ல."
+        "en": "Personalised selection biases exposure.\n\nA better response — Compare representative evidence, varied sources and the platform's selection process. A recommendation feed is not a representative survey.",
+        "ta": "தனிப்பயன் தேர்வு காணும் தகவலில் சார்பை ஏற்படுத்துகிறது.\n\nசிறந்த அணுகுமுறை — பிரதிநிதித்துவத் தரவு, பல்வேறு ஆதாரங்கள், தளத்தின் தேர்வு முறையை ஒப்பிடுதல். பரிந்துரைப் பதிவுகளின் தொகுப்பு பிரதிநிதித்துவ ஆய்வல்ல."
       }
     },
     "ve-ch24-xi-4": {
@@ -1616,8 +1616,8 @@
       ],
       "correctIndex": 3,
       "explanation": {
-        "en": "It ignores recurring charges. A costs ₹1,594; B costs ₹1,320. Introductory prices can obscure later costs.",
-        "ta": "தொடர்ச்சிக் கட்டணங்களைப் புறக்கணிக்கிறது. A செலவு ₹1,594; B செலவு ₹1,320. அறிமுக விலை பிற்காலச் செலவை மறைக்கலாம்."
+        "en": "It ignores recurring charges.\n\nA better response — Compare six-month totals and check cancellation terms. A costs ₹1,594; B costs ₹1,320. Introductory prices can obscure later costs.",
+        "ta": "தொடர்ச்சிக் கட்டணங்களைப் புறக்கணிக்கிறது.\n\nசிறந்த அணுகுமுறை — ஆறு மாத மொத்தச் செலவையும் ரத்து நிபந்தனைகளையும் ஒப்பிடுதல். A செலவு ₹1,594; B செலவு ₹1,320. அறிமுக விலை பிற்காலச் செலவை மறைக்கலாம்."
       }
     },
     "ve-ch25-xi-4": {
@@ -1646,8 +1646,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "This may erase meaningful identity and provenance. Global access and cultural agency can coexist.",
-        "ta": "முக்கியமான அடையாளமும் மூல வரலாறும் மறையலாம். உலகளாவிய அணுகலும் பண்பாட்டுத் தன்னாட்சியும் இணைந்து நிலவலாம்."
+        "en": "This may erase meaningful identity and provenance.\n\nA better response — Retain Tamil descriptions, add accurate translations and obtain permission for shared cultural materials. Global access and cultural agency can coexist.",
+        "ta": "முக்கியமான அடையாளமும் மூல வரலாறும் மறையலாம்.\n\nசிறந்த அணுகுமுறை — தமிழ் விளக்கங்களைப் பேணி துல்லியமான மொழிபெயர்ப்புகளைச் சேர்த்து பகிரப்படும் பண்பாட்டுப் பொருட்களுக்கு அனுமதி பெறுதல். உலகளாவிய அணுகலும் பண்பாட்டுத் தன்னாட்சியும் இணைந்து நிலவலாம்."
       }
     },
     "ve-ch26-xi-4": {
@@ -1676,8 +1676,8 @@
       ],
       "correctIndex": 0,
       "explanation": {
-        "en": "It compromises record integrity and fairness to others. Loyalty does not require dishonesty; support can be offered without false records.",
-        "ta": "பதிவின் நேர்மையும் பிறருக்கான நியாயமும் பாதிக்கப்படுகிறது. பற்றுறுதிக்கு நேர்மையின்மை தேவையில்லை; பொய்ப் பதிவின்றி ஆதரவு வழங்கலாம்."
+        "en": "It compromises record integrity and fairness to others.\n\nA better response — Decline the false entry and help the friend pursue legitimate academic support. Loyalty does not require dishonesty; support can be offered without false records.",
+        "ta": "பதிவின் நேர்மையும் பிறருக்கான நியாயமும் பாதிக்கப்படுகிறது.\n\nசிறந்த அணுகுமுறை — பொய்ப் பதிவை மறுத்து முறையான கல்வி உதவியைப் பெற நண்பருக்கு உதவுதல். பற்றுறுதிக்கு நேர்மையின்மை தேவையில்லை; பொய்ப் பதிவின்றி ஆதரவு வழங்கலாம்."
       }
     },
     "ve-ch27-xi-4": {
@@ -1706,8 +1706,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "Gender alone is not a fair measure of capacity or obligation. Care and the learner's autonomy both deserve consideration.",
-        "ta": "பாலினம் மட்டும் திறன் அல்லது கடமையை நிர்ணயிக்கும் நியாயமான அளவுகோலல்ல. பராமரிப்பும் கற்பவரின் தன்னாட்சியும் கவனிக்கப்பட வேண்டும்."
+        "en": "Gender alone is not a fair measure of capacity or obligation.\n\nA better response — Discuss needs, preferences, time and resources and distribute care fairly. Care and the learner's autonomy both deserve consideration.",
+        "ta": "பாலினம் மட்டும் திறன் அல்லது கடமையை நிர்ணயிக்கும் நியாயமான அளவுகோலல்ல.\n\nசிறந்த அணுகுமுறை — தேவை, விருப்பம், நேரம், வளங்கள் குறித்து பேசி பராமரிப்புப் பணியை நியாயமாகப் பகிர்தல். பராமரிப்பும் கற்பவரின் தன்னாட்சியும் கவனிக்கப்பட வேண்டும்."
       }
     },
     "ve-ch28-xi-4": {
@@ -1736,8 +1736,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "Infrastructure may contribute to waste. Individual responsibility and institutional design reinforce each other.",
-        "ta": "கட்டமைப்பு வசதிகளும் வீணாக்கத்திற்குக் காரணமாகலாம். தனிநபர் பொறுப்பும் நிறுவன ஏற்பாடும் ஒன்றையொன்று வலுப்படுத்துகின்றன."
+        "en": "Infrastructure may contribute to waste.\n\nA better response — Repair leaks, install clear reminders and monitor shared consumption. Individual responsibility and institutional design reinforce each other.",
+        "ta": "கட்டமைப்பு வசதிகளும் வீணாக்கத்திற்குக் காரணமாகலாம்.\n\nசிறந்த அணுகுமுறை — கசிவுகளைச் சரிசெய்து தெளிவான நினைவூட்டல்களை வைத்து மொத்தப் பயன்பாட்டைக் கண்காணித்தல். தனிநபர் பொறுப்பும் நிறுவன ஏற்பாடும் ஒன்றையொன்று வலுப்படுத்துகின்றன."
       }
     },
     "ve-ch29-xi-4": {
@@ -1766,8 +1766,8 @@
       ],
       "correctIndex": 2,
       "explanation": {
-        "en": "Compulsion may confuse conformity with respect. Cultural continuity can coexist with freedom of choice.",
-        "ta": "கட்டாயம் இணங்குதலையும் மதிப்பையும் ஒன்றாகக் கருதச் செய்யலாம். பண்பாட்டுத் தொடர்ச்சியும் தேர்வுச் சுதந்திரமும் இணைந்து நிலவலாம்."
+        "en": "Compulsion may confuse conformity with respect.\n\nA better response — Offer voluntary participation and meaningful alternative roles without stigma. Cultural continuity can coexist with freedom of choice.",
+        "ta": "கட்டாயம் இணங்குதலையும் மதிப்பையும் ஒன்றாகக் கருதச் செய்யலாம்.\n\nசிறந்த அணுகுமுறை — விருப்பப் பங்கேற்பையும் இழிவுபடுத்தாத பொருத்தமான மாற்றுப் பொறுப்புகளையும் வழங்குதல். பண்பாட்டுத் தொடர்ச்சியும் தேர்வுச் சுதந்திரமும் இணைந்து நிலவலாம்."
       }
     },
     "ve-ch30-xi-4": {
@@ -1796,8 +1796,8 @@
       ],
       "correctIndex": 3,
       "explanation": {
-        "en": "Selective removal without justification can falsify the research record. This preserves integrity and permits reproducibility.",
-        "ta": "நியாயமான காரணமின்றித் தேர்ந்தெடுத்து நீக்குதல் தரவுத் திரிப்பாக அமையலாம். இது ஆய்வு நேர்மையையும் மீளச் செய்து உறுதிப்படுத்தும் வாய்ப்பையும் பேணுகிறது."
+        "en": "Selective removal without justification can falsify the research record.\n\nA better response — Retain raw data, check methods and report uncertainty or a documented justified exclusion. This preserves integrity and permits reproducibility.",
+        "ta": "நியாயமான காரணமின்றித் தேர்ந்தெடுத்து நீக்குதல் தரவுத் திரிப்பாக அமையலாம்.\n\nசிறந்த அணுகுமுறை — மூலத் தரவுகளைப் பேணி முறையைச் சரிபார்த்து நிச்சயமின்மையை அல்லது காரணத்துடன் ஆவணப்படுத்திய நீக்கத்தைத் தெரிவிப்பது. இது ஆய்வு நேர்மையையும் மீளச் செய்து உறுதிப்படுத்தும் வாய்ப்பையும் பேணுகிறது."
       }
     }
   },
@@ -1867,6 +1867,10 @@
     "ve-ch21-s2": {
       "en": "Verification begins by pausing before sharing. Trace the original source; check publication date, author expertise and evidence; read beyond the headline; consult independent authoritative sources; examine image provenance with reverse-image search where appropriate; check whether statistics use comparable populations and periods. Lateral reading means leaving the original page to investigate what credible independent sources say about it. A screenshot, blue tick, large follower count or official-looking logo is not proof.",
       "ta": "பகிர்வதற்கு முன் நிறுத்திச் சிந்திப்பதே சரிபார்ப்பின் தொடக்கம். மூலத் தகவலைத் தேடுக; வெளியீட்டுத் தேதி, ஆசிரியர் தகுதி, ஆதாரம் ஆகியவற்றைப் பாருங்கள்; தலைப்புக்கு அப்பால் முழுச் செய்தியைப் படியுங்கள்; சுயாதீன அதிகாரப்பூர்வ ஆதாரங்களை ஒப்பிடுங்கள்; தேவையானபோது படத்தின் மூலத்தை எதிர்ப்படத் தேடல் மூலம் கண்டறியுங்கள். புள்ளிவிவரங்களின் மக்கள்தொகையும் காலப்பகுதியும் ஒப்பிடத்தக்கவையா எனப் பாருங்கள். ஒரு பக்கத்தில் மட்டும் நிற்காமல் பிற நம்பத்தகுந்த ஆதாரங்களைத் தேடுவதே பிற ஆதாரங்களுடன் ஒப்பிட்டு வாசித்தல். திரைப்பிடிப்பு, நீலச் சரிபார்ப்புக் குறி, அதிகப் பின்தொடர்வோர் எண்ணிக்கை ஆகியவை உண்மைக்குச் சான்றல்ல."
+    },
+    "ve-ch15-s2": {
+      "en": "Harms may include injury, chronic disease, financial strain, disrupted education and family distress. WHO estimates that alcohol contributed to about 2.6 million deaths globally in 2019; this is a historical global estimate, not a current Tamil Nadu prevalence figure. Community magnitude should be assessed using dated representative data and appropriate denominators, rather than assumptions about particular occupations or groups.",
+      "ta": "காயம், நாள்பட்ட நோய், பொருளாதார நெருக்கடி, கல்வியில் இடையூறு, குடும்பத்தில் மன உளைச்சல் ஆகியவை ஏற்படலாம். உலக சுகாதார அமைப்பின் மதிப்பீட்டின்படி, 2019ஆம் ஆண்டில் உலகளவில் சுமார் 26 இலட்சம் இறப்புகளுக்கு மது அருந்துதல் ஒரு காரணமாக இருந்தது. இது அந்த ஆண்டுக்கான உலகளாவிய மதிப்பீடு. இதைக் கொண்டு இன்றைய தமிழ்நாட்டில் மது அருந்துவோரின் விகிதத்தைக் கணிக்க முடியாது. உள்ளூரில் பாதிப்பின் அளவை அறிய, குறிப்பிட்ட தொழிலில் ஈடுபடுவோர் பற்றியோ சமூகக் குழுக்கள் பற்றியோ ஊகிக்கக் கூடாது. அனைவரையும் பிரதிநிதித்துவப்படுத்தும் தரவுகள் எந்தக் காலத்திற்குரியவை என்பதைச் சரிபார்க்க வேண்டும். விகிதத்தைக் கணக்கிடும்போது தொடர்புடைய மொத்த மக்கள்தொகையை வகுத்தெண்ணாகப் பயன்படுத்த வேண்டும்."
     }
   }
 }

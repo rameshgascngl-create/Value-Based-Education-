@@ -21,6 +21,40 @@ class SmokeTest {
     }
     @get:Rule val compose = createAndroidComposeRule<MainActivity>()
 
+    @Test fun offlineJourney() {
+        englishHome()
+        fun sample(name: String, action: () -> Unit) {
+            val start = android.os.SystemClock.elapsedRealtime()
+            action()
+            loaded()
+            val elapsed = android.os.SystemClock.elapsedRealtime() - start
+            android.util.Log.i("ReadingAudit", "$name ms=$elapsed pssKiB=${android.os.Debug.getPss()}")
+        }
+        sample("firstSearchOpen") { open(1, "Search all chapters") }
+        for ((index, query) in listOf("justice", "சமூகநீதி", "social justice", "justice").withIndex()) {
+            sample("query$index") {
+                compose.onNode(hasSetTextAction()).performTextReplacement(query)
+                compose.onNodeWithText("Meaning and Need for Social Justice").assertExists()
+            }
+        }
+        sample("firstChapter") {
+            compose.onNodeWithText("Meaning and Need for Social Justice").performScrollTo().performClick()
+        }
+        compose.onAllNodesWithText("1. Meaning and Need for Social Justice")[0].assertExists()
+        pop()
+        pop()
+        sample("assessment") { open(7, "All assessment questions") }
+        pop()
+        repeat(5) { i ->
+            sample("roundTrip$i") {
+                open(2, "1. Social Justice")
+                open(1, "1. Meaning and Need for Social Justice")
+                pop()
+                pop()
+            }
+        }
+    }
+
     @Test fun launchAndOpenSearch() {
         compose.waitUntil(20000) {
             compose.onAllNodesWithText("VALUE EDUCATION").fetchSemanticsNodes().isNotEmpty()
@@ -98,6 +132,10 @@ class SmokeTest {
         click("Accessible entrance according to need")
         at(0)
         compose.onNodeWithText("Score: 1/1", substring = true).assertExists()
+        compose.activityRule.scenario.recreate()
+        compose.waitUntil(30000) {
+            compose.onAllNodesWithText("Score: 1/1", substring=true).fetchSemanticsNodes().isNotEmpty()
+        }
         back()
         at(6)
         click("Exam preparation")
@@ -168,7 +206,7 @@ class SmokeTest {
         open(6,"Revision and misconceptions")
         pop()
         compose.onNode(hasScrollToIndexAction()).performScrollToIndex(0)
-        compose.onNodeWithText("Bookmark").assertExists()
+        compose.onAllNodesWithText("1. Meaning and Need for Social Justice")[0].assertExists()
         open(6,"Next chapter · Parameters and Indicators of Social Justice")
         compose.onNode(hasScrollToIndexAction()).performScrollToIndex(0)
         compose.onNodeWithText("2. Parameters and Indicators of Social Justice").assertExists()
@@ -338,6 +376,8 @@ class SmokeTest {
             compose.onAllNodesWithText("Back").fetchSemanticsNodes().isNotEmpty()
         }
         loaded()
+        compose.onNode(hasScrollToIndexAction()).performScrollToIndex(11)
+        compose.onNodeWithText("கல்வி".repeat(900), substring=true).assertExists()
         org.junit.Assert.assertTrue(savedBytes in 1 until 256*1024)
         compose.onNodeWithText("Back").performClick()
         compose.onNodeWithText("Keep working").performClick()

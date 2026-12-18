@@ -64,7 +64,11 @@ for rotation in ["0","1"]:
         shell("input","swipe","300",y1,"300",y2,"600")
         time.sleep(.7)
         xml=tree()
-        if "கண்ணியத்துடன்" in xml: break
+        if "கண்ணியத்துடன்" in xml:
+            # Move the paragraph above the fold even when only its semantics were visible.
+            shell("input","swipe","300",y1,"300",y2,"550")
+            time.sleep(.8)
+            break
     (out/("body-"+rotation+".png")).write_bytes(adb("exec-out","screencap","-p"))
     assert "கண்ணியத்துடன்" in xml,"Paragraph could not be reached"
     for _ in range(3):
