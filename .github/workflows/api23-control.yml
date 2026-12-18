@@ -1,0 +1,42 @@
+name: API 23 packaged APK control
+on:
+  push:
+    paths: ['.github/workflows/api23-control.yml', 'tools/api23_control.py']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  packaged:
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: [x86_64, x86]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ValueEducation-debug
+          run-id: 50219138006
+          github-token: ${{ github.token }}
+      - run: echo '2e7755a0aa5f23ea841814c19ec5ae87525612b5b3a8ee1242ff01510337d4dd  app-debug.apk' | sha256sum -c -
+      - run: sudo chmod 666 /dev/kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 23
+          target: google_apis
+          arch: ${{ matrix.arch }}
+          profile: pixel_2
+          disable-animations: true
+          script: |
+            adb shell wm size 720x1280
+            adb shell wm density 320
+            adb install app-debug.apk
+            bash tools/offline.sh
+            python3 tools/api23_control.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: api23-${{ matrix.arch }}
+          path: control-log.txt

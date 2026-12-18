@@ -1,5 +1,9 @@
 name: Build Android debug APK
-on: [push, pull_request, workflow_dispatch]
+on:
+  push:
+    paths-ignore: ['.github/workflows/api23-control.yml', 'tools/api23_control.py']
+  pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
