@@ -278,8 +278,8 @@
       },
       "options": [
         {
-          "en": "Equivalent learning outcome",
-          "ta": "சமமான கற்றல் விளைவு"
+          "en": "Referral to specialist services",
+          "ta": "சிறப்புச் சேவைகளுக்குப் பரிந்துரைத்தல்"
         },
         {
           "en": "Survivor-centred response",
@@ -296,8 +296,8 @@
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "Survivor-centred response — A response prioritising safety, dignity and informed choice within legal duties.\n\nRetaliation — Adverse treatment for reporting or participating in a complaint.",
-        "ta": "பாதிக்கப்பட்டவரை மையமாகக் கொண்ட நடவடிக்கை — சட்டக் கடமைகளுக்குள் பாதுகாப்பு, கண்ணியம், தகவலறிந்த தேர்வுக்கு முன்னுரிமை அளிக்கும் நடவடிக்கை.\n\nபழிவாங்கல் — புகாரளித்ததற்காக அல்லது புகாரில் பங்கேற்றதற்காக ஏற்படுத்தும் பாதகமான நடத்தை."
+        "en": "The person’s needs and choices guide the response within applicable legal duties. Confidentiality limits disclosure, while a referral connects the person to a service. Neither alone covers all three steps.",
+        "ta": "சட்டக் கடமைகளுக்கு உட்பட்டு, பாதிக்கப்பட்டவரின் தேவைகளும் விருப்பங்களும் நடவடிக்கைக்கு வழிகாட்டுகின்றன. இரகசியம் காப்பது தகவல் பகிர்வைக் கட்டுப்படுத்துகிறது. பரிந்துரை உரிய சேவையைப் பெற உதவுகிறது. இவற்றில் எதுவும் தனித்து மூன்று படிகளையும் உள்ளடக்காது."
       }
     },
     "ve-ch11-xi-2": {
@@ -1143,25 +1143,25 @@
     "ve-ch09-xi-4": {
       "id": "ve-ch09-xi-4",
       "question": {
-        "en": "A student claims a State institution denied a benefit in violation of a Fundamental Right. Friends say only the Supreme Court can hear the matter.\n\nProposed response: “Assume every complaint must go directly to the Supreme Court.” What does this overlook?",
-        "ta": "அரசு நிறுவனம் அடிப்படை உரிமையை மீறி ஒரு பயனை மறுத்ததாக மாணவர் கூறுகிறார். உச்சநீதிமன்றத்தை மட்டுமே அணுகலாம் என நண்பர்கள் கூறுகின்றனர்.\n\nமுன்மொழிவு: “ஒவ்வொரு புகாரையும் நேரடியாக உச்சநீதிமன்றத்தில்தான் அளிக்க வேண்டும் எனக் கருதுதல்.” இதில் கவனிக்கத் தவறிய அம்சம் எது?"
+        "en": "A student claims a State institution denied a benefit in violation of a Fundamental Right. Friends say only the Supreme Court can hear the matter.\n\nProposed response: “Assume every complaint must go directly to the Supreme Court.” Which point directly challenges the claim about where to file?",
+        "ta": "அரசு நிறுவனம் அடிப்படை உரிமையை மீறி ஒரு பயனை மறுத்ததாக மாணவர் கூறுகிறார். உச்சநீதிமன்றத்தை மட்டுமே அணுகலாம் என நண்பர்கள் கூறுகின்றனர்.\n\nமுன்மொழிவு: “ஒவ்வொரு புகாரையும் நேரடியாக உச்சநீதிமன்றத்தில்தான் அளிக்க வேண்டும் எனக் கருதுதல்.” எந்த நீதிமன்றத்தை அணுகுவது என்ற கூற்றை நேரடியாக மறுக்கும் அம்சம் எது?"
       },
       "options": [
         {
-          "en": "Popularity of a complaint",
-          "ta": "புகாருக்கான மக்கள் ஆதரவு"
+          "en": "The distinction between a public and a private institution",
+          "ta": "அரசு நிறுவனத்துக்கும் தனியார் நிறுவனத்துக்கும் உள்ள வேறுபாடு"
         },
         {
           "en": "Other available remedies",
           "ta": "பிற தீர்வு வழிகள்"
         },
         {
-          "en": "Publicity for the dispute",
-          "ta": "விவகாரத்துக்குக் கிடைத்த விளம்பரம்"
+          "en": "The identification of the benefit in dispute",
+          "ta": "சர்ச்சைக்குரிய நலத்திட்டப் பயனை அடையாளம் காணுதல்"
         },
         {
-          "en": "Size of the audience",
-          "ta": "பார்வையாளர் அளவு"
+          "en": "The date the institution received the application",
+          "ta": "நிறுவனத்திற்கு விண்ணப்பம் கிடைத்த நாள்"
         }
       ],
       "correctIndex": 1,
@@ -1799,6 +1799,999 @@
         "en": "Selective removal without justification can falsify the research record.\n\nA better response — Retain raw data, check methods and report uncertainty or a documented justified exclusion. This preserves integrity and permits reproducibility.",
         "ta": "நியாயமான காரணமின்றித் தேர்ந்தெடுத்து நீக்குதல் தரவுத் திரிப்பாக அமையலாம்.\n\nசிறந்த அணுகுமுறை — மூலத் தரவுகளைப் பேணி முறையைச் சரிபார்த்து நிச்சயமின்மையை அல்லது காரணத்துடன் ஆவணப்படுத்திய நீக்கத்தைத் தெரிவிப்பது. இது ஆய்வு நேர்மையையும் மீளச் செய்து உறுதிப்படுத்தும் வாய்ப்பையும் பேணுகிறது."
       }
+    },
+    "ve-ch01-xi-1": {
+      "id": "ve-ch01-xi-1",
+      "question": {
+        "en": "Two campuses offer tutoring. Only one has a bus home afterwards. Which term best fits this observation?",
+        "ta": "இரு வளாகங்களிலும் சிறப்புப் பயிற்சி உண்டு. ஒன்றில் மட்டுமே அதன் பின் வீடு செல்லப் பேருந்து உண்டு. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Equity",
+          "ta": "சமநீதி"
+        },
+        {
+          "en": "Formal equality",
+          "ta": "விதிசார் சமத்துவம்"
+        },
+        {
+          "en": "Access gap",
+          "ta": "அணுகல் இடைவெளி"
+        },
+        {
+          "en": "Procedural justice",
+          "ta": "நடைமுறைசார் நீதி"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "The same tutorial is offered at both campuses. The last bus determines who can stay.",
+        "ta": "இரு வளாகங்களிலும் ஒரே பயிற்சி கிடைக்கிறது. கடைசிப் பேருந்து புறப்படும் நேரமே யாரால் பயிற்சியில் பங்கேற்க முடியும் என்பதைத் தீர்மானிக்கிறது."
+      }
+    },
+    "ve-ch02-xi-1": {
+      "id": "ve-ch02-xi-1",
+      "question": {
+        "en": "Before changing the timetable a college records the current attendance rate for comparison. Which term best fits this observation?",
+        "ta": "அட்டவணையை மாற்றும் முன் ஒப்பிடுவதற்காகக் கல்லூரி தற்போதைய வருகை விகிதத்தைப் பதிவு செய்கிறது. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Disaggregation",
+          "ta": "பிரிவுவாரிப் பகுப்பாய்வு"
+        },
+        {
+          "en": "Percentage point",
+          "ta": "சதவீதப் புள்ளி"
+        },
+        {
+          "en": "Baseline",
+          "ta": "தொடக்க நிலை"
+        },
+        {
+          "en": "Relative change",
+          "ta": "ஒப்பீட்டு மாற்றம்"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Compare attendance before and after the change using the same counting rule.",
+        "ta": "நேர மாற்றத்திற்கு முன்னும் பின்னும் ஒரே முறையில் வருகையைக் கணக்கிட்டு ஒப்பிட வேண்டும்."
+      }
+    },
+    "ve-ch03-xi-1": {
+      "id": "ve-ch03-xi-1",
+      "question": {
+        "en": "A candidate hears about an opening early through a family friend. Which term best fits this observation?",
+        "ta": "குடும்ப நண்பர் மூலம் ஒருவர் பணிவாய்ப்பை முன்கூட்டியே அறிகிறார். இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Network advantage",
+          "ta": "தொடர்பு வலையால் கிடைக்கும் முன்னிலை"
+        },
+        {
+          "en": "Cumulative disadvantage",
+          "ta": "படிப்படியாகக் குவியும் பாதகங்கள்"
+        },
+        {
+          "en": "Indirect discrimination",
+          "ta": "மறைமுகப் பாகுபாடு"
+        },
+        {
+          "en": "Selection criteria",
+          "ta": "தேர்வு அளவுகோல்கள்"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "An early tip gives the candidate extra time to prepare even if selection is open.",
+        "ta": "தேர்வு அனைவருக்கும் திறந்திருந்தாலும் முன்கூட்டியே தகவல் கிடைப்பதால் தயாராகக் கூடுதல் நேரம் கிடைக்கிறது."
+      }
+    },
+    "ve-ch04-xi-1": {
+      "id": "ve-ch04-xi-1",
+      "question": {
+        "en": "An alumni circle reserves internships for relatives of members. Which term best fits this observation?",
+        "ta": "முன்னாள் மாணவர் வட்டம் உள்ளிருப்புப் பயிற்சியை உறுப்பினரின் உறவினருக்கு ஒதுக்குகிறது. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Social exclusion",
+          "ta": "சமூக விலக்கல்"
+        },
+        {
+          "en": "Social closure",
+          "ta": "சமூக நுழைவுத் தடை"
+        },
+        {
+          "en": "Stereotype",
+          "ta": "ஒருபடித்தான பொதுமதிப்பீடு"
+        },
+        {
+          "en": "Discrimination",
+          "ta": "பாகுபாடு"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Kinship decides who may even apply. Capable outsiders lose the chance to compete.",
+        "ta": "உறவுமுறையே விண்ணப்பிக்கத் தகுதியை நிர்ணயிப்பதால் திறமையுள்ள பிறருக்குப் போட்டியிட வாய்ப்பு மறுக்கப்படுகிறது."
+      }
+    },
+    "ve-ch05-xi-1": {
+      "id": "ve-ch05-xi-1",
+      "question": {
+        "en": "A student spends two hours each day caring for a sibling without pay. Which term best fits this observation?",
+        "ta": "மாணவர் தினமும் இரண்டு மணி நேரம் ஊதியமின்றித் தம்பியைப் பராமரிக்கிறார். இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Unpaid care work",
+          "ta": "ஊதியமில்லாப் பராமரிப்புப் பணி"
+        },
+        {
+          "en": "Time poverty",
+          "ta": "நேர வறுமை"
+        },
+        {
+          "en": "Agency",
+          "ta": "தன்னாட்சி ஆற்றல்"
+        },
+        {
+          "en": "Intersectionality",
+          "ta": "ஒன்றிணையும் சமூகப் பாதிப்புகள்"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The two hours count as work even though no wages change hands.",
+        "ta": "ஊதியம் கிடைக்காவிட்டாலும் அந்த இரண்டு மணி நேரப் பராமரிப்பும் உழைப்பே."
+      }
+    },
+    "ve-ch06-xi-1": {
+      "id": "ve-ch06-xi-1",
+      "question": {
+        "en": "A student checks who wrote a memoir and why it was published. Which term best fits this observation?",
+        "ta": "நினைவுக் குறிப்பை யார் எழுதினார், ஏன் வெளியிட்டார் என மாணவர் ஆராய்கிறார். இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Primary source",
+          "ta": "முதன்மை ஆதாரம்"
+        },
+        {
+          "en": "Secondary source",
+          "ta": "இரண்டாம் நிலை ஆதாரம்"
+        },
+        {
+          "en": "Source criticism",
+          "ta": "சான்று விமர்சனம்"
+        },
+        {
+          "en": "Outcome evaluation",
+          "ta": "விளைவு மதிப்பீடு"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "A memoir gives a participant’s perspective. Check its purpose and compare it with independent records.",
+        "ta": "நினைவுக் குறிப்புகள் ஒரு பங்கேற்பாளரின் பார்வையைப் பதிவுசெய்கின்றன. எழுதிய நோக்கத்தை அறிந்து பிற தனித்த சான்றுகளுடன் ஒப்பிட வேண்டும்."
+      }
+    },
+    "ve-ch07-xi-1": {
+      "id": "ve-ch07-xi-1",
+      "question": {
+        "en": "After orientation learners can name protections available to them. Which term best fits this observation?",
+        "ta": "அறிமுக வகுப்புக்குப் பின் மாணவர்கள் தங்களுக்கான பாதுகாப்புகளைக் குறிப்பிடுகின்றனர். இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Rights awareness",
+          "ta": "உரிமை விழிப்புணர்வு"
+        },
+        {
+          "en": "Rights-holder",
+          "ta": "உரிமை கொண்டவர்"
+        },
+        {
+          "en": "Duty-bearer",
+          "ta": "கடமை கொண்டவர்"
+        },
+        {
+          "en": "Human rights",
+          "ta": "மனித உரிமைகள்"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Naming a protection shows awareness. Obtaining a remedy would require further evidence.",
+        "ta": "பாதுகாப்பு வழியைக் குறிப்பிட முடிவது விழிப்புணர்வைக் காட்டுகிறது. தீர்வு கிடைத்ததா என்பதை அறியக் கூடுதல் சான்று தேவை."
+      }
+    },
+    "ve-ch08-xi-1": {
+      "id": "ve-ch08-xi-1",
+      "question": {
+        "en": "Learning to read enables residents to take part in a public consultation. Which term best fits this observation?",
+        "ta": "படிக்கக் கற்றது குடியிருப்போர் பொதுக் கலந்தாய்வில் பங்கேற்க உதவுகிறது. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Interdependence",
+          "ta": "ஒன்றையொன்று சார்ந்திருத்தல்"
+        },
+        {
+          "en": "Proportionality",
+          "ta": "அளவுடைமை"
+        },
+        {
+          "en": "Universality",
+          "ta": "உலகளாவிய தன்மை"
+        },
+        {
+          "en": "Indivisibility",
+          "ta": "பிரிக்க முடியாத தன்மை"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Literacy helps people read proposals and comment on decisions that affect them.",
+        "ta": "எழுத்தறிவு இருந்தால் மக்கள் முன்மொழிவுகளைப் படித்துத் தங்களைப் பாதிக்கும் முடிவுகள் குறித்துக் கருத்துத் தெரிவிக்க முடியும்."
+      }
+    },
+    "ve-ch09-xi-1": {
+      "id": "ve-ch09-xi-1",
+      "question": {
+        "en": "A student compares the powers of two complaint bodies before filing. Which term best fits this observation?",
+        "ta": "மனு தருமுன் இரு புகார் அமைப்புகளின் அதிகாரங்களை மாணவர் ஒப்பிடுகிறார். இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Writ",
+          "ta": "நீதிப்பேராணை"
+        },
+        {
+          "en": "Fundamental Rights",
+          "ta": "அடிப்படை உரிமைகள்"
+        },
+        {
+          "en": "Fundamental Duties",
+          "ta": "அடிப்படைக் கடமைகள்"
+        },
+        {
+          "en": "Remedy selection",
+          "ta": "தீர்வு வழித் தேர்வு"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Match the relief sought to what each body has authority to do.",
+        "ta": "கோரப்படும் நிவாரணத்தை வழங்க எந்த அமைப்புக்கு அதிகாரம் உள்ளது என்பதை ஒப்பிட்டு அறிய வேண்டும்."
+      }
+    },
+    "ve-ch10-xi-1": {
+      "id": "ve-ch10-xi-1",
+      "question": {
+        "en": "Only the assigned reviewer sees the identifying details in a complaint. Which term best fits this observation?",
+        "ta": "நியமிக்கப்பட்ட ஆய்வாளர் மட்டும் புகாரில் உள்ள அடையாள விவரங்களைப் பார்க்கிறார். இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Survivor-centred response",
+          "ta": "பாதிக்கப்பட்டவரை மையமாகக் கொண்ட நடவடிக்கை"
+        },
+        {
+          "en": "Retaliation",
+          "ta": "பழிவாங்கல்"
+        },
+        {
+          "en": "Confidentiality",
+          "ta": "தகவல் ரகசியத்தன்மை"
+        },
+        {
+          "en": "Need-to-know access",
+          "ta": "தேவைக்கேற்ற தகவல் அணுகல்"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Assignment of responsibility explains why the reviewer needs identifying details. Other staff may need only an anonymised account.",
+        "ta": "விசாரணைப் பொறுப்பு இருப்பதால் அந்த அலுவலருக்கு அடையாள விவரங்கள் தேவைப்படுகின்றன. மற்றவர்களுக்கு அடையாளம் நீக்கப்பட்ட விவரம் போதுமானதாக இருக்கலாம்."
+      }
+    },
+    "ve-ch11-xi-1": {
+      "id": "ve-ch11-xi-1",
+      "question": {
+        "en": "Pupils suggest changes to a play area and planners revise the design. Which term best fits this observation?",
+        "ta": "மாணவர் ஆலோசனையின்படி விளையாட்டு இட வடிவத்தைத் திட்டமிடுவோர் மாற்றுகின்றனர். இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Safeguarding",
+          "ta": "பாதுகாப்பு உறுதிப்படுத்தல்"
+        },
+        {
+          "en": "Autonomy",
+          "ta": "தன்னாட்சி"
+        },
+        {
+          "en": "Child participation",
+          "ta": "குழந்தைப் பங்கேற்பு"
+        },
+        {
+          "en": "Procedural fairness",
+          "ta": "நடைமுறை நியாயம்"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "The revised design shows how children’s views influenced the decision. Adults remain responsible for safety.",
+        "ta": "வடிவமைப்பில் செய்த மாற்றம் குழந்தைகளின் கருத்து முடிவில் ஏற்படுத்திய தாக்கத்தைக் காட்டுகிறது. பாதுகாப்புக்கான பொறுப்பு பெரியவர்களிடமே உள்ளது."
+      }
+    },
+    "ve-ch12-xi-1": {
+      "id": "ve-ch12-xi-1",
+      "question": {
+        "en": "A meeting provides interpretation so more residents can speak. Which term best fits this observation?",
+        "ta": "பலர் பேச உதவக் கூட்டத்தில் மொழிபெயர்ப்பு வழங்கப்படுகிறது. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Marginalisation",
+          "ta": "விளிம்புநிலைக்குத் தள்ளப்படுதல்"
+        },
+        {
+          "en": "Pluralism",
+          "ta": "பன்மைத்துவம்"
+        },
+        {
+          "en": "Cultural agency",
+          "ta": "பண்பாட்டுத் தன்னாட்சி ஆற்றல்"
+        },
+        {
+          "en": "Linguistic inclusion",
+          "ta": "மொழிவழி உள்ளடக்கம்"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "An invitation gives permission to attend. Interpretation helps residents understand and respond.",
+        "ta": "அழைப்பு கூட்டத்தில் கலந்துகொள்ள வாய்ப்பளிக்கிறது. வாய்மொழிபெயர்ப்பு கருத்துகளைப் புரிந்துகொண்டு பதிலளிக்க உதவுகிறது."
+      }
+    },
+    "ve-ch13-xi-1": {
+      "id": "ve-ch13-xi-1",
+      "question": {
+        "en": "A chart includes a written description of the trend for readers who cannot see it. Which term best fits this observation?",
+        "ta": "வரைபடத்தைக் காண முடியாதவர்களுக்கு அதன் போக்கு எழுத்தில் தரப்படுகிறது. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Universal design",
+          "ta": "அனைவருக்குமான வடிவமைப்பு"
+        },
+        {
+          "en": "Alternative text",
+          "ta": "மாற்று உரை"
+        },
+        {
+          "en": "Reasonable accommodation",
+          "ta": "தேவைக்கேற்ற நியாயமான ஏற்பாடு"
+        },
+        {
+          "en": "Print disability",
+          "ta": "அச்சு நூல் அணுகல் சார்ந்த மாற்றுத்திறன்"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "A useful description conveys the direction of change. A label saying only “chart” loses that information.",
+        "ta": "பயனுள்ள மாற்று உரை மாற்றத்தின் போக்கை விளக்கும். ‘வரைபடம்’ என்ற பெயர் மட்டும் அந்தத் தகவலை அளிக்காது."
+      }
+    },
+    "ve-ch14-xi-1": {
+      "id": "ve-ch14-xi-1",
+      "question": {
+        "en": "A survey finds that 30 of 100 incidents were notified to the office. Which term best fits this observation?",
+        "ta": "100 நிகழ்வுகளில் 30 அலுவலகத்துக்குத் தெரிவிக்கப்பட்டதாக ஆய்வு காட்டுகிறது. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Incidence",
+          "ta": "புதிதாக ஏற்படும் நிகழ்வுகள்"
+        },
+        {
+          "en": "Prevalence",
+          "ta": "குறிப்பிட்ட காலத்தில் நிலவும் பாதிப்பின் விகிதம்"
+        },
+        {
+          "en": "Macro-level analysis",
+          "ta": "பெருநிலை ஆய்வு"
+        },
+        {
+          "en": "Reporting rate",
+          "ta": "பதிவாகும் விகிதம்"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "The reporting rate is 30%. The other 70 incidents are absent from office records.",
+        "ta": "பதிவான விகிதம் 30%. மீதமுள்ள 70 நிகழ்வுகள் அலுவலகப் பதிவில் இடம்பெறவில்லை."
+      }
+    },
+    "ve-ch15-xi-1": {
+      "id": "ve-ch15-xi-1",
+      "question": {
+        "en": "A learner requests a confidential appointment with a counsellor. Which term best fits this observation?",
+        "ta": "மாணவர் ஆலோசகரிடம் தனிப்பட்ட சந்திப்பைக் கோருகிறார். இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Stigma",
+          "ta": "சமூக இழிவுமுத்திரை"
+        },
+        {
+          "en": "Substance dependence",
+          "ta": "போதைப்பொருள் சார்புநிலை"
+        },
+        {
+          "en": "Help-seeking",
+          "ta": "உதவி நாடுதல்"
+        },
+        {
+          "en": "Retaliation",
+          "ta": "பழிவாங்கல்"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Requesting an appointment is a step towards support. It gives no basis for a diagnosis.",
+        "ta": "ஆலோசனைக்கு நேரம் கேட்பது உதவி பெறுவதற்கான ஒரு படி. இதை மட்டும் கொண்டு நோயைத் தீர்மானிக்க முடியாது."
+      }
+    },
+    "ve-ch16-xi-1": {
+      "id": "ve-ch16-xi-1",
+      "question": {
+        "en": "An eligible family receives no aid because its address was copied incorrectly. Which term best fits this observation?",
+        "ta": "முகவரி தவறாக நகலெடுக்கப்பட்டதால் தகுதியுள்ள குடும்பம் உதவி பெறவில்லை. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Benefit exclusion",
+          "ta": "நலத்திட்ட விடுபாடு"
+        },
+        {
+          "en": "Multidimensional poverty",
+          "ta": "பலபரிமாண வறுமை"
+        },
+        {
+          "en": "Capability",
+          "ta": "திறன்வாய்ப்பு"
+        },
+        {
+          "en": "Headcount ratio",
+          "ta": "பாதிப்புக்குட்பட்டோர் விகிதம்"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The family qualifies. A recording error prevents delivery, so check the record and the correction process.",
+        "ta": "குடும்பத்திற்குத் தகுதி இருந்தும் பதிவுப் பிழையால் உதவி கிடைக்கவில்லை. பதிவையும் பிழை திருத்தும் முறையையும் ஆராய வேண்டும்."
+      }
+    },
+    "ve-ch17-xi-1": {
+      "id": "ve-ch17-xi-1",
+      "question": {
+        "en": "A study compares predictable hours and safety across two jobs. Which term best fits this observation?",
+        "ta": "இரு வேலைகளின் நேர ஒழுங்கையும் பாதுகாப்பையும் ஆய்வு ஒப்பிடுகிறது. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Unemployment rate",
+          "ta": "வேலையின்மை விகிதம்"
+        },
+        {
+          "en": "Job quality",
+          "ta": "வேலையின் தரம்"
+        },
+        {
+          "en": "Labour force",
+          "ta": "தொழிலாளர் தொகுப்பு"
+        },
+        {
+          "en": "Worker population ratio",
+          "ta": "மக்கள் தொகையில் வேலை செய்பவர் விகிதம்"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "A headcount treats both workers as employed. Hours and safety reveal differences in their working conditions.",
+        "ta": "இருவரும் வேலை செய்பவர்களாகக் கணக்கிடப்படுகின்றனர். வேலை நேரமும் பாதுகாப்பும் அவர்களின் பணிச்சூழலில் உள்ள வேறுபாட்டைக் காட்டுகின்றன."
+      }
+    },
+    "ve-ch18-xi-1": {
+      "id": "ve-ch18-xi-1",
+      "question": {
+        "en": "Members of several faith groups meet to understand each other’s concerns. Which term best fits this observation?",
+        "ta": "பல சமயத்தவர் பரஸ்பரக் கவலைகளைப் புரிந்துகொள்ளச் சந்திக்கின்றனர். இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Collective blame",
+          "ta": "கூட்டாகக் குற்றம் சாட்டுதல்"
+        },
+        {
+          "en": "Communal harmony",
+          "ta": "மத நல்லிணக்கம்"
+        },
+        {
+          "en": "Stereotype",
+          "ta": "ஒருபடித்தான பொதுமதிப்பீடு"
+        },
+        {
+          "en": "Interfaith dialogue",
+          "ta": "சமயங்களிடையேயான உரையாடல்"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Listening across faiths builds understanding even when participants retain different beliefs.",
+        "ta": "நம்பிக்கைகள் மாறுபட்டாலும் வெவ்வேறு சமயத்தினர் ஒருவரையொருவர் செவிமடுத்தால் புரிதல் வளர்கிறது."
+      }
+    },
+    "ve-ch19-xi-1": {
+      "id": "ve-ch19-xi-1",
+      "question": {
+        "en": "A panel scores proposals without seeing the sponsoring groups’ names. Which term best fits this observation?",
+        "ta": "குழுக்களின் பெயரைப் பார்க்காமல் நடுவர் குழு முன்மொழிவுகளை மதிப்பிடுகிறது. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Public reason",
+          "ta": "பொதுவில் நியாயப்படுத்தக்கூடிய காரணவிளக்கம்"
+        },
+        {
+          "en": "Civil society",
+          "ta": "குடிமைச் சமூகம்"
+        },
+        {
+          "en": "Impartiality",
+          "ta": "பாரபட்சமின்மை"
+        },
+        {
+          "en": "Freedom of conscience",
+          "ta": "மனச்சான்றின் சுதந்திரம்"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Removing names limits one source of bias. Check whether reviewers also apply the same criteria.",
+        "ta": "பெயர்களை மறைப்பது சார்புக்கான ஒரு காரணத்தைக் குறைக்கிறது. ஒரே அளவுகோல்களைப் பயன்படுத்துகிறார்களா என்பதையும் சரிபார்க்க வேண்டும்."
+      }
+    },
+    "ve-ch20-xi-1": {
+      "id": "ve-ch20-xi-1",
+      "question": {
+        "en": "An editor weighs public interest against uncertainty before selecting a headline. Which term best fits this observation?",
+        "ta": "தலைப்பைத் தேர்வுசெய்யுமுன் ஆசிரியர் பொது நலனையும் உறுதியின்மையையும் ஆராய்கிறார். இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Editorial judgement",
+          "ta": "ஆசிரியர் குழுத் தீர்மானம்"
+        },
+        {
+          "en": "Gatekeeping",
+          "ta": "செய்தித் தேர்வு"
+        },
+        {
+          "en": "Mass media",
+          "ta": "வெகுமக்கள் ஊடகம்"
+        },
+        {
+          "en": "Reporting bias",
+          "ta": "புகார் அல்லது தகவல் பதிவுச் சார்பு"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The editor considers both the public value of publication and the risk of sharing an uncertain claim.",
+        "ta": "வெளியீட்டால் மக்களுக்குக் கிடைக்கும் பயனையும் உறுதியற்ற தகவலைப் பகிர்வதால் ஏற்படும் ஆபத்தையும் ஆசிரியர் சீர்தூக்கிப் பார்க்கிறார்."
+      }
+    },
+    "ve-ch21-xi-1": {
+      "id": "ve-ch21-xi-1",
+      "question": {
+        "en": "An eyewitness account is supported by an independently recorded timetable. Which term best fits this observation?",
+        "ta": "நேரில் கண்டவரின் தகவலைத் தனியே பதிவான நேர அட்டவணை ஆதரிக்கிறது. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Independent corroboration",
+          "ta": "தனித்த சான்றுறுதி"
+        },
+        {
+          "en": "Lateral reading",
+          "ta": "ஒப்பிட்டு வாசித்தல்"
+        },
+        {
+          "en": "Provenance",
+          "ta": "மூலப் பதிவுத் தொடர்"
+        },
+        {
+          "en": "Outcome evaluation",
+          "ta": "விளைவு மதிப்பீடு"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "A separately created timetable can support a detail about timing. Copies of the same account add no independent check.",
+        "ta": "தனியாகத் தயாரிக்கப்பட்ட நேர அட்டவணை நேரம் குறித்த தகவலை உறுதிப்படுத்த உதவும். ஒரே பதிவின் நகல்கள் தனித்த சான்றுகளாகாது."
+      }
+    },
+    "ve-ch22-xi-1": {
+      "id": "ve-ch22-xi-1",
+      "question": {
+        "en": "Researchers follow the same students’ sleep patterns for three years. Which term best fits this observation?",
+        "ta": "ஒரே மாணவர் குழுவின் உறக்க முறையை மூன்று ஆண்டுகள் ஆய்வு செய்கின்றனர். இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Confounding",
+          "ta": "குழப்புக் காரணியின் தாக்கம்"
+        },
+        {
+          "en": "Reverse causation",
+          "ta": "தலைகீழ்க் காரணத் தொடர்பு"
+        },
+        {
+          "en": "Causation",
+          "ta": "காரணத் தொடர்பு"
+        },
+        {
+          "en": "Longitudinal study",
+          "ta": "காலத் தொடராய்வு"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Repeated observations of the same learners reveal change over time. A single survey cannot trace individual change.",
+        "ta": "அதே மாணவர்களைத் தொடர்ந்து கவனித்தால் காலப்போக்கில் ஏற்படும் மாற்றம் தெரியும். ஒருமுறை நடத்தும் கணக்கெடுப்பால் தனிநபரின் மாற்றத்தைக் கண்காணிக்க முடியாது."
+      }
+    },
+    "ve-ch23-xi-1": {
+      "id": "ve-ch23-xi-1",
+      "question": {
+        "en": "A recommendation system takes a local post to a much wider audience. Which term best fits this observation?",
+        "ta": "பரிந்துரை அமைப்பு உள்ளூர்ப் பதிவைப் பலரிடம் கொண்டு செல்கிறது. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Framing",
+          "ta": "செய்திச் சட்டகம்"
+        },
+        {
+          "en": "Engagement metric",
+          "ta": "பயனர் ஈடுபாட்டுக் குறியீடு"
+        },
+        {
+          "en": "Media reach",
+          "ta": "ஊடகச் சென்றடைவு"
+        },
+        {
+          "en": "Amplification",
+          "ta": "பரவல் பெருக்கம்"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Recommendations expand the audience. A larger audience alone tells us little about agreement.",
+        "ta": "பரிந்துரைகள் பதிவை அதிகமானோரிடம் கொண்டு சேர்க்கின்றன. அதைப் பார்த்தவர்கள் அனைவரும் ஏற்றுக்கொண்டதாகக் கருத முடியாது."
+      }
+    },
+    "ve-ch24-xi-1": {
+      "id": "ve-ch24-xi-1",
+      "question": {
+        "en": "An advert calls a whole product green because its label uses recycled paper. Which term best fits this observation?",
+        "ta": "சிட்டையில் மறுசுழற்சித் தாள் இருப்பதால் முழுப் பொருளையும் பசுமையானது என விளம்பரம் கூறுகிறது. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Subscription trap",
+          "ta": "சந்தா வலை"
+        },
+        {
+          "en": "Recurring price",
+          "ta": "தொடர்ச்சிக் கட்டணம்"
+        },
+        {
+          "en": "Greenwashing",
+          "ta": "பசுமைச் சாயம் பூசுதல்"
+        },
+        {
+          "en": "Total cost",
+          "ta": "மொத்தச் செலவு"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Evidence about the label supports a narrow claim. Assess the rest of the product before judging its overall impact.",
+        "ta": "சிட்டை பற்றிய சான்று அதற்கு மட்டுமே பொருந்தும். ஒட்டுமொத்தச் சூழல் தாக்கத்தை மதிப்பிடப் பொருளின் பிற கூறுகளையும் ஆராய வேண்டும்."
+      }
+    },
+    "ve-ch25-xi-1": {
+      "id": "ve-ch25-xi-1",
+      "question": {
+        "en": "A global course replaces foreign examples with local Tamil case studies. Which term best fits this observation?",
+        "ta": "உலகளாவிய பாடம் வெளிநாட்டு எடுத்துக்காட்டுகளை உள்ளூர் தமிழ்க் கள ஆய்வுகளாக மாற்றுகிறது. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Digital divide",
+          "ta": "எண்ணிம அணுகல் இடைவெளி"
+        },
+        {
+          "en": "Globalisation",
+          "ta": "உலகமயமாக்கல்"
+        },
+        {
+          "en": "Localisation",
+          "ta": "உள்ளூர்மயமாக்கல்"
+        },
+        {
+          "en": "Transaction cost",
+          "ta": "பயன் பெறுவதற்கான நடைமுறைச் செலவு"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Local cases connect a general idea to familiar circumstances. Translating words alone would leave the examples unchanged.",
+        "ta": "உள்ளூர் நிகழ்வுகள் பொதுக் கருத்தைப் பழக்கமான சூழலுடன் இணைக்கின்றன. சொற்களை மட்டும் மொழிபெயர்த்தால் எடுத்துக்காட்டுகள் மாறாது."
+      }
+    },
+    "ve-ch26-xi-1": {
+      "id": "ve-ch26-xi-1",
+      "question": {
+        "en": "A student challenges unfair scoring despite likely criticism from friends. Which term best fits this observation?",
+        "ta": "நண்பர்கள் விமர்சிக்கலாம் என்றாலும் மாணவர் நியாயமற்ற மதிப்பீட்டைக் கேள்வி கேட்கிறார். இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Integrity",
+          "ta": "நேர்மை"
+        },
+        {
+          "en": "Moral courage",
+          "ta": "அறத் துணிவு"
+        },
+        {
+          "en": "Ethics",
+          "ta": "அறநெறி"
+        },
+        {
+          "en": "Empathy",
+          "ta": "பிறர்நிலையை உணரும் திறன்"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Speaking up risks criticism. That personal cost explains why challenging the score takes courage.",
+        "ta": "மதிப்பெண் வழங்கிய முறையை எதிர்த்தால் நண்பர்களின் விமர்சனத்தை எதிர்கொள்ள நேரிடலாம். அதனால்தான் இங்கு துணிவு தேவைப்படுகிறது."
+      }
+    },
+    "ve-ch27-xi-1": {
+      "id": "ve-ch27-xi-1",
+      "question": {
+        "en": "One relative loses rest because all night care falls to them. Which term best fits this observation?",
+        "ta": "இரவுப் பராமரிப்பு முழுவதும் ஒருவரைச் சார்வதால் அவர் ஓய்வை இழக்கிறார். இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Reciprocity",
+          "ta": "பரஸ்பரப் பொறுப்பு"
+        },
+        {
+          "en": "Care burden",
+          "ta": "பராமரிப்புச் சுமை"
+        },
+        {
+          "en": "Autonomy",
+          "ta": "தன்னாட்சி"
+        },
+        {
+          "en": "Informed consent",
+          "ta": "தகவலறிந்த ஒப்புதல்"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Loss of rest shows how care affects the caregiver. Ask whether others can share night duties.",
+        "ta": "ஓய்வு குறைவது பராமரிப்பவருக்கு ஏற்படும் பாதிப்பைக் காட்டுகிறது. இரவுப் பொறுப்பைப் பிறருடன் பகிர முடியுமா என்று ஆராய வேண்டும்."
+      }
+    },
+    "ve-ch28-xi-1": {
+      "id": "ve-ch28-xi-1",
+      "question": {
+        "en": "Residents log missed waste collections to review monthly service quality. Which term best fits this observation?",
+        "ta": "மாதாந்திரச் சேவையை மதிப்பிடக் குடியிருப்போர் கழிவு சேகரிக்காத நாட்களைக் குறிக்கின்றனர். இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Civic action",
+          "ta": "குடிமைச் செயல்பாடு"
+        },
+        {
+          "en": "Collective action",
+          "ta": "கூட்டுச் செயல்பாடு"
+        },
+        {
+          "en": "Civic monitoring",
+          "ta": "குடிமைக் கண்காணிப்பு"
+        },
+        {
+          "en": "Common-pool resource",
+          "ta": "பகிரப்படும் வரம்புடைய வளம்"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Monthly records let residents compare promised collections with actual service.",
+        "ta": "மாதாந்திரப் பதிவுகள் உறுதியளித்தபடி கழிவுகள் சேகரிக்கப்பட்டனவா என்பதை ஒப்பிட்டறிய மக்களுக்கு உதவுகின்றன."
+      }
+    },
+    "ve-ch29-xi-1": {
+      "id": "ve-ch29-xi-1",
+      "question": {
+        "en": "A village retains a festival’s message while changing roles to welcome newcomers. Which term best fits this observation?",
+        "ta": "புதியவர்களை வரவேற்கப் பணிகளை மாற்றியும் விழாவின் கருத்தை ஊர் பேணுகிறது. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Cultural agency",
+          "ta": "பண்பாட்டுத் தன்னாட்சி ஆற்றல்"
+        },
+        {
+          "en": "Pluralism",
+          "ta": "பன்மைத்துவம்"
+        },
+        {
+          "en": "Cultural adaptation",
+          "ta": "பண்பாட்டுத் தழுவல்"
+        },
+        {
+          "en": "Values",
+          "ta": "விழுமியங்கள்"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Changing who participates preserves the festival’s purpose while widening access.",
+        "ta": "விழாவின் நோக்கத்தைத் தக்கவைத்துக்கொண்டே பங்கேற்பு முறையை மாற்றிப் பலருக்கும் வாய்ப்பளிக்க முடிகிறது."
+      }
+    },
+    "ve-ch30-xi-1": {
+      "id": "ve-ch30-xi-1",
+      "question": {
+        "en": "A team preserves raw observations and logs each justified amendment. Which term best fits this observation?",
+        "ta": "குழு மூலக் குறிப்புகளைப் பாதுகாத்து ஒவ்வொரு திருத்தத்துக்கும் காரணத்தைப் பதிவு செய்கிறது. இந்த நிகழ்வுக்கு மிகவும் பொருந்தும் சொல் எது?"
+      },
+      "options": [
+        {
+          "en": "Data integrity",
+          "ta": "தரவின் நம்பகத்தன்மை"
+        },
+        {
+          "en": "Falsification",
+          "ta": "தரவுத் திரிப்பு"
+        },
+        {
+          "en": "Fabrication",
+          "ta": "போலித் தரவு உருவாக்குதல்"
+        },
+        {
+          "en": "Recusal",
+          "ta": "முடிவெடுப்பிலிருந்து விலகல்"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Keeping the original record and reasons for each edit lets another researcher reconstruct what changed.",
+        "ta": "மூலப் பதிவையும் ஒவ்வொரு திருத்தத்திற்கான காரணத்தையும் பாதுகாத்தால் மற்றொரு ஆய்வாளரால் என்ன மாற்றப்பட்டது என்பதை அறிய முடியும்."
+      }
+    },
+    "ve-ch12-q04": {
+      "id": "ve-ch12-q04",
+      "question": {
+        "en": "Which statement about Article 29(1) is accurate?",
+        "ta": "29(1)ஆம் உறுப்பு குறித்த எந்தக் கூற்று துல்லியமானது?"
+      },
+      "options": [
+        {
+          "en": "It protects the right of any section of citizens with a distinct language, script or culture to conserve it.",
+          "ta": "தனித்த மொழி, எழுத்து அல்லது பண்பாடு கொண்ட குடிமக்களின் எந்தப் பிரிவுக்கும் அதைப் பேணும் உரிமையைப் பாதுகாக்கிறது."
+        },
+        {
+          "en": "It reserves cultural conservation for religious minorities recognised by the State.",
+          "ta": "அரசால் அங்கீகரிக்கப்பட்ட மதச் சிறுபான்மையினருக்கு மட்டுமே பண்பாட்டைப் பாதுகாக்கும் உரிமையை வழங்குகிறது."
+        },
+        {
+          "en": "It addresses admission procedures rather than conservation of language, script or culture.",
+          "ta": "மொழி, எழுத்து அல்லது பண்பாட்டைப் பாதுகாப்பதற்குப் பதில் சேர்க்கை நடைமுறையைப் பற்றியது."
+        },
+        {
+          "en": "It concerns the right of minorities to establish and administer educational institutions.",
+          "ta": "சிறுபான்மையினர் கல்வி நிறுவனங்களை நிறுவி நிர்வகிக்கும் உரிமையைப் பற்றியது."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 29(1) refers to any qualifying section of citizens, not only religious minorities.",
+        "ta": "29(1) தகுதியுடைய குடிமக்களின் எந்தப் பிரிவையும் குறிக்கிறது; மதச் சிறுபான்மையினரை மட்டும் அல்ல."
+      },
+      "cognitiveLevel": "understand"
+    },
+    "ve-ch26-q04": {
+      "id": "ve-ch26-q04",
+      "question": {
+        "en": "Which approach best demonstrates moral reasoning when two legitimate values conflict?",
+        "ta": "இரு நியாயமான விழுமியங்கள் முரண்படும்போது அறம் சார்ந்த பகுத்தறிதலை எந்த அணுகுமுறை சிறப்பாக வெளிப்படுத்துகிறது?"
+      },
+      "options": [
+        {
+          "en": "Apply the rule used in a similar case without comparing circumstances.",
+          "ta": "சூழல்களை ஒப்பிடாமல் இதே போன்ற வழக்கில் பயன்படுத்திய விதியைப் பின்பற்றுதல்."
+        },
+        {
+          "en": "Adopt the majority view before hearing the people most directly affected.",
+          "ta": "நேரடியாகப் பாதிக்கப்படுவோரின் கருத்தைக் கேட்கும் முன் பெரும்பான்மையினரின் முடிவை ஏற்றல்."
+        },
+        {
+          "en": "Compare competing duties and foreseeable harm, then justify a proportionate choice.",
+          "ta": "முரண்படும் கடமைகளையும் எதிர்பார்க்கக்கூடிய தீங்கையும் ஒப்பிட்டு அளவான தேர்வை நியாயப்படுத்துதல்."
+        },
+        {
+          "en": "Give each value equal weight regardless of the likely consequences.",
+          "ta": "விளைவுகளை ஆராயாமல் இரு விழுமியங்களுக்கும் சமமான முக்கியத்துவம் அளித்தல்."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Ethical reasoning examines competing reasons and consequences rather than treating one preference as decisive in every case.",
+        "ta": "ஒவ்வொரு சூழலிலும் ஒரு விருப்பமே தீர்மானம் எனக் கருதாமல் முரண்படும் காரணங்களையும் விளைவுகளையும் அறநெறிச் சிந்தனை ஆராய்கிறது."
+      },
+      "cognitiveLevel": "application_or_analysis"
+    },
+    "ve-ch23-q05": {
+      "id": "ve-ch23-q05",
+      "question": {
+        "en": "A news story is published on a newspaper website but absent from a user's feed. What is the strongest initial inference?",
+        "ta": "ஒரு செய்தி நாளிதழின் இணையதளத்தில் வெளியானாலும் பயனரின் செய்தி ஊட்டத்தில் இல்லை. முதலில் கூறத்தக்க வலுவான முடிவு எது?"
+      },
+      "options": [
+        {
+          "en": "The feed ranks this topic below every other topic for that user.",
+          "ta": "அந்தப் பயனருக்கான செய்தியோட்டத்தில் இந்தத் தலைப்பு மற்ற அனைத்தையும்விடக் குறைந்த தரவரிசையில் உள்ளது."
+        },
+        {
+          "en": "The feed establishes that the publisher withdrew the story from its website.",
+          "ta": "செய்தியை இணையதளத்திலிருந்து வெளியீட்டாளர் நீக்கியதைச் செய்தியோடை உறுதிப்படுத்துகிறது."
+        },
+        {
+          "en": "Publication occurred, but visibility in that feed differs; the reason needs investigation.",
+          "ta": "செய்தி வெளியானது; அந்தச் செய்தி ஊட்டத்தில் அதன் தெரிவுநிலை வேறுபடுகிறது; காரணத்தை ஆராய வேண்டும்."
+        },
+        {
+          "en": "The same story is missing from other readers’ feeds as well.",
+          "ta": "மற்ற வாசகர்களின் செய்தியோட்டங்களிலும் இதே செய்தி இடம்பெறவில்லை."
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Publication and recommendation are distinct; absence from one feed cannot establish censorship or intent.",
+        "ta": "வெளியீடும் பரிந்துரையும் வேறுபட்டவை; ஒரே ஊட்டத்தில் இல்லாதது தணிக்கையையோ நோக்கத்தையோ நிறுவாது."
+      },
+      "cognitiveLevel": "application_or_analysis"
     }
   },
   "definitions": {

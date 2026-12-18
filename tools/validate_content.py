@@ -117,6 +117,8 @@ patch=json.loads(path.with_name("phase12.json").read_bytes())
 assert patch["changes"].keys() <= bank.keys()
 for key,new in patch["changes"].items():
     assert key==new["id"] and new["correctIndex"]==bank[key]["correctIndex"]
+invalidated = {key for key, q in patch["changes"].items()
+               if any(q[field] != bank[key][field] for field in ("options", "question", "correctIndex"))}
 bank.update(patch["changes"])
 assert patch["definitions"].keys() <= terms
 assert patch["sections"].keys() <= {s["id"] for c in chapters for s in c["sections"]}
@@ -128,6 +130,7 @@ with tempfile.TemporaryDirectory() as tmp:
     def packed(name):
         return json.loads((Path(tmp)/(name+".json")).read_bytes())
     catalog=packed("catalog")
+    assert set(catalog["changed"]) == invalidated
     resources=packed("resources")
     assert set(packed("search")) == chapter_by_id.keys()
     assert len(resources["glossary"])==200

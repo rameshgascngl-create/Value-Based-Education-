@@ -59,7 +59,10 @@ class SmokeTest {
         compose.waitUntil(20000) {
             compose.onAllNodesWithText("VALUE EDUCATION").fetchSemanticsNodes().isNotEmpty()
         }
-        compose.onNodeWithText("English", ignoreCase = false).performClick()
+        compose.onNodeWithText("English", ignoreCase = false)
+            .assertWidthIsAtLeast(androidx.compose.ui.unit.Dp(48f))
+            .assertHeightIsAtLeast(androidx.compose.ui.unit.Dp(48f))
+            .performClick()
         loaded()
         compose.onNodeWithText("Search all chapters").performClick()
         loaded()

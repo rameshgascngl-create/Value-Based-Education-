@@ -44,7 +44,14 @@ for key,pair in patch["definitions"].items():
 root.update(papers=xi["papers"],links=xi["links"])
 catalog = {k:root.pop(k) for k in ("objective","units","contentVersion")}
 catalog["revised"] = list(xi["changes"])
-catalog["changed"] = list(patch["changes"])
+# Keep Phase XI attempts when only explanatory text was edited.
+previous = {q["id"]: q for unit in catalog["units"]
+            for c in unit["chapters"] for q in c["quiz"] + xi["extra"][c["id"]]}
+previous.update({q["id"]: q for u in catalog["units"] for q in u["reviewQuiz"]})
+previous.update(xi["changes"])
+catalog["changed"] = [key for key, q in patch["changes"].items()
+                      if any(q[field] != previous[key][field]
+                             for field in ("question", "options", "correctIndex"))]
 search = {}
 identifiers = []
 for unit in catalog["units"]:

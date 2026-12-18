@@ -17,6 +17,7 @@ jobs:
       - run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
       - uses: gradle/actions/setup-gradle@v4
       - run: python3 tools/validate_content.py
+      - run: python3 tools/review_pack.py
       - run: ./gradlew :app:test :app:assembleDebug :app:assembleRelease :app:lint :app:assembleDebugAndroidTest --stacktrace
       - run: ./gradlew :app:dependencies --configuration releaseRuntimeClasspath > release-dependencies.txt
       - uses: actions/upload-artifact@v4
@@ -185,6 +186,8 @@ jobs:
             adb install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
             adb shell svc wifi disable
             adb shell svc data disable
+            sleep 3
+            adb shell dumpsys connectivity | grep -i 'Active default network' || true
             adb shell am instrument -w -e class org.gasczoology.valueeducation.SmokeTest#offlineJourney org.gasczoology.valueeducation.test/androidx.test.runner.AndroidJUnitRunner | tee journey.log
             grep -F 'OK (1 test)' journey.log
             adb logcat -d -s ReadingAudit:I

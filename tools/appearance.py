@@ -71,6 +71,6 @@ for rotation in ["0","1"]:
             break
     (out/("body-"+rotation+".png")).write_bytes(adb("exec-out","screencap","-p"))
     assert "கண்ணியத்துடன்" in xml,"Paragraph could not be reached"
-    for _ in range(3):
+    for _ in range(5):
         shell("input","swipe","300",y2,"300",y1,"100")
         time.sleep(.4)
